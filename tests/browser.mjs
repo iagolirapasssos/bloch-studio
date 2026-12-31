@@ -25,7 +25,8 @@ async function sweep(l, m) {
   if (l === 'pt') { tag = `controles (${m.n})`; await p.goto(`${base}pt/simulations.html`); for (let i = 0; i < await p.locator('.sim').count(); i++) { const s = p.locator('.sim').nth(i); await s.scrollIntoViewIfNeeded(); await s.locator('canvas').waitFor(); const t = await s.evaluate((el) => { const w = []; const rd = () => { if (/NaN|undefined|Infinity/.test([...el.querySelectorAll('output')].map((o) => o.textContent).join())) w.push(el.querySelector('h2,h3').textContent); }; for (const r of el.querySelectorAll('input[type=range]')) { const v = r.value; for (const x of [r.min, r.max, v]) { r.value = x; r.dispatchEvent(new Event('input')); rd(); } } for (const o of el.querySelectorAll('.ctl button:not(.hq)')) { o.click(); rd(); } return w; }); yes(`${tag}: valor inválido em ${t}`, !t.length); } }
   await c.close();
 }
-const at = (p, r) => p.waitForFunction((x) => new RegExp(x).test(location.href) && document.querySelector('h1'), r.source, { timeout: 9000 });
+// o endereço muda antes do texto: espera o idioma do texto acompanhar
+const at = (p, r) => p.waitForFunction((x) => new RegExp(x).test(location.href) && location.pathname.includes(`/${document.documentElement.dataset.lang}/`), r.source, { timeout: 9000 });
 async function flows() {
   const c = await b.newContext({ viewport: { width: 1280, height: 900 }, locale: 'pt-BR' }); const p = await c.newPage(); watch(p, 'percurso');
   await p.goto(base); await at(p, /\/pt\//); yes('abre em português no aparelho em português', true);
