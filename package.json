@@ -1,0 +1,21 @@
+{
+  "name": "bloch-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Livro interativo e gratuito de física do estado sólido, tight binding, DFT e pesquisa científica",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node tests/run.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.2",
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource-variable/source-serif-4": "^6.0.3",
+    "katex": "^0.19.6",
+    "material-symbols": "^0.51.0"
+  }
+}

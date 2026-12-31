@@ -1,0 +1,47 @@
+# Bloch Studio
+
+Livro interativo e gratuito de física do estado sólido, em português, inglês e espanhol: dos primeiros conceitos até tight binding, DFT, simuladores e a publicação de um artigo.
+
+- 77 capítulos planejados. Os que já têm texto estão marcados com `ready: true` em `content/data/book.mjs`.
+- Cada termo, fórmula e controle tem um botão "?" que diz o que é, em que unidade se mede e o que muda quando ele muda.
+- As simulações resolvem as equações do texto no navegador. Os testes comparam os resultados com valores exatos e medidos.
+- Cada capítulo lista as fontes abertas para escrevê-lo e diz quando só o resumo foi lido.
+
+O texto foi escrito com ajuda de IA a partir das fontes citadas e ainda não passou por revisão de especialista. Achou um erro? Abra uma issue com o capítulo e a fonte.
+
+## Rodar
+
+```sh
+npm ci
+npm run build        # gera dist/
+npm test             # montagem, links e física
+npx serve dist       # ou qualquer servidor de arquivos
+```
+
+Teste no navegador: `npm i --no-save playwright && npx playwright install chromium && npm run test:browser`.
+
+## Publicar no GitHub Pages
+
+1. Em Settings, Pages, escolha **GitHub Actions** como origem.
+2. Em Settings, Secrets and variables, Actions, Variables, crie `PAGES` com o valor `on`.
+3. Rode o fluxo "Testar e publicar".
+
+## Escrever um capítulo
+
+1. Crie `content/pt/<nome>.md`, `content/en/<nome>.md` e `content/es/<nome>.md`. A montagem recusa o capítulo se as três versões não tiverem as mesmas fórmulas, simulações, citações e perguntas.
+2. Termos em `content/data/glossary.mjs`, símbolos em `symbols.mjs`, fórmulas em `equations.mjs`, fontes em `refs.mjs`.
+3. Marque `ready: true` em `content/data/book.mjs` e rode `npm test`.
+
+| Escreva | Para |
+|---|---|
+| `[[termo]]` ou `[[termo\|texto]]` | botão "?" de glossário |
+| `[@fonte; @outra]` | citação |
+| `{ch:nome}` e `{eq:nome}` | ligação para capítulo ou fórmula |
+| `:::eq nome` e `:::sim nome` | fórmula e simulação |
+| `:::steps Título` | exemplo resolvido, com `? motivo` em cada passo |
+| `:::quiz` | perguntas, com `+` na resposta certa |
+| `:::idea`, `:::care`, `:::story`, `:::vello`, `:::deep`, `:::check`, `:::try` | caixas |
+
+## Licença
+
+MIT, para texto e código. Fontes tipográficas (Hanken Grotesk, Source Serif 4) sob SIL OFL, Material Symbols sob Apache 2.0 e KaTeX sob MIT.
