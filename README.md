@@ -22,9 +22,7 @@ Teste no navegador: `npm i --no-save playwright && npx playwright install chromi
 
 ## Publicar no GitHub Pages
 
-1. Em Settings, Pages, escolha **GitHub Actions** como origem.
-2. Em Settings, Secrets and variables, Actions, Variables, crie `PAGES` com o valor `on`.
-3. Rode o fluxo "Testar e publicar".
+Em Settings, Pages, escolha **GitHub Actions** como origem. Depois disso, cada envio à `main` roda os testes e, se todos passarem, publica o site em https://iagolirapasssos.github.io/bloch-studio/.
 
 ## Escrever um capítulo
 
