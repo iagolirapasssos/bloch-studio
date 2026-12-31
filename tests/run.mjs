@@ -13,6 +13,9 @@ import * as B from '../js/sims/tb.js';
 import { fitError, fitbands } from '../js/sims/tbs.js';
 import * as LA from '../js/sims/la.js';
 import * as QM from '../js/sims/qm.js';
+import * as DF from '../js/sims/dft.js';
+import { tbError } from '../js/sims/dfts.js';
+import { EOS, SIB } from '../js/sims/dft-data.js';
 let ok = 0; const bad = [];
 const is = (name, got, want, tol) => { if (Math.abs(got - want) <= tol) ok++; else bad.push(`${name}: ${got}, esperado ${want} ± ${tol}`); };
 const yes = (name, v) => { if (v) ok++; else bad.push(name); };
@@ -93,4 +96,12 @@ for (const tau of [0.05, 1, 4]) is(`Jarzynski, aperto em ${tau}`, -Math.log(mean
   const v = QM.rabiVec(1, 0, Math.PI); is('pulso π vira o spin', v[2], -1, 1e-12); is('barreira fina', QM.planeT(0.6, 0.8, 0.5), 0.273, 1e-3); is('Poisson soma 1', QM.poisson(4, 40).reduce((a, b) => a + b, 0), 1, 1e-12);
   const d = ['dist', 'sym', 'anti'].map((k) => QM.twoStats(1, 2, k).d); [0.3215, 0.196, 0.4101].forEach((w, i) => is(`distância de duas partículas, ${i}`, d[i], w, 2e-3));
   const w = QM.twoSpins(1, 0, 0); is('singleto', w[0].e, -0.75, 1e-12); is('tripleto', w[3].e, 0.25, 1e-12); const p = QM.decay(0.07, 0.1); is('regra de ouro: P(1/Γ)', p.P(1 / p.gam), Math.exp(-1), 0.02); }
+// ---- DFT
+for (const [Z, E, tol] of [[1, -0.445671, 5e-5], [2, -2.834836, 2e-4], [3, -7.335195, 1e-3], [6, -37.425749, 2e-3], [10, -128.233481, 5e-3]]) is(`átomo LDA Z=${Z} contra o NIST`, DF.atom(Z).E, E, tol);
+{ const e = (n) => DF.atom(2, n, { mix: 0.5, max: 60, tol: 1e-7, N: 501 }); const [a, b, c] = [1, 1.5, 2].map(e); is('teorema de Janak no hélio', (e(1.55).E - e(1.45).E) / 0.1, b.lev[0].E, 2e-3); is('LDA do hélio abaixo da corda em N = 1,5', ((a.E + c.E) / 2 - b.E) * DF.HA, 2.9, 0.1); is('ionização do hélio por diferença', (a.E - c.E) * DF.HA, 26.5, 0.1); is('nível 1s do hélio', c.lev[0].E * DF.HA, -15.5, 0.05); }
+is('PBE em s = 1', DF.FX.pbe(1), 1.172, 1e-3); is('PBEsol em s = 1', DF.FX.pbesol(1), 1.107, 1e-3);
+{ const [L, P] = ['lda', 'pbe'].map((f) => { const b = DF.birch(EOS[f].map(([a, e]) => [(a * 0.529177210903) ** 3 / 4, e * 13.605693])); return { a: Math.cbrt(4 * b.V0), B: b.B }; }); is('rede do silício, LDA', L.a, 5.402, 2e-3); is('rede do silício, PBE', P.a, 5.476, 2e-3); is('módulo do silício, LDA', L.B, 94, 1); is('módulo do silício, PBE', P.B, 87, 1); }
+for (const [f, g] of [['lda', 0.499], ['pbe', 0.64]]) is(`gap do silício, ${f}`, Math.min(...SIB[f].map((q) => q[4])), g, 0.01);
+is('grafeno, um salto', tbError({ t: 2.57 }), 0.29, 2e-3); is('grafeno, um salto perto de K', tbError({ t: 2.35, z: 1 }), 0.107, 2e-3); is('grafeno, três saltos perto de K', tbError({ t: 3.36, u: 0.22, w: 0.42, z: 1 }), 0.024, 1e-3); is('os mesmos três na faixa inteira', tbError({ t: 3.36, u: 0.22, w: 0.42 }), 2.5, 0.01);
+is('fônon congelado do silício', Math.sqrt(((2.384 + 2.296) * 1e-3 / 0.01871 ** 2) * 16.0218 / (28.0855 / 2 * 1.66053907e-27)) / (2 * Math.PI * 2.99792458e10), 508.8, 1);
 console.log(`${ok} verificações certas, ${bad.length} erradas`); bad.slice(0, 40).forEach((b) => console.log(`  ${b}`)); process.exit(bad.length ? 1 : 0);
