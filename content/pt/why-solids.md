@@ -84,7 +84,7 @@ Uma análise que reuniu centenas de estudos sobre técnicas de aprendizagem enco
 - **Volte dias depois.** O sumário mostra o que você já leu. Refaça as perguntas de um capítulo antigo antes de abrir um novo.
 
 :::vello Uma prévia do destino
-O [VelloTB](https://iagolirapasssos.github.io/vello-tb/) é uma IDE gratuita que calcula materiais no navegador. Abra o projeto [Um nanotubo a partir dos seus orbitais](https://iagolirapasssos.github.io/vello-tb/#project=tube-orbitals) e aperte Executar. Você ainda não sabe ler o resultado, e tudo bem: ao fim da parte de tight binding, saberá refazer à mão esse tipo de conta.
+O [VelloTB](https://iagolirapasssos.github.io/vello-tb/) é uma IDE gratuita que calcula materiais no navegador. Abra o projeto [Um nanotubo a partir dos seus orbitais](https://iagolirapasssos.github.io/vello-tb/#project=tube-orbitals) e aperte Rodar. Você ainda não sabe ler o resultado, e tudo bem: ao fim da parte de tight binding, saberá refazer à mão esse tipo de conta.
 :::
 
 ## Teste o que ficou

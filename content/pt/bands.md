@@ -76,7 +76,7 @@ Aqui se resolve o mistério do efeito Hall. No berílio e no alumínio, partes d
 Entre semicondutor e isolante não há fronteira nítida, só o tamanho do gap. O diamante é o silício com ligações mais fortes.
 
 :::vello Pedir as bandas
-No VelloTB, abra **New > Silicon** e peça **Bands**. A janela de resultados diz o gap, se ele é direto ou indireto e em que ponto está cada extremo. A opção de massas efetivas ajusta uma parábola nesses pontos. Compare com a tabela deste capítulo e desconfie de tudo que não bater: modelos ajustados às energias podem errar as curvaturas.
+No VelloTB, abra **Novo > Silício** e ligue **Bandas** e **Gap e massas**. A janela de resultados diz o gap, se ele é direto ou indireto e em que ponto está cada extremo. As massas vêm da curvatura nesses pontos. Compare com a tabela deste capítulo e desconfie de tudo que não bater: modelos ajustados às energias podem errar as curvaturas.
 :::
 
 :::check

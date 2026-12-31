@@ -76,7 +76,7 @@ Here the mystery of the Hall effect is solved. In beryllium and aluminium, parts
 Between semiconductor and insulator there is no sharp border, only the size of the gap. Diamond is silicon with stronger bonds.
 
 :::vello Asking for the bands
-In VelloTB, open **New > Silicon** and ask for **Bands**. The results window gives the gap, whether it is direct or indirect and at which point each extreme lies. The effective mass option fits a parabola at those points. Compare with the table of this chapter and be suspicious of everything that does not match: models fitted to the energies may get the curvatures wrong.
+In VelloTB, open **New > Silicon** and turn on **Bands** and **Gap and masses**. The results window gives the gap, whether it is direct or indirect and at which point each extreme lies. The masses come from the curvature at those points. Compare with the table of this chapter and be suspicious of everything that does not match: models fitted to the energies may get the curvatures wrong.
 :::
 
 :::check
