@@ -91,7 +91,7 @@ const icon = (n) => `<span class="ms" aria-hidden="true">${n}</span>`;
 
 function refItem(id, n, L, ui) {
   const r = REFS[id];
-  const how = { full: ui.readFull, part: ui.readPart, abstract: ui.readAbstract, page: ui.readPage }[r.read];
+  const how = { full: ui.readFull, part: ui.readPart, abstract: ui.readAbstract, page: ui.readPage, meta: ui.readMeta }[r.read];
   if (!how) problems.push(`fonte ${id}: falta dizer o que foi lido`);
   const url = r.doi ? `https://doi.org/${r.doi}` : r.url;
   return `<li${n ? ` id="ref-${n}" value="${n}"` : ''}><span class="ref-a">${esc(r.a)}</span> <cite>${esc(r.t)}</cite>${r.j ? ` ${esc(r.j)}` : ''}${r.y ? ` (${r.y})` : ''}. <a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.doi ? `doi:${r.doi}` : url.replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a>${r.open ? ` · <a href="${esc(r.open)}" target="_blank" rel="noopener">${esc(r.open.replace(/^https?:\/\//, ''))}</a>` : ''} <span class="read rd-${r.read}">${how}</span></li>`;

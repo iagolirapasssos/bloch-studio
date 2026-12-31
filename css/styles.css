@@ -118,7 +118,7 @@ code{font:.9em/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;backgrou
 .opt .ms::before{content:'radio_button_unchecked'}.opt .ms{color:var(--soft)}.opt.right{border-color:var(--good)}.opt.right .ms::before{content:'check_circle'}.opt.right .ms{color:var(--good)}.opt.wrong{border-color:var(--bad)}.opt.wrong .ms::before{content:'cancel'}.opt.wrong .ms{color:var(--bad)}
 .opt-t{display:block}.opt-e{display:block;margin-top:6px;color:var(--soft)}
 .refs{border-top:2px solid var(--ink);padding-top:6px}.refs h2{margin-top:.6em}.refs ol,.all-refs{padding-left:1.8em;font:400 .97rem/1.5 var(--ui);margin-top:14px;overflow-wrap:anywhere}.refs li+li,.all-refs li+li{margin-top:10px}.refs li:target,.eq:target{background:var(--tint)}
-.read{font-size:.86rem;padding:1px 8px;border-radius:6px;background:var(--tint);white-space:nowrap}.read.rd-abstract{background:var(--warm)}
+.read{font-size:.86rem;padding:1px 8px;border-radius:6px;background:var(--tint);white-space:nowrap}.read.rd-abstract,.read.rd-meta{background:var(--warm)}
 .finish{display:flex}.finish .btn{font-family:var(--ui);font-size:1rem}.finish .btn.on{background:var(--tint);color:var(--ink)}
 .near{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:var(--ui)}.go{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-size:1rem;line-height:1.35}.go span{display:block;color:var(--soft)}.go.next{text-align:right}.go:hover{border-color:var(--a)}
 @media(max-width:560px){.near{grid-template-columns:minmax(0,1fr)}.near>span{display:none}.go.next{text-align:left}}
@@ -134,7 +134,7 @@ code{font:.9em/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;backgrou
 input[type=range]{width:100%;accent-color:var(--a);height:32px;margin:0}
 .seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper)}.seg button[aria-pressed=true]{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
 :root[data-theme=dark] .seg button[aria-pressed=true]{background:var(--glow);color:var(--on-glow)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .seg button[aria-pressed=true]{background:var(--glow);color:var(--on-glow)}}
-.sim-foot{display:flex;gap:8px;margin-top:12px}.sim-foot button{min-height:40px;display:flex;gap:8px;align-items:center;font-weight:600;color:var(--link);padding:0 8px;border-radius:8px}.sim-foot button:hover{background:var(--tint)}
+.sim-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.sim-foot button{min-height:40px;flex:none;display:flex;gap:8px;align-items:center;font-weight:600;color:var(--link);padding:0 8px;border-radius:8px}.sim-foot button:hover{background:var(--tint)}
 .sim-foot button[data-play]{background:var(--deep);color:var(--on-deep);padding:0 14px}
 
 /* explicação do "?" */

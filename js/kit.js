@@ -34,7 +34,7 @@ export class G {
     let xs = xt || (xlog ? dec(...x) : nice(x[0], x[1], this.small ? 4 : 7)); let ys = yt || (log ? dec(...y) : nice(y[0], y[1], Math.max(3, Math.floor(H / 48))));
     if (log && !yt) while (ys.length > H / 34) ys = ys.filter((_, i) => i % 2 === 0);
     if (xlog && !xt) while (xs.length > W / 56) xs = xs.filter((_, i) => i % 2 === 0);
-    const num = (v, all, lg) => { if (lg) { const e = Math.round(Math.log10(v)); return Math.abs(e) < 4 ? this.n(v) : `10${sup(e)}`; } const step = all.length > 1 ? Math.abs(all[1] - all[0]) : 1; return this.n(v, Math.max(0, Math.min(6, -Math.floor(Math.log10(step) + 1e-9) + (String(+step.toPrecision(3)).replace(/^0\.0*|\.|0+$/g, '').length > 1 && step < 10 ? 1 : 0)))); };
+    const num = (v, all, lg) => { if (lg) { const e = Math.round(Math.log10(v)); return Math.abs(e) < 4 ? this.n(v, Math.max(0, -e)) : `10${sup(e)}`; } const step = all.length > 1 ? Math.abs(all[1] - all[0]) : 1; return this.n(v, Math.max(0, Math.min(6, -Math.floor(Math.log10(step) + 1e-9) + (String(+step.toPrecision(3)).replace(/^0\.0*|\.|0+$/g, '').length > 1 && step < 10 ? 1 : 0)))); };
     if (yl !== undefined) for (const v of ys) { const t = Array.isArray(v) ? v : [v, yf ? yf(v) : num(v, ys, log)]; const yy = py(t[0]); if (grid) this.line([[X, yy], [X + W, yy]], this.col.line, 1); this.text(t[1], X - 8, yy, { size: 13, align: 'right', base: 'middle' }); }
     for (const v of xs) { const t = Array.isArray(v) ? v : [v, xf ? xf(v) : num(v, xs, xlog)]; const xx = px(t[0]); this.line([[xx, Y + H], [xx, Y + H + 5]], this.col.soft, 1); this.text(t[1], xx, Y + H + 18, { size: 13, align: 'center' }); }
     this.line([[X, Y + H], [X + W, Y + H]], this.col.soft, 1);
