@@ -37,7 +37,7 @@ The sign is $+1$ if the permutation takes an even number of swaps and $-1$ if od
 
 **By cofactors**, for small matrices or ones with many zeros. Choose a row, multiply each element by the determinant of what is left after crossing out its row and column, and alternate the signs $+\,-\,+$:
 
-$$\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} = 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} = 2(-4) - (-2) - (-5) = -1$$
+$$\begin{aligned}\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} &= 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} \\ &= 2(-4) - (-2) - (-5) = -1\end{aligned}$$
 
 **By elimination**, for all the others. Adding to a row a multiple of another does not change the determinant, swapping two rows changes the sign, and the determinant of a triangular matrix is the product of the diagonal:
 

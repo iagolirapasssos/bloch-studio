@@ -37,7 +37,7 @@ El signo es $+1$ si la permutación se hace con un número par de intercambios y
 
 **Por cofactores**, para matrices pequeñas o con muchos ceros. Elige una fila, multiplica cada elemento por el determinante de lo que queda al tachar su fila y su columna, y alterna los signos $+\,-\,+$:
 
-$$\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} = 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} = 2(-4) - (-2) - (-5) = -1$$
+$$\begin{aligned}\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} &= 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} \\ &= 2(-4) - (-2) - (-5) = -1\end{aligned}$$
 
 **Por eliminación**, para todas las demás. Sumar a una fila un múltiplo de otra no cambia el determinante, intercambiar dos filas cambia el signo, y el determinante de una triangular es el producto de la diagonal:
 

@@ -1,7 +1,9 @@
 // Fontes. read: full = texto lido; part = lido em parte; abstract = só o resumo; page = página oficial.
 import * as algebra from './algebra.mjs';
+import * as quantica from './quantica.mjs';
 export const REFS = {
   ...algebra.REFS,
+  ...quantica.REFS,
   anderson1972: { a: 'P. W. Anderson', t: 'More is different', j: 'Science 177, 393–396', y: 1972, doi: '10.1126/science.177.4047.393', open: 'https://www.tkm.kit.edu/downloads/TKM1_2011_more_is_different_PWA.pdf', read: 'full' },
   cohen2006: { a: 'M. L. Cohen', t: 'Looking back and ahead at condensed matter physics', j: 'Physics Today 59 (6)', y: 2006, url: 'https://physicstoday.aip.org/features/looking-back-and-ahead-at-condensed-matter-physics', read: 'full' },
   nobel1956: { a: 'Nobel Foundation', t: 'The Nobel Prize in Physics 1956', y: 1956, url: 'https://www.nobelprize.org/prizes/physics/1956/summary/', read: 'page' },

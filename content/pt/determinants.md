@@ -37,7 +37,7 @@ O sinal é $+1$ se a permutação se faz com um número par de trocas e $-1$ se 
 
 **Por cofatores**, para matrizes pequenas ou com muitos zeros. Escolha uma linha, multiplique cada elemento pelo determinante do que sobra ao riscar a sua linha e a sua coluna, e alterne os sinais $+\,-\,+$:
 
-$$\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} = 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} = 2(-4) - (-2) - (-5) = -1$$
+$$\begin{aligned}\det\begin{pmatrix}2&1&-1\\-3&-1&2\\-2&1&2\end{pmatrix} &= 2\begin{vmatrix}-1&2\\1&2\end{vmatrix} - 1\begin{vmatrix}-3&2\\-2&2\end{vmatrix} + (-1)\begin{vmatrix}-3&-1\\-2&1\end{vmatrix} \\ &= 2(-4) - (-2) - (-5) = -1\end{aligned}$$
 
 **Por eliminação**, para todas as outras. Somar a uma linha um múltiplo de outra não muda o determinante, trocar duas linhas muda o sinal, e o determinante de uma triangular é o produto da diagonal:
 

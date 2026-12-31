@@ -12,6 +12,7 @@ import { ou } from '../js/sims/stat3.js';
 import * as B from '../js/sims/tb.js';
 import { fitError, fitbands } from '../js/sims/tbs.js';
 import * as LA from '../js/sims/la.js';
+import * as QM from '../js/sims/qm.js';
 let ok = 0; const bad = [];
 const is = (name, got, want, tol) => { if (Math.abs(got - want) <= tol) ok++; else bad.push(`${name}: ${got}, esperado ${want} ± ${tol}`); };
 const yes = (name, v) => { if (v) ok++; else bad.push(name); };
@@ -84,4 +85,12 @@ for (const tau of [0.05, 1, 4]) is(`Jarzynski, aperto em ${tau}`, -Math.log(mean
   is('Harper 1/2', B.harperBands(1, 2)[0][0], -2 * Math.SQRT2, 1e-6); is('Harper 1/3', B.harperBands(1, 3)[0][0], -1 - Math.sqrt(3), 1e-6); yes('Harper p/q dá q bandas', [3, 5, 7, 11].every((q) => B.harperBands(2, q).length === q)); is('período de Bloch (ps)', B.blochPeriod(1e-3, 10), 0.41357, 1e-4);
   const z = { t: 2.4, u: 0, s: 0, w: 0 }; fitbands.actions[0].run(z); is('ajuste na zona inteira (meV)', fitError(z).r * 1000, 187, 2); const c = { t: 2.4, u: 0, s: 0, w: 1 }; fitbands.actions[0].run(c); is('ajuste no cone (meV)', fitError(c).r * 1000, 22, 1); is('ajuste no cone visto na zona inteira', fitError({ ...c, w: 0 }).r * 1000, 629, 5);
 }
+// ---- mecânica quântica em matrizes
+{ const e = QM.quartic(0.1, 40); is('oscilador quártico, λ = 0,1', Array.isArray(e) || ArrayBuffer.isView(e) ? e[0] : e.E ? e.E[0] : e.vals ? e.vals[0] : e, 0.5591463, 1e-6); is('série quártica, ordem 3', QM.quarticSeries(0.01, 3), 0.5 + 0.0075 - 0.0002625 + 333 / 16 * 1e-6, 1e-12);
+  const h = QM.hubbard2(4); is('Hubbard de dois átomos', h.E[0], 2 - Math.sqrt(8), 1e-12); is('Hubbard: J → 4t²/U', QM.hubbard2(200).J * 200 / 4, 1, 1e-3); is('Hubbard: dupla ocupação sem U', QM.hubbard2(0).dbl, 0.5, 1e-12);
+  is('Bell quântico', QM.chsh(Math.PI / 4, 1), 2 * Math.SQRT2, 1e-12); is('Werner puro', QM.werner(1).S, 0, 1e-12); is('Werner ruído', QM.werner(0).S, 2, 1e-12); is('Werner: emaranhado acima de 1/3', QM.werner(1 / 3).C, 0, 1e-12);
+  is('fase de Berry a 60°', QM.berryCone(Math.PI / 3, 400).ph, -Math.PI / 2, 1e-3); is('estrutura fina do hidrogênio (μeV)', (QM.diracE(2, 1.5, 1) - QM.diracE(2, 0.5, 1)) * 1e6, 45.28, 0.02); is('1s de Dirac (eV)', QM.diracE(1, 0.5, 1), -13.6059, 2e-3);
+  const v = QM.rabiVec(1, 0, Math.PI); is('pulso π vira o spin', v[2], -1, 1e-12); is('barreira fina', QM.planeT(0.6, 0.8, 0.5), 0.273, 1e-3); is('Poisson soma 1', QM.poisson(4, 40).reduce((a, b) => a + b, 0), 1, 1e-12);
+  const d = ['dist', 'sym', 'anti'].map((k) => QM.twoStats(1, 2, k).d); [0.3215, 0.196, 0.4101].forEach((w, i) => is(`distância de duas partículas, ${i}`, d[i], w, 2e-3));
+  const w = QM.twoSpins(1, 0, 0); is('singleto', w[0].e, -0.75, 1e-12); is('tripleto', w[3].e, 0.25, 1e-12); const p = QM.decay(0.07, 0.1); is('regra de ouro: P(1/Γ)', p.P(1 / p.gam), Math.exp(-1), 0.02); }
 console.log(`${ok} verificações certas, ${bad.length} erradas`); bad.slice(0, 40).forEach((b) => console.log(`  ${b}`)); process.exit(bad.length ? 1 : 0);

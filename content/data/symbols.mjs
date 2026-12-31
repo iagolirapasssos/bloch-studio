@@ -2,8 +2,10 @@
 const r = String.raw;
 const y = (tex, u, n, d, e) => ({ tex, u, n, d, e });
 import * as algebra from './algebra.mjs';
+import * as quantica from './quantica.mjs';
 export const SYMBOLS = {
   ...algebra.SYMBOLS,
+  ...quantica.SYMBOLS,
   A: y('A', '', ['Amplitude', 'Amplitude', 'Amplitud'], ['Altura máxima da onda.', 'Largest height of the wave.', 'Altura máxima de la onda.'], ['Dobrar A dobra a altura e quadruplica a intensidade.', 'Doubling A doubles the height and makes the intensity four times larger.', 'Duplicar A duplica la altura y cuadruplica la intensidad.']),
   k: y('k', r`\mathrm{rad/m}`, ['Número de onda', 'Wavenumber', 'Número de onda'], ['Radianos de fase por metro: 2π dividido pelo comprimento de onda.', 'Radians of phase per metre: 2π divided by the wavelength.', 'Radianes de fase por metro: 2π dividido entre la longitud de onda.'], ['Aumentar k encurta a onda e, para uma partícula, aumenta o momento.', 'Raising k shortens the wave and, for a particle, increases its momentum.', 'Aumentar k acorta la onda y, para una partícula, aumenta su momento.']),
   x: y('x', r`\mathrm{m}`, ['Posição', 'Position', 'Posición'], ['Ponto do espaço onde se olha a onda.', 'The point in space where the wave is observed.', 'Punto del espacio donde se mira la onda.'], ['Avançar um comprimento de onda devolve o mesmo valor.', 'Moving by one wavelength gives back the same value.', 'Avanzar una longitud de onda devuelve el mismo valor.']),
