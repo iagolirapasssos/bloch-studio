@@ -1,116 +1,160 @@
 ---
-lead: Pergunte a um programa de estrutura eletrônica o que ele faz e a resposta honesta é curta: monta uma matriz e acha os autovalores dela. Este capítulo explica o que essa frase quer dizer e por que a resposta é sempre uma lista de energias.
-- multiplicar uma matriz por um vetor e dizer o que a conta representa
-- achar autovalores e autovetores de uma matriz 2 × 2 à mão
-- explicar por que as matrizes da física quântica têm autovalores reais
-- reconhecer o anticruzamento, a semente de todo gap
+lead: Pergunte a um programa de estrutura eletrônica o que ele faz, e a resposta honesta é curta: monta uma matriz e trabalha com ela. Este capítulo explica o que uma matriz é, como se faz conta com ela e quais são os tipos que você vai encontrar, cada um com o seu nome e a sua utilidade.
+- ler uma matriz pelas colunas e pelas linhas
+- multiplicar matrizes e dizer por que a ordem importa
+- usar transposta, adjunta, traço e inversa
+- reconhecer os tipos especiais de matriz e onde aparecem na física
 ---
-## Uma máquina que transforma listas
+## Uma máquina que transforma vetores
 
-Um [[vector]] é uma lista de números. Pode ser uma seta no plano, $(x, y)$, ou os pesos de um elétron em cada átomo de uma molécula, $(c_1, c_2, \dots, c_N)$. Uma [[matrix]] é uma tabela que recebe uma lista e devolve outra:
+Uma [[matrix]] $m \times n$ é uma tabela com $m$ linhas e $n$ colunas. Ela recebe um [[vector]] de $n$ componentes e devolve um de $m$:
 
 :::eq matvec
 
-Leia por linhas. A linha $i$ da matriz diz como cada componente de entrada contribui para a componente $i$ da saída. O elemento $M_{ij}$ é, portanto, "quanto do $j$ vai parar no $i$". Quando $M_{ij} = 0$, os dois não conversam. Guarde essa leitura: em tight binding, $M_{ij}$ será a facilidade com que o elétron salta do átomo $j$ para o átomo $i$.
+A conta pode ser lida de dois jeitos, e vale a pena treinar os dois.
+
+- **Por linhas.** A componente $i$ da saída é a linha $i$ vezes o vetor. O elemento $M_{ij}$ é "quanto do $j$ vai parar no $i$". Se $M_{ij} = 0$, os dois não conversam. Em tight binding, $M_{ij}$ será a facilidade com que o elétron salta do átomo $j$ para o átomo $i$.
+- **Por colunas.** A saída é uma combinação das colunas, com os pesos dados pelo vetor. Em particular, $M(1, 0, \dots)$ é a primeira coluna. **As colunas de uma matriz dizem para onde vão os vetores da base.**
+
+$$\begin{pmatrix}2&1\\1&3\end{pmatrix}\begin{pmatrix}4\\5\end{pmatrix} = 4\begin{pmatrix}2\\1\end{pmatrix} + 5\begin{pmatrix}1\\3\end{pmatrix} = \begin{pmatrix}13\\19\end{pmatrix}$$
+
+:::sim grid2d
+
+Passe pelos seis exemplos. As retas continuam retas, as paralelas continuam paralelas e a origem não sai do lugar: isso é ser [[linear-map|linear]]. Em símbolos, $M(\alpha\mathbf{u} + \beta\mathbf{v}) = \alpha M\mathbf{u} + \beta M\mathbf{v}$. É por isso que saber o destino de dois vetores basta para saber o do plano inteiro.
+
+## Multiplicar é fazer uma coisa depois da outra
+
+Aplique $B$ e depois $A$. O resultado também é uma matriz, e ela se chama $AB$:
+
+:::eq matmul
+
+A conta só existe se o número de colunas de $A$ for igual ao número de linhas de $B$: uma $m \times n$ vezes uma $n \times p$ dá uma $m \times p$.
+
+:::steps A ordem importa
+1. Tome $A = \begin{pmatrix}0&-1\\1&0\end{pmatrix}$, que gira 90°, e $B = \begin{pmatrix}1&0\\0&-1\end{pmatrix}$, que espelha no eixo $x$.
+? Leia as colunas: $A$ leva $(1,0)$ para $(0,1)$ e $(0,1)$ para $(-1,0)$.
+2. Elemento 1,1 de $AB$: linha 1 de $A$ vezes coluna 1 de $B$, $0\cdot1 + (-1)\cdot0 = 0$. Fazendo os quatro, $AB = \begin{pmatrix}0&1\\1&0\end{pmatrix}$.
+? Espelhar e depois girar é refletir na diagonal $y = x$.
+3. Na outra ordem, $BA = \begin{pmatrix}0&-1\\-1&0\end{pmatrix}$, que é outra reflexão.
+? Vestir a meia e depois o sapato não é o mesmo que o contrário.
+4. A diferença $AB - BA = \begin{pmatrix}0&2\\2&0\end{pmatrix}$ chama-se [[commutator]], $[A, B]$.
+? Em mecânica quântica, é o comutador que decide se duas grandezas podem ser conhecidas ao mesmo tempo.
+:::
+
+O produto não comuta, mas é associativo, $(AB)C = A(BC)$, e distribui sobre a soma. Duas armadilhas não existem com números e existem aqui: $AB$ pode ser zero sem que $A$ ou $B$ seja zero, e $AB = AC$ não permite cortar o $A$.
+
+$$\begin{pmatrix}0&1\\0&0\end{pmatrix}\begin{pmatrix}0&1\\0&0\end{pmatrix} = \begin{pmatrix}0&0\\0&0\end{pmatrix}$$
+
+:::deep Três outras leituras do produto
+- **Colunas:** a coluna $j$ de $AB$ é $A$ aplicada à coluna $j$ de $B$.
+- **Coluna vezes linha:** $AB = \sum_k (\text{coluna } k \text{ de } A)(\text{linha } k \text{ de } B)$, uma soma de matrizes de posto 1. É a leitura que dá a SVD e, em Dirac, a relação de completeza.
+- **Blocos:** divida as matrizes em blocos de tamanhos compatíveis e multiplique como se cada bloco fosse um número, respeitando a ordem. Os programas usam isso para aproveitar a memória rápida.
+:::
+
+:::story
+Pela definição, multiplicar duas matrizes 2 × 2 custa 8 multiplicações. Em 1969, Volker Strassen mostrou que 7 bastam [@strassen1969]. Usado em blocos, o truque faz o custo de matrizes grandes crescer como $N^{2{,}81}$ em vez de $N^3$. Em 2022, um programa de aprendizado por reforço achou receitas ainda mais curtas para alguns tamanhos, como 4 × 4 em aritmética de dois elementos [@fawzi2022]. Ninguém sabe qual é o menor expoente possível.
+:::
+
+## Transposta, adjunta e traço
+
+Três operações sobre uma única matriz aparecem em toda parte.
+
+- A **transposta** $M^T$ troca linhas por colunas: $(M^T)_{ij} = M_{ji}$.
+- A [[adjoint]] $M^\dagger$ faz isso e ainda conjuga: $(M^\dagger)_{ij} = M_{ji}^*$. É a transposta certa para números complexos.
+- O [[trace]] é a soma da diagonal: $\mathrm{tr}\,M = \sum_i M_{ii}$.
+
+Todas invertem ou giram a ordem de um produto:
+
+:::eq adjoint-rules
+
+:::deep Prova: o traço é cíclico
+$\mathrm{tr}(AB) = \sum_i\sum_k A_{ik}B_{ki} = \sum_k\sum_i B_{ki}A_{ik} = \mathrm{tr}(BA)$. Só trocamos a ordem de duas somas de números.
+
+Uma consequência: $\mathrm{tr}[A, B] = 0$ para matrizes finitas. Então a relação $[x, p] = i\hbar$, cujo lado direito tem traço diferente de zero, **não pode** ser obedecida por matrizes finitas. Posição e momento exigem dimensão infinita.
+:::
+
+## A inversa
+
+A [[inverse-matrix]] $M^{-1}$ desfaz o que $M$ fez: $M^{-1}M = MM^{-1} = I$, em que $I$ é a identidade, com 1 na diagonal e 0 no resto. Só matrizes quadradas podem ter inversa, e nem todas têm: uma que achata o plano em uma reta não pode ser desfeita. No caso 2 × 2 existe uma fórmula que vale decorar:
+
+:::eq inverse2
+
+Troque a diagonal, inverta o sinal do resto e divida pelo [[determinant]]. A inversa de um produto também inverte a ordem, $(AB)^{-1} = B^{-1}A^{-1}$: para desfazer, comece pelo último passo.
 
 :::check
-Com $M = \begin{pmatrix}2&1\\1&2\end{pmatrix}$ e $\mathbf{v} = (1, 0)$, a saída é $(2\cdot1 + 1\cdot0,\ 1\cdot1 + 2\cdot0) = (2, 1)$. A seta de entrada apontava para a direita. A de saída está inclinada e mais longa.
+A inversa de $\begin{pmatrix}2&1\\1&1\end{pmatrix}$ é $\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$, porque o determinante vale $2 - 1 = 1$. Confira a linha 1 vezes a coluna 1: $2\cdot1 + 1\cdot(-1) = 1$. Linha 1 vezes coluna 2: $2\cdot(-1) + 1\cdot2 = 0$.
 :::
 
-## Direções especiais
+## O dicionário das matrizes
 
-Em geral a matriz gira e estica o vetor. Mas existem direções em que ela só estica. São os [[eigenvector|autovetores]], e o fator de esticamento de cada um é o seu [[eigenvalue|autovalor]]:
+Volte a esta tabela sempre que um nome aparecer. As provas das propriedades estão nos próximos capítulos.
 
-:::eq eigen
+| Tipo | Definição | O que garante | Onde aparece |
+| --- | --- | --- | --- |
+| Diagonal | $M_{ij} = 0$ se $i \neq j$ | os autovalores são a própria diagonal | o hamiltoniano na base certa |
+| Triangular | zero abaixo (ou acima) da diagonal | determinante é o produto da diagonal | eliminação de Gauss, LU |
+| Simétrica | $M^T = M$ | se real, autovalores reais | molas, tensões, inércia |
+| Hermitiana | $M^\dagger = M$ | autovalores reais, base ortonormal | grandezas que se medem |
+| Antissimétrica | $M^T = -M$ | diagonal nula | rotações pequenas, campo magnético |
+| Ortogonal | $M^TM = I$ | conserva comprimentos e ângulos | rotações e reflexões de um cristal |
+| Unitária | $M^\dagger M = I$ | conserva a probabilidade | evolução no tempo, troca de base |
+| Projetor | $P^2 = P = P^\dagger$ | autovalores 0 e 1 | medida, estados ocupados |
+| Permutação | um único 1 por linha e coluna | é ortogonal | partículas idênticas |
+| Nilpotente | $M^k = 0$ para algum $k$ | todos os autovalores são 0 | operadores que criam e destroem elétrons |
+| Positiva definida | $\mathbf{v}^\dagger M\mathbf{v} > 0$ | autovalores positivos | sobreposição $S$, estabilidade |
+| Tridiagonal | só três diagonais | autovalores rápidos de achar | cadeia de átomos, poço em uma malha |
+| Circulante | cada linha é a anterior deslocada | ondas planas são os autovetores | anel de átomos, teorema de Bloch |
+| Estocástica | elementos $\ge 0$, colunas somam 1 | um autovalor é 1 | cadeias de Markov |
+| Esparsa | quase tudo é zero | custo cresce com $N$, não com $N^2$ | tight binding com muitos átomos |
 
-:::sim eigen
-
-Gire o vetor devagar até o ângulo entre $\mathbf{v}$ e $M\mathbf{v}$ ficar zero. Você achou um autovetor. Repare em duas coisas. Os dois autovetores são perpendiculares entre si. E, quando o elemento fora da diagonal vai a zero, eles voltam para os eixos: sem acoplamento, cada componente cuida da própria vida.
-
-Para achar os autovalores no papel, reescreva a equação como $(M - \lambda I)\mathbf{v} = 0$, em que $I$ é a matriz identidade. Um vetor diferente de zero só pode ser levado a zero se a matriz "achata" o plano, e isso acontece quando o [[determinant]] é nulo:
-
-:::eq secular
-
-:::steps Uma matriz 2 × 2 do começo ao fim
-1. Tome $M = \begin{pmatrix}2&1\\1&2\end{pmatrix}$. A condição é $(2-\lambda)(2-\lambda) - 1\cdot1 = 0$.
-? O determinante de uma matriz 2 × 2 é o produto da diagonal principal menos o produto da outra diagonal.
-2. Logo $(2-\lambda)^2 = 1$, e $\lambda = 1$ ou $\lambda = 3$.
-? Uma matriz 2 × 2 dá uma equação do segundo grau, com duas respostas. Uma N × N dá N respostas.
-3. Para $\lambda = 3$, a primeira linha diz $2v_1 + v_2 = 3v_1$, ou seja, $v_1 = v_2$. O autovetor é $(1, 1)/\sqrt2$.
-? A divisão por $\sqrt2$ deixa o comprimento igual a 1. Em mecânica quântica, isso quer dizer que a probabilidade total é 1.
-4. Para $\lambda = 1$, sai $v_1 = -v_2$: o autovetor é $(1, -1)/\sqrt2$.
-? As duas componentes têm sinais opostos. Em uma molécula, este será o orbital com um nó no meio.
-5. Confira: a soma dos autovalores é $4$, igual à soma da diagonal, $2 + 2$.
-? A soma da diagonal chama-se traço, e ela não muda quando se troca de base. É a conferência mais rápida que existe.
+:::idea Toda matriz tem uma parte hermitiana
+Qualquer matriz quadrada é uma soma única $M = A + iB$, com $A = (M + M^\dagger)/2$ e $B = (M - M^\dagger)/2i$ hermitianas. É o análogo de separar um número complexo em parte real e parte imaginária. As hermitianas fazem o papel dos números reais, e as unitárias, o dos números de módulo 1.
 :::
 
-## Por que as energias saem reais
+## No computador
 
-Em física quântica, a matriz que guarda as energias chama-se [[hamiltonian]], $H$, e obedece a uma regra: o elemento $H_{ij}$ é o complexo conjugado de $H_{ji}$. Uma matriz assim é [[hermitian|hermitiana]]. Dessa regra saem três garantias [@zwiebach9]:
+```python
+import numpy as np
+A = np.array([[0, -1], [1, 0]])
+B = np.array([[1, 0], [0, -1]])
+print(A @ B)              # produto de matrizes
+print(A * B)              # cuidado: isto multiplica elemento a elemento
+print(A.conj().T)         # adjunta
+print(np.trace(A @ B), np.trace(B @ A))
+print(np.linalg.inv(A))
+```
 
-- **Os autovalores são números reais.** Uma energia medida nunca é um número complexo.
-- **Autovetores de energias diferentes são perpendiculares.** Um estado não contém nada do outro.
-- **Os autovetores formam uma base completa.** Qualquer estado pode ser escrito como soma deles.
+O engano mais comum é usar `*` no lugar de `@`. O programa não reclama, e o resultado sai errado em silêncio.
 
-A última garantia é a que dá sentido à medida. Se o estado é $\psi = \alpha_1\psi_1 + \alpha_2\psi_2 + \dots$, a chance de medir a energia $E_i$ é $|\alpha_i|^2$ [@zwiebach9].
+## Exercícios
 
-:::deep Conta: por que os autovalores são reais
-Suponha $H\mathbf{v} = \lambda\mathbf{v}$ e multiplique à esquerda pelo conjugado transposto $\mathbf{v}^\dagger$: $\mathbf{v}^\dagger H\mathbf{v} = \lambda\,|\mathbf{v}|^2$.
+1. Mostre que a matriz que gira por $\theta$, com colunas $(\cos\theta, \sin\theta)$ e $(-\sin\theta, \cos\theta)$, é ortogonal.
+2. Se $A$ e $B$ são hermitianas, quando $AB$ também é?
+3. Calcule $\begin{pmatrix}1&1\\0&1\end{pmatrix}^{10}$.
 
-Tome agora o complexo conjugado dos dois lados. À direita aparece $\lambda^*|\mathbf{v}|^2$. À esquerda, $\left(\sum_{ij} v_i^* H_{ij} v_j\right)^* = \sum_{ij} v_j^* H_{ij}^* v_i = \sum_{ij} v_j^* H_{ji} v_i$, que é o mesmo número de antes. Portanto $\lambda = \lambda^*$, e $\lambda$ é real.
+:::deep Respostas
+1. O produto da transposta pela matriz tem na diagonal $\cos^2\theta + \sin^2\theta = 1$, e fora dela $-\cos\theta\sin\theta + \sin\theta\cos\theta = 0$.
+2. $(AB)^\dagger = B^\dagger A^\dagger = BA$. Só é igual a $AB$ quando as duas comutam.
+3. $\begin{pmatrix}1&10\\0&1\end{pmatrix}$. Escreva a matriz como $I + N$, com $N^2 = 0$: então $(I + N)^{10} = I + 10N$.
 :::
 
-## Dois níveis que não se cruzam
-
-O caso mais importante deste livro é também o menor. Dois estados, com energias $E_1$ e $E_2$, ligados por um acoplamento $V$:
-
-:::eq twolevel
-
-:::sim twolevel
-
-Com $V = 0$, as energias se cruzam quando $E_1 = E_2$. Com qualquer $V$ diferente de zero, elas chegam perto e se afastam. A menor distância é $2|V|$. É o [[avoided-crossing|anticruzamento]] [@mwcross]. Procure por ele no resto do livro. Ele é a ligação química (dois orbitais de átomos vizinhos), é o gap de um semicondutor (duas ondas que a rede mistura) e é o acoplamento entre luz e vibração.
-
-Note também o que acontece com os estados. Longe do cruzamento, cada nível é quase puro. No cruzamento, cada um é metade de um e metade do outro.
-
-:::check
-Com $E_1 - E_2 = 0{,}6\ \mathrm{eV}$ e $V = 0{,}3\ \mathrm{eV}$, a distância entre os níveis é $\sqrt{0{,}6^2 + 4\times0{,}3^2} = \sqrt{0{,}72} = 0{,}85\ \mathrm{eV}$. Confira na simulação, que abre com esses valores.
+:::story
+A palavra "matriz" é de James Sylvester, e as regras de conta foram organizadas por Arthur Cayley em 1858 [@cayley1858]. Em 1925, Werner Heisenberg chegou a uma multiplicação estranha, em que a ordem importava, ao tentar calcular intensidades de luz [@heisenberg1925]. Max Born reconheceu ali as matrizes que tinha aprendido na faculdade, e com Pascual Jordan escreveu a primeira mecânica quântica completa nessa linguagem [@bornjordan1925].
 :::
-
-## Um anel de átomos, sem calculadora
-
-Agora um truque que vale por um capítulo inteiro. Ponha $N$ átomos iguais em um anel. Cada um tem energia $\varepsilon$ e está ligado aos dois vizinhos por um acoplamento $t$. A matriz é $N \times N$, e achar os autovalores de uma tabela com $N = 1000$ parece trabalho de computador. Não é, porque todos os átomos são equivalentes.
-
-Tente como autovetor uma onda do capítulo anterior, $c_n = e^{ikna}$. A linha $n$ da equação fica
-
-:::eq ring
-
-O fator $e^{ikna}$ aparece em todos os termos e some. A onda funciona para qualquer $n$ ao mesmo tempo. Para o anel fechar, $e^{ikNa} = 1$, logo $k = 2\pi m/(Na)$, com $m$ inteiro: são exatamente $N$ valores diferentes, um para cada autovalor.
-
-:::idea O que acabou de acontecer
-A matriz grande se resolveu sozinha porque a onda plana já "sabe" que os átomos são iguais. Este é o teorema de Bloch em sua forma mais simples, e a fórmula do anel é a sua primeira [[band|banda de energia]]. O resto do livro refina esta conta.
-:::
-
-:::try Confira com um anel de três
-Para $N = 3$, a matriz tem $\varepsilon$ na diagonal e $t$ em todo o resto. A fórmula dá $k a = 0$ e $\pm2\pi/3$, com energias $\varepsilon + 2t$ e $\varepsilon - t$ (duas vezes). Some as três: dá $3\varepsilon$, igual ao traço. E verifique que $(1, 1, 1)$ é autovetor com $\varepsilon + 2t$.
-:::
-
-## Matrizes grandes, na prática
-
-Para uma matriz qualquer de tamanho $N$, o computador faz um número de operações que cresce como $N^3$. Dobrar o número de átomos multiplica o tempo por oito. É a parede em que batem os programas de DFT, e é por isso que os métodos deste livro se esforçam para manter as matrizes pequenas: usando a simetria, como no anel, ou poucos orbitais por átomo, como em tight binding. Para se aprofundar em álgebra linear, as aulas de Gilbert Strang são gratuitas [@strang].
 
 ## Teste o que ficou
 
 :::quiz
-? Uma matriz hermitiana 2 × 2 tem diagonal 1 e 5. Um dos autovalores é 0,5. Qual é o outro?
-- 4,5 | A soma tem que ser igual ao traço, 1 + 5 = 6.
-+ 5,5 | Certo. O traço vale 6, e 6 − 0,5 = 5,5.
-- 6 | Seria preciso que o primeiro fosse zero.
-? Dois estados com a mesma energia são ligados por um acoplamento de 0,1 eV. A que distância ficam os novos níveis?
-- 0,1 eV | Cada nível se desloca 0,1 eV, um para cima e outro para baixo.
-+ 0,2 eV | Isso. No cruzamento a distância é 2V.
-- Eles continuam juntos | Só se o acoplamento fosse zero.
-? Por que a onda plana resolve a matriz de um anel com qualquer número de átomos?
-+ Porque todos os átomos são equivalentes, e a mesma conta serve para todas as linhas | Sim. É a simetria que faz o trabalho.
-- Porque o computador é rápido | A conta foi feita à mão.
-- Porque o acoplamento t é pequeno | A fórmula vale para qualquer valor de t.
+? A segunda coluna de uma matriz 2 × 2 é (3, 4). O que isso diz?
++ Que (0, 1) é levado para (3, 4) | Certo. As colunas são os destinos dos vetores da base.
+- Que (3, 4) é um autovetor | Isso depende da matriz inteira.
+- Que o determinante é 12 | O determinante mistura as duas colunas.
+? Qual é a adjunta de $ABC$?
+- $A^\dagger B^\dagger C^\dagger$ | A ordem precisa ser invertida.
++ $C^\dagger B^\dagger A^\dagger$ | Isso. Vale também para a transposta e para a inversa.
+- $CBA$ | Falta conjugar cada fator.
+? Uma matriz é ao mesmo tempo hermitiana e unitária. Que autovalores ela pode ter?
+- Qualquer número real | A parte unitária exige módulo 1.
++ Só 1 e −1 | Sim: reais e de módulo 1. As matrizes de Pauli são assim.
+- Só 0 e 1 | Esses são os de um projetor.
 :::

@@ -9,7 +9,7 @@ lead: Pegue um elétron livre e ligue um potencial minúsculo com o período da 
 
 Um elétron livre tem energia $\hbar^2k^2/2m$. Pelo teorema de Bloch, $\mathbf{k}$ e $\mathbf{k}+\mathbf{G}$ são o mesmo rótulo. Então cada pedaço da parábola que sai da primeira zona pode ser trazido de volta, deslocado por um $\mathbf{G}$. O resultado é um zigue-zague de ramos que se cruzam nas beiradas e no centro. Ainda não há cristal nenhum, só outra maneira de desenhar.
 
-Agora ligue o potencial. Ele tem o período da rede, e portanto só contém ondas de vetor $\mathbf{G}$. A de número $\mathbf{G}$ tem força $V_{\mathbf{G}}$ e liga o estado $\mathbf{k}$ ao $\mathbf{k}-\mathbf{G}$. É o mesmo problema de dois níveis do capítulo {ch:matrices}:
+Agora ligue o potencial. Ele tem o período da rede, e portanto só contém ondas de vetor $\mathbf{G}$. A de número $\mathbf{G}$ tem força $V_{\mathbf{G}}$ e liga o estado $\mathbf{k}$ ao $\mathbf{k}-\mathbf{G}$. É o mesmo problema de dois níveis do capítulo {ch:spectral}:
 
 :::eq two-waves
 

@@ -12,7 +12,7 @@ export function inline(src, cx) {
   let s = src
     .replace(/`([^`]+)`/g, (_, c) => hold(`<code>${esc(c)}</code>`))
     .replace(/\$([^$]+)\$/g, (_, t) => {
-      try { return hold(`<span class="m">${tex(t)}</span>`); } catch (e) { cx.fail(`LaTeX: ${t} (${e.message})`); return ''; }
+      try { return hold(`<span class="m${t.length > 34 ? ' long' : ''}">${tex(t)}</span>`); } catch (e) { cx.fail(`LaTeX: ${t} (${e.message})`); return ''; }
     })
     .replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (_, id, text) => {
       const term = cx.term(id);
@@ -68,6 +68,9 @@ export function blocks(src, cx) {
         if (opts.some((o) => !o.e)) cx.fail(`quiz sem explicação: ${rows[0]}`);
         return `<fieldset data-q="${n}"><legend>${inline(rows[0].slice(2), cx)}</legend>${opts.map((o) => `<button type="button" class="opt" data-ok="${o.ok ? 1 : 0}"><span class="ms" aria-hidden="true"></span><span><span class="opt-t">${inline(o.t, cx)}</span><span class="opt-e" hidden>${inline(o.e, cx)}</span></span></button>`).join('')}</fieldset>`;
       }).join('')}</section>`);
+    } else if ((m = /^\$\$(.+)\$\$\s*$/.exec(line))) {
+      try { out.push(`<div class="math" tabindex="0">${tex(m[1], true)}</div>`); } catch (e) { cx.fail(`LaTeX: ${m[1]} (${e.message})`); }
+      i++;
     } else if (/^```/.test(line)) {
       const lang = line.slice(3).trim();
       const code = [];
@@ -87,7 +90,7 @@ export function blocks(src, cx) {
       out.push(`<${ol ? 'ol' : 'ul'}>${items.map((t) => `<li>${inline(t, cx)}</li>`).join('')}</${ol ? 'ol' : 'ul'}>`);
     } else {
       const para = [];
-      while (i < lines.length && lines[i].trim() && !/^(#{2,3} |:::|```|\||- |\d+\. )/.test(lines[i])) para.push(lines[i++]);
+      while (i < lines.length && lines[i].trim() && !/^(#{2,3} |:::|```|\$\$|\||- |\d+\. )/.test(lines[i])) para.push(lines[i++]);
       if (!para.length) { cx.fail(`linha não entendida: ${line}`); i++; continue; }
       out.push(`<p>${inline(para.join(' '), cx)}</p>`);
     }

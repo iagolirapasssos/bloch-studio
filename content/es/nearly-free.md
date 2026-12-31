@@ -9,7 +9,7 @@ lead: Toma un electrón libre y enciende un potencial minúsculo con el período
 
 Un electrón libre tiene energía $\hbar^2k^2/2m$. Por el teorema de Bloch, $\mathbf{k}$ y $\mathbf{k}+\mathbf{G}$ son la misma etiqueta. Entonces cada trozo de la parábola que sale de la primera zona puede traerse de vuelta, desplazado por un $\mathbf{G}$. El resultado es un zigzag de ramas que se cruzan en los bordes y en el centro. Todavía no hay cristal, solo otra manera de dibujar.
 
-Ahora enciende el potencial. Tiene el período de la red, y por tanto solo contiene ondas de vector $\mathbf{G}$. La de vector $\mathbf{G}$ tiene fuerza $V_{\mathbf{G}}$ y une el estado $\mathbf{k}$ con $\mathbf{k}-\mathbf{G}$. Es el mismo problema de dos niveles del capítulo {ch:matrices}:
+Ahora enciende el potencial. Tiene el período de la red, y por tanto solo contiene ondas de vector $\mathbf{G}$. La de vector $\mathbf{G}$ tiene fuerza $V_{\mathbf{G}}$ y une el estado $\mathbf{k}$ con $\mathbf{k}-\mathbf{G}$. Es el mismo problema de dos niveles del capítulo {ch:spectral}:
 
 :::eq two-waves
 

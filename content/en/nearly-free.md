@@ -9,7 +9,7 @@ lead: Take a free electron and switch on a tiny potential with the period of the
 
 A free electron has energy $\hbar^2k^2/2m$. By Bloch’s theorem, $\mathbf{k}$ and $\mathbf{k}+\mathbf{G}$ are the same label. So each piece of the parabola that leaves the first zone can be brought back, shifted by some $\mathbf{G}$. The result is a zigzag of branches that cross at the edges and at the centre. There is no crystal yet, only another way of drawing.
 
-Now switch on the potential. It has the period of the lattice, and therefore contains only waves of vector $\mathbf{G}$. The one with vector $\mathbf{G}$ has strength $V_{\mathbf{G}}$ and links the state $\mathbf{k}$ to $\mathbf{k}-\mathbf{G}$. It is the same two-level problem of the chapter {ch:matrices}:
+Now switch on the potential. It has the period of the lattice, and therefore contains only waves of vector $\mathbf{G}$. The one with vector $\mathbf{G}$ has strength $V_{\mathbf{G}}$ and links the state $\mathbf{k}$ to $\mathbf{k}-\mathbf{G}$. It is the same two-level problem of the chapter {ch:spectral}:
 
 :::eq two-waves
 

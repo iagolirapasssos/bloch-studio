@@ -7,7 +7,7 @@ lead: Agora pelo outro caminho. Comece com átomos separados, cada um com os seu
 ---
 ## Dois átomos
 
-Dois átomos iguais, cada um com um orbital de energia $\varepsilon$. Longe um do outro, há dois estados com a mesma energia. Ao aproximá-los, um elétron passa a poder saltar, e o acoplamento $t$ entra fora da diagonal da matriz. O capítulo {ch:matrices} já resolveu esse caso: as energias viram $\varepsilon - |t|$ e $\varepsilon + |t|$.
+Dois átomos iguais, cada um com um orbital de energia $\varepsilon$. Longe um do outro, há dois estados com a mesma energia. Ao aproximá-los, um elétron passa a poder saltar, e o acoplamento $t$ entra fora da diagonal da matriz. O capítulo {ch:spectral} já resolveu esse caso: as energias viram $\varepsilon - |t|$ e $\varepsilon + |t|$.
 
 No estado de baixo as duas ondas se somam entre os núcleos. É o [[bonding-state]]: o elétron fica onde é atraído pelos dois. No de cima elas se cancelam no meio, o [[antibonding-state]]. Com dois elétrons, ambos vão para o de baixo, e a molécula ganha $2|t|$. Com quatro, os dois níveis enchem, e o ganho é zero. É uma versão da razão de o hidrogênio formar moléculas e o hélio, não.
 

@@ -33,7 +33,7 @@ Es la [[transfer-matrix]]. Sumar sobre el espín del medio de dos enlaces es exa
 En una fila larga, $\lambda_-^N$ desaparece frente a $\lambda_+^N$, y la energía libre por espín es $-k_BT\ln\lambda_+$. Un problema de $10^{30}$ términos se volvió una ecuación de segundo grado [@tongstat].
 
 :::idea Autovalores, otra vez
-El capítulo sobre {ch:matrices} prometió que casi toda pregunta de este libro termina en una matriz. Aquí hay una sin nada de mecánica cuántica. El vínculo es profundo: la matriz de transferencia de un sistema clásico en $d$ dimensiones es pariente del operador que hace avanzar en el tiempo a un sistema cuántico de $d - 1$ dimensiones.
+Casi toda pregunta de este libro termina en una matriz. Aquí hay una sin nada de mecánica cuántica. El vínculo es profundo: la matriz de transferencia de un sistema clásico en $d$ dimensiones es pariente del operador que hace avanzar en el tiempo a un sistema cuántico de $d - 1$ dimensiones.
 :::
 
 ## La cadena no se ordena

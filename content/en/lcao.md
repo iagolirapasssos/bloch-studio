@@ -7,7 +7,7 @@ lead: Now by the other road. Start with separate atoms, each with its levels, an
 ---
 ## Two atoms
 
-Two equal atoms, each with one orbital of energy $\varepsilon$. Far apart, there are two states with the same energy. As they come together, an electron becomes able to hop, and the coupling $t$ enters off the diagonal of the matrix. The chapter {ch:matrices} already solved this case: the energies become $\varepsilon - |t|$ and $\varepsilon + |t|$.
+Two equal atoms, each with one orbital of energy $\varepsilon$. Far apart, there are two states with the same energy. As they come together, an electron becomes able to hop, and the coupling $t$ enters off the diagonal of the matrix. The chapter {ch:spectral} already solved this case: the energies become $\varepsilon - |t|$ and $\varepsilon + |t|$.
 
 In the lower state the two waves add up between the nuclei. It is the [[bonding-state]]: the electron sits where both attract it. In the upper one they cancel in the middle, the [[antibonding-state]]. With two electrons, both go to the lower one, and the molecule gains $2|t|$. With four, the two levels fill up, and the gain is zero. It is a version of the reason why hydrogen forms molecules and helium does not.
 

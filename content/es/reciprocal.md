@@ -82,7 +82,7 @@ Un paseo por líneas de alta simetría visita una parte ínfima de la zona. El g
 
 ## Cuántos estados caben
 
-Un cristal real es finito. Con $N$ celdas, las ondas tienen que encajar en el tamaño total, como en el anillo del capítulo {ch:matrices}, y eso permite exactamente $N$ valores de $\mathbf{k}$ dentro de la zona. Cada banda tiene entonces $N$ estados, y cada estado admite dos electrones:
+Un cristal real es finito. Con $N$ celdas, las ondas tienen que encajar en el tamaño total, como en el anillo del capítulo {ch:eigenvalues}, y eso permite exactamente $N$ valores de $\mathbf{k}$ dentro de la zona. Cada banda tiene entonces $N$ estados, y cada estado admite dos electrones:
 
 :::eq states-per-band
 

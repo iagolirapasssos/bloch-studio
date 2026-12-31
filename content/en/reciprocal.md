@@ -82,7 +82,7 @@ A walk along high-symmetry lines visits a tiny part of the zone. The true gap ma
 
 ## How many states fit
 
-A real crystal is finite. With $N$ cells, the waves must fit the total size, as in the ring of the chapter {ch:matrices}, and that allows exactly $N$ values of $\mathbf{k}$ inside the zone. So each band has $N$ states, and each state takes two electrons:
+A real crystal is finite. With $N$ cells, the waves must fit the total size, as in the ring of the chapter {ch:eigenvalues}, and that allows exactly $N$ values of $\mathbf{k}$ inside the zone. So each band has $N$ states, and each state takes two electrons:
 
 :::eq states-per-band
 

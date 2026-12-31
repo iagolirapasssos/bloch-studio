@@ -11,6 +11,7 @@ import { FSS } from '../js/sims/fss-data.js';
 import { ou } from '../js/sims/stat3.js';
 import * as B from '../js/sims/tb.js';
 import { fitError, fitbands } from '../js/sims/tbs.js';
+import * as LA from '../js/sims/la.js';
 let ok = 0; const bad = [];
 const is = (name, got, want, tol) => { if (Math.abs(got - want) <= tol) ok++; else bad.push(`${name}: ${got}, esperado ${want} ± ${tol}`); };
 const yes = (name, v) => { if (v) ok++; else bad.push(name); };
@@ -41,6 +42,13 @@ for (const [q, g] of [[1, 60], [1, 90], [1.4, 75], [0.8, 110]]) { const a = [2.4
 const si = lines('Si', 1.5406, 0.5); const pk = (h) => si.find((o) => o.hkl.join('') === h);
 for (const [h, tt, I] of [['111', 28.44, 100], ['220', 47.30, 60], ['311', 56.12, 35], ['400', 69.13, 8], ['331', 76.37, 13], ['422', 88.03, 17], ['511', 94.95, 9]]) { is(`Si ${h}, ângulo`, pk(h).tt, tt, 0.03); is(`Si ${h}, intensidade`, pk(h).I, I, 5); }
 yes('Si não tem 200 nem 222', !si.some((o) => ['200', '222'].includes(o.hkl.join('')) && o.I > 0.5));
+// ---- álgebra linear
+{ const g = LA.gauss([[2, 1, -1, 8], [-3, -1, 2, -11], [-2, 1, 2, -3]]); [2, 3, -1].forEach((v, i) => is(`Gauss, incógnita ${i + 1}`, g.R[i][3][0] / g.R[i][3][1], v, 0)); yes('Gauss: uma solução', g.kind === 'one' && g.rank === 3); yes('Gauss: sem solução', LA.gauss([[1, 1, 1], [2, 2, 3]]).kind === 'none'); yes('Gauss: infinitas', LA.gauss([[1, 1, 1], [2, 2, 2]]).kind === 'many'); }
+{ const R = LA.expm2([[0, -1], [1, 0]], 1); is('exponencial de matriz: cosseno', R[0][0], Math.cos(1), 1e-12); is('exponencial de matriz: seno', R[1][0], Math.sin(1), 1e-12); }
+{ const A = [[3, 0], [4, 5]]; const s = LA.svd(A); is('SVD, maior', s[0].s, 3 * Math.sqrt(5), 1e-8); is('SVD, menor', s[1].s, Math.sqrt(5), 1e-8); is('SVD refaz a matriz', s.reduce((t, o) => t + o.s * o.u[1] * o.v[0], 0), 4, 1e-8); }
+{ const x = LA.lsq([[1, 1], [1, 2], [1, 3]], [6, 0, 0]); is('mínimos quadrados: altura', x[0], 8, 1e-10); is('mínimos quadrados: inclinação', x[1], -3, 1e-10); }
+{ const v = LA.lanczos(LA.chainApply(200, new Array(200).fill(0)), 200, 200); is('Lanczos completo: menor autovalor da cadeia', Math.min(...v), -2 * Math.cos(Math.PI / 201), 1e-9); const o = new Array(200).fill(0); o[100] = -3; is('Lanczos: nível fora da banda', Math.min(...LA.lanczos(LA.chainApply(200, o), 200, 20, 3)), -Math.sqrt(13), 5e-6); }
+{ const m = LA.modesOf(LA.SHAPES.tri, LA.BASES.sin, 30); is('Parseval', m.c.reduce((t, c) => t + c * c, 0) / m.norm, 1, 1e-3); is('norma do triângulo', m.norm, 2 / 3, 1e-5); }
 // ---- física estatística: cada simulação contra um resultado exato ou uma contagem completa
 const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
 { // Ising 4 × 4: todos os 65 536 estados, contra os três algoritmos

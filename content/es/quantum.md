@@ -85,7 +85,7 @@ Esa sensibilidad es una herramienta. En el microscopio de efecto túnel, una pun
 
 Elige "Dos pozos" en la simulación. Cada nivel del pozo solo se divide en dos, muy próximos. Con pozos de 1 nm, pared de 5 eV y 0,3 nm entre ellos, el par más bajo queda en $0{,}2690$ y $0{,}2745\ \mathrm{eV}$. Baja la pared y la separación crece.
 
-Ya lo has visto. Son dos estados de igual energía con un acoplamiento $V$, y la separación es $2V$, como en el capítulo {ch:matrices}. El acoplamiento nació del efecto túnel. En el estado de abajo la onda tiene el mismo signo en los dos pozos, y en el de arriba tiene signos opuestos, con un nodo en medio. Cambia "pozo" por "átomo" y tienes el enlace químico. Cambia dos pozos por $10^{23}$ y tienes una banda.
+Ya lo has visto. Son dos estados de igual energía con un acoplamiento $V$, y la separación es $2V$, como en el capítulo {ch:spectral}. El acoplamiento nació del efecto túnel. En el estado de abajo la onda tiene el mismo signo en los dos pozos, y en el de arriba tiene signos opuestos, con un nodo en medio. Cambia "pozo" por "átomo" y tienes el enlace químico. Cambia dos pozos por $10^{23}$ y tienes una banda.
 
 ## El muelle cuántico
 

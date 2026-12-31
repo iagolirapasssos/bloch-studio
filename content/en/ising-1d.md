@@ -33,7 +33,7 @@ This is the [[transfer-matrix]]. Summing over the middle spin of two bonds is ex
 In a long row, $\lambda_-^N$ vanishes next to $\lambda_+^N$, and the free energy per spin is $-k_BT\ln\lambda_+$. A problem with $10^{30}$ terms has become a quadratic equation [@tongstat].
 
 :::idea Eigenvalues, again
-The chapter on {ch:matrices} promised that almost every question in this book ends in a matrix. Here is one with no quantum mechanics at all. The link runs deep: the transfer matrix of a classical system in $d$ dimensions is a relative of the operator that moves a quantum system of $d - 1$ dimensions through time.
+Almost every question in this book ends in a matrix. Here is one with no quantum mechanics at all. The link runs deep: the transfer matrix of a classical system in $d$ dimensions is a relative of the operator that moves a quantum system of $d - 1$ dimensions through time.
 :::
 
 ## The chain does not order

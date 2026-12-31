@@ -33,7 +33,7 @@ Chame $K = J/k_BT$ e $H = h/k_BT$. A contribuição de uma ligação depende só
 Em uma fila longa, $\lambda_-^N$ some diante de $\lambda_+^N$, e a energia livre por spin é $-k_BT\ln\lambda_+$. Um problema de $10^{30}$ termos virou uma equação do segundo grau [@tongstat].
 
 :::idea Autovalores, de novo
-O capítulo sobre {ch:matrices} prometeu que quase toda pergunta deste livro termina em uma matriz. Aqui está uma sem nenhuma mecânica quântica. A ligação é profunda: a matriz de transferência de um sistema clássico em $d$ dimensões é parente do operador que faz um sistema quântico de $d - 1$ dimensões andar no tempo.
+Quase toda pergunta deste livro termina em uma matriz. Aqui está uma sem nenhuma mecânica quântica. A ligação é profunda: a matriz de transferência de um sistema clássico em $d$ dimensões é parente do operador que faz um sistema quântico de $d - 1$ dimensões andar no tempo.
 :::
 
 ## A corrente não se ordena

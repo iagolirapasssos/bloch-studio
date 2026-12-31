@@ -82,7 +82,7 @@ Um passeio por linhas de alta simetria visita uma parte ínfima da zona. O gap v
 
 ## Quantos estados cabem
 
-Um cristal real é finito. Com $N$ células, as ondas precisam se encaixar no tamanho total, como no anel do capítulo {ch:matrices}, e isso permite exatamente $N$ valores de $\mathbf{k}$ dentro da zona. Cada banda tem então $N$ estados, e cada estado aceita dois elétrons:
+Um cristal real é finito. Com $N$ células, as ondas precisam se encaixar no tamanho total, como no anel do capítulo {ch:eigenvalues}, e isso permite exatamente $N$ valores de $\mathbf{k}$ dentro da zona. Cada banda tem então $N$ estados, e cada estado aceita dois elétrons:
 
 :::eq states-per-band
 

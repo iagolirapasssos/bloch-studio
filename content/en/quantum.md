@@ -85,7 +85,7 @@ That sensitivity is a tool. In the scanning tunnelling microscope, a tip sits le
 
 Choose "Two wells" in the simulation. Each level of the single well splits into two, very close together. With 1 nm wells, a 5 eV wall and 0.3 nm between them, the lowest pair lies at $0.2690$ and $0.2745\ \mathrm{eV}$. Lower the wall and the splitting grows.
 
-You have seen this before. These are two states of equal energy with a coupling $V$, and the splitting is $2V$, as in the chapter {ch:matrices}. The coupling was born from tunnelling. In the lower state the wave has the same sign in both wells, and in the upper one it has opposite signs, with a node in the middle. Replace "well" with "atom" and you have the chemical bond. Replace two wells with $10^{23}$ and you have a band.
+You have seen this before. These are two states of equal energy with a coupling $V$, and the splitting is $2V$, as in the chapter {ch:spectral}. The coupling was born from tunnelling. In the lower state the wave has the same sign in both wells, and in the upper one it has opposite signs, with a node in the middle. Replace "well" with "atom" and you have the chemical bond. Replace two wells with $10^{23}$ and you have a band.
 
 ## The quantum spring
 

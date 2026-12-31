@@ -85,7 +85,7 @@ Essa sensibilidade é uma ferramenta. No microscópio de tunelamento, uma ponta 
 
 Escolha "Dois poços" na simulação. Cada nível do poço sozinho se divide em dois, muito próximos. Com poços de 1 nm, parede de 5 eV e 0,3 nm entre eles, o par mais baixo fica em $0{,}2690$ e $0{,}2745\ \mathrm{eV}$. Baixe a parede e a separação cresce.
 
-Você já viu isso. São dois estados de mesma energia com um acoplamento $V$, e a separação é $2V$, como no capítulo {ch:matrices}. O acoplamento nasceu do tunelamento. O estado de baixo tem a onda com o mesmo sinal nos dois poços, e o de cima tem sinais opostos, com um nó no meio. Troque "poço" por "átomo" e você tem a ligação química. Troque dois poços por $10^{23}$ e você tem uma banda.
+Você já viu isso. São dois estados de mesma energia com um acoplamento $V$, e a separação é $2V$, como no capítulo {ch:spectral}. O acoplamento nasceu do tunelamento. O estado de baixo tem a onda com o mesmo sinal nos dois poços, e o de cima tem sinais opostos, com um nó no meio. Troque "poço" por "átomo" e você tem a ligação química. Troque dois poços por $10^{23}$ e você tem uma banda.
 
 ## A mola quântica
 
