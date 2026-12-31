@@ -16,3 +16,4 @@ Programas usados para gerar os dados de `js/sims/dft-data.js` e as tabelas dos c
 | `si_dfpt.py`, `si_fonon_elastico.py` | fônon óptico por dois caminhos e constantes elásticas |
 | `grafeno_bandas.py`, `grafeno_ajuste1.py`, `grafeno_ajuste2.py` | bandas π e os ajustes de tight binding |
 | `h2_curvas.py`, `atomizacao.py` | moléculas com o PySCF |
+| `si_fonons.py`, `si_dispersao.py`, `si_dilatacao.py` | fônons em três redes, curvas de dispersão e densidade de modos, calor específico e dilatação quase-harmônica (`js/sims/ph-data.js`) |

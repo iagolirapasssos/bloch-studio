@@ -38,7 +38,7 @@ async function flows() {
   yes('capítulo atual marcado', await p.locator('.side a[aria-current]').count() === 1);
   await p.locator('[data-setlang=es]').click(); await at(p, /\/es\/quantum/); yes('troca de idioma mantém o capítulo', (await p.locator('h1').textContent()).includes('Mecánica')); await p.goBack(); await at(p, /\/pt\/quantum/); yes('voltar', (await p.locator('h1').textContent()).includes('Mecânica'));
   await p.keyboard.press('/'); await p.locator('.sheet input').fill('tunelamento'); yes('busca acha', await p.locator('.sheet a, .sheet [data-term]').count() >= 1); await p.keyboard.press('Escape');
-  await p.locator('[data-done]').click(); await p.goto(`${base}pt/index.html`); yes('progresso guardado', await p.locator('a.done').count() >= 1); await c.close();
+  await p.locator('[data-done]').click(); await p.goto(`${base}pt/index.html`); await p.locator('a.done').first().waitFor({ state: 'attached', timeout: 8000 }).catch(() => 0); yes('progresso guardado', await p.locator('a.done').count() >= 1); await c.close();
 }
 const jobs = process.env.ONLY === 'flows' ? [flows()] : [...MODES.flatMap((m) => LANGS.map((l) => sweep(l, m))), flows()];
 (await Promise.allSettled(jobs)).forEach((r) => { if (r.status === 'rejected') bad.push(String(r.reason).slice(0, 400)); });

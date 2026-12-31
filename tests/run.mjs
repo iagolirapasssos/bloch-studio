@@ -16,6 +16,8 @@ import * as QM from '../js/sims/qm.js';
 import * as DF from '../js/sims/dft.js';
 import { tbError } from '../js/sims/dfts.js';
 import { EOS, SIB } from '../js/sims/dft-data.js';
+import * as PH from '../js/sims/ph.js';
+import { SIDOS, QHA } from '../js/sims/ph-data.js';
 let ok = 0; const bad = [];
 const is = (name, got, want, tol) => { if (Math.abs(got - want) <= tol) ok++; else bad.push(`${name}: ${got}, esperado ${want} ± ${tol}`); };
 const yes = (name, v) => { if (v) ok++; else bad.push(name); };
@@ -104,4 +106,11 @@ is('PBE em s = 1', DF.FX.pbe(1), 1.172, 1e-3); is('PBEsol em s = 1', DF.FX.pbeso
 for (const [f, g] of [['lda', 0.499], ['pbe', 0.64]]) is(`gap do silício, ${f}`, Math.min(...SIB[f].map((q) => q[4])), g, 0.01);
 is('grafeno, um salto', tbError({ t: 2.57 }), 0.29, 2e-3); is('grafeno, um salto perto de K', tbError({ t: 2.35, z: 1 }), 0.107, 2e-3); is('grafeno, três saltos perto de K', tbError({ t: 3.36, u: 0.22, w: 0.42, z: 1 }), 0.024, 1e-3); is('os mesmos três na faixa inteira', tbError({ t: 3.36, u: 0.22, w: 0.42 }), 2.5, 0.01);
 is('fônon congelado do silício', Math.sqrt(((2.384 + 2.296) * 1e-3 / 0.01871 ** 2) * 16.0218 / (28.0855 / 2 * 1.66053907e-27)) / (2 * Math.PI * 2.99792458e10), 508.8, 1);
+// ---- vibrações e calor
+{ const w = (q, o) => PH.chain2(q, o).map((m) => m.w); is('corrente: acústico em k = 0', w(0, { m2: 3 })[0], 0, 1e-7); is('corrente: óptico em k = 0', w(0, { m2: 3 })[1], Math.sqrt(2 * (1 + 1 / 3)), 1e-9); is('corrente: borda, pesado', w(1, { m2: 3 })[0], Math.sqrt(2 / 3), 1e-7); is('corrente: borda, leve', w(1, { m2: 3 })[1], Math.SQRT2, 1e-7); is('corrente de massas iguais, dobrada', w(0.6, {})[0], 2 * Math.sin(0.6 * Math.PI / 4), 1e-9);
+  for (const q of [0.13, 0.5, 0.87]) { const s = Math.sin(q * Math.PI / 2) ** 2; const b = 1 + 1 / 3; const r = Math.sqrt(b * b - 4 / 3 * s); is(`fórmula do livro, q = ${q}`, w(q, { m2: 3 })[0], Math.sqrt(b - r), 1e-9); is(`fórmula do livro, óptico, q = ${q}`, w(q, { m2: 3 })[1], Math.sqrt(b + r), 1e-9); } }
+is('Debye no quente', PH.debye(5000, 645), 3 * PH.R0, 0.03); is('Debye no frio: T³', PH.debye(5, 645) / (12 * Math.PI ** 4 / 5 * PH.R0 * (5 / 645) ** 3), 1, 1e-3); is('Einstein no quente', PH.einstein(5000, 500), 3 * PH.R0, 0.03);
+[[100, 7.52], [200, 15.76], [300, 19.89]].forEach(([T, c]) => is(`calor específico do silício a ${T} K`, PH.cvDos(T, SIDOS), c, 0.03)); [[100, 5.71], [200, 15.6], [300, 20.01]].forEach(([T, c]) => is(`Debye 645 a ${T} K`, PH.debye(T, 645), c, 0.01));
+is('condutividade do silício a 300 K', PH.kappa(300), 144, 3); is('parede manda no frio: T³', PH.kappa(1.5) / PH.kappa(0.75), 8, 0.4); is('poço parabólico não dilata', PH.morseMean(0.03, 1, 1, false), 0, 0.02); is('Morse: deslocamento médio', PH.morseMean(0.01, 1, 1) / (3 * 0.01 / 4), 1, 0.06);
+yes('silício calculado encolhe entre 30 e 100 K', QHA.filter(([T]) => T >= 30 && T <= 100).every((r) => r[1] < 0)); yes('e dilata a 300 K', QHA.find(([T]) => T === 300)[1] > 3);
 console.log(`${ok} verificações certas, ${bad.length} erradas`); bad.slice(0, 40).forEach((b) => console.log(`  ${b}`)); process.exit(bad.length ? 1 : 0);

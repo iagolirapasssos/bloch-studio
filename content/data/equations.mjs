@@ -4,10 +4,12 @@ const q = (tex, sym, note) => ({ tex, sym, note });
 import * as algebra from './algebra.mjs';
 import * as quantica from './quantica.mjs';
 import * as dft from './dft.mjs';
+import * as vib from './vib.mjs';
 export const EQUATIONS = {
   ...algebra.EQUATIONS,
   ...quantica.EQUATIONS,
   ...dft.EQUATIONS,
+  ...vib.EQUATIONS,
   wave: q(r`y(x,t) = A\cos(kx - \omega t + \varphi)`, ['A', 'k', 'x', 'omega', 't', 'phi0'], ['Uma onda que anda para a direita: a fase fica igual para quem acompanha a crista.', 'A wave moving to the right: the phase stays equal for whoever follows the crest.', 'Una onda que va hacia la derecha: la fase queda igual para quien acompaña la cresta.']),
   euler: q(r`e^{i\theta} = \cos\theta + i\sin\theta`, ['theta', 'i'], ['Uma seta de comprimento 1 no ângulo θ. O cosseno é a sombra horizontal, e o seno, a vertical.', 'An arrow of length 1 at the angle θ. The cosine is the horizontal shadow and the sine the vertical one.', 'Una flecha de longitud 1 en el ángulo θ. El coseno es la sombra horizontal y el seno la vertical.']),
   'plane-wave': q(r`\psi(\mathbf{r},t) = A\,e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}`, ['A', 'i', 'kvec', 'rvec', 'omega', 't'], ['A mesma onda, em três dimensões e com a seta que gira.', 'The same wave, in three dimensions and with the turning arrow.', 'La misma onda, en tres dimensiones y con la flecha que gira.']),
