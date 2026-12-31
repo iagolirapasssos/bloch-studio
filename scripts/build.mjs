@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 // Monta o site em dist/: uma página de verdade por capítulo e idioma, já com as fórmulas prontas.
 // node scripts/build.mjs          monta
 // node scripts/build.mjs --check  só confere
@@ -242,8 +243,8 @@ for (const d of ['js', 'css', 'fonts']) cpSync(join(ROOT, d), join(DIST, d), { r
 for (const f of readdirSync(join(ROOT, 'static'))) cpSync(join(ROOT, 'static', f), join(DIST, f));
 for (const [f, s] of Object.entries(files)) { mkdirSync(dirname(join(DIST, f)), { recursive: true }); writeFileSync(join(DIST, f), s); }
 const walk = (d, b = '') => readdirSync(join(DIST, d), { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(join(d, e.name), `${b}${e.name}/`) : [`${b}${e.name}`]);
-const all = walk('').filter((f) => f !== 'sw.js');
-const sw = readFileSync(join(ROOT, 'static', 'sw.js'), 'utf8').replace('__VERSION__', `${VERSION}-${Buffer.from(String(Object.values(files).join('').length)).toString('hex').slice(-8)}`).replace('__ASSETS__', JSON.stringify(all.filter((f) => !/^(en|es)\//.test(f) && !/help-(en|es)/.test(f)).map((f) => `./${f}`)));
+const all = walk('').filter((f) => f !== 'sw.js' && !f.includes('licencas/') && f !== 'LICENSE.txt');
+const sw = readFileSync(join(ROOT, 'static', 'sw.js'), 'utf8').replace('__VERSION__', `${VERSION}-${all.reduce((h, f) => h.update(f).update(readFileSync(join(DIST, f))), createHash('sha256')).digest('hex').slice(0, 12)}`).replace('__ASSETS__', JSON.stringify(all.filter((f) => !/^(en|es)\//.test(f) && !/help-(en|es)/.test(f)).map((f) => `./${f}`)));
 writeFileSync(join(DIST, 'sw.js'), sw);
 writeFileSync(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${all.filter((f) => /^(pt|en|es)\/.*html$/.test(f)).map((f) => `<url><loc>${SITE}${f.replace(/index\.html$/, '')}</loc></url>`).join('')}</urlset>\n`);
 writeFileSync(join(DIST, '.nojekyll'), '');

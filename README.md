@@ -42,4 +42,8 @@ Em Settings, Pages, escolha **GitHub Actions** como origem. Depois disso, cada e
 
 ## Licença
 
-MIT, para texto e código. Fontes tipográficas (Hanken Grotesk, Source Serif 4) sob SIL OFL, Material Symbols sob Apache 2.0 e KaTeX sob MIT.
+Grátis para uso não comercial, pela [PolyForm Noncommercial 1.0.0](LICENSE), que vale para o texto e o código: estudo, uso pessoal, pesquisa, escolas e outras instituições de ensino, ONGs e órgãos públicos podem usar, mudar e compartilhar. Para uso comercial, peça autorização ao autor, [Francisco Iago Lira Passos](https://github.com/iagolirapasssos).
+
+A versão publicada até o commit 2b58692, de 31/12/2026, saiu com a licença MIT e continua com ela.
+
+Partes de terceiros mantêm as próprias licenças: Hanken Grotesk e Source Serif 4 sob SIL OFL 1.1, Material Symbols sob Apache 2.0 e KaTeX sob MIT. Os textos estão em [fonts/licencas](fonts/licencas).

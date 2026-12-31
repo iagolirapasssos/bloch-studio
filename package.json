@@ -4,7 +4,7 @@
   "private": true,
   "description": "Livro interativo e gratuito de física do estado sólido, tight binding, DFT e pesquisa científica",
   "type": "module",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check",
