@@ -47,8 +47,8 @@ a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor
 :root[data-theme=dark] .btn:not(.hot){background:var(--tint)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn:not(.hot){background:var(--tint)}}
 .btn.hot{background:var(--glow);color:var(--on-glow)}.btn:hover{filter:brightness(1.08)}
 @media(max-width:860px){.hero-in{grid-template-columns:minmax(0,1fr)}}
-.how,.contents,.vello{width:100%;max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,60px) max(16px,3vw) 0}
-.how h2,.contents h2,.vello h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem);letter-spacing:-.02em;line-height:1.15}
+.how,.contents,.ide{width:100%;max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,60px) max(16px,3vw) 0}
+.how h2,.contents h2,.ide h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem);letter-spacing:-.02em;line-height:1.15}
 .how>div{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px}
 .how h3{display:flex;align-items:center;gap:10px;font-size:1.1rem}.how p{margin-top:6px;color:var(--soft)}.how .ms{color:var(--a)}
 @media(max-width:760px){.how>div{grid-template-columns:minmax(0,1fr)}}
@@ -63,10 +63,10 @@ a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor
 .part li.soon strong{font-weight:500}.part li.soon{color:var(--soft)}
 .soon-n{grid-column:2;color:var(--soft);font-size:.94rem;margin-top:8px;display:flex;align-items:center;gap:8px}
 @media(max-width:860px){.part{grid-template-columns:minmax(0,1fr)}.soon-n{grid-column:1}.part li>a,.part li.soon{grid-template-columns:minmax(0,1fr) 24px}.part li span{grid-column:1}.part li>a::after{grid-column:2;grid-row:1/3}}
-.vello{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;padding-bottom:20px}
-.vello p{margin:10px 0 18px;color:var(--soft);max-width:36em}.vello ul{list-style:none;border-top:1px solid var(--line)}
-.vello li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}.vello li span{display:block;color:var(--soft)}
-@media(max-width:760px){.vello{grid-template-columns:minmax(0,1fr)}}
+.ide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;padding-bottom:20px}
+.ide p{margin:10px 0 18px;color:var(--soft);max-width:36em}.ide ul{list-style:none;border-top:1px solid var(--line)}
+.ide li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}.ide li span{display:block;color:var(--soft)}
+@media(max-width:760px){.ide{grid-template-columns:minmax(0,1fr)}}
 .foot{margin-top:auto;background:var(--deep);color:#b9d2ce;padding:28px max(16px,3vw) calc(28px + env(safe-area-inset-bottom))}.foot p{max-width:1184px;margin:0 auto;font-size:.94rem}.foot p+p{margin-top:6px}
 main{padding-bottom:64px;width:100%}
 
@@ -147,7 +147,7 @@ input[type=range]{width:100%;accent-color:var(--a);height:32px;margin:0}
 .sheet h2{font-size:1.2rem;padding-right:44px}.sheet .ib{position:absolute;right:8px;top:8px}.sheet>*+*{margin-top:14px}.sheet .lab{font-weight:600;margin-bottom:6px}
 .sheet input[type=search],.find input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);padding:0 14px;font-size:1rem}
 .sheet ul{list-style:none}.sheet li a,.sheet li button{display:block;width:100%;padding:11px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.sheet li strong{display:block;color:var(--link)}.sheet li span{color:var(--soft);font-size:.94rem}
-.check{display:flex;gap:12px;align-items:center;min-height:44px}.check input{width:22px;height:22px;accent-color:var(--a)}
+.tick{display:flex;gap:12px;align-items:center;min-height:44px}.tick input{width:22px;height:22px;accent-color:var(--a)}
 .wrap{max-width:47rem;margin:0 auto;padding:40px 16px 0}.wide-w{max-width:56rem}.find{position:relative;display:block;margin:20px 0}.find .ms{position:absolute;left:14px;top:14px;color:var(--soft)}.find input{padding-left:46px}
 .gl>div{padding:14px 0;border-bottom:1px solid var(--line)}.gl dt{font-weight:650;font-size:1.08rem}.gl dd{margin-top:4px;color:var(--soft)}.gl .eff{display:block;margin-top:4px}.gl>div:target{background:var(--tint)}
 .sim-entry{margin-top:32px}.sim-entry>p{margin:8px 4px}.all-refs{margin-top:20px}

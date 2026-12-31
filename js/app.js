@@ -71,7 +71,7 @@ async function openPrefs(btn) {
   await getHelp(); const u = help.ui;
   const box = openSheet(btn, u.reading, `<div><p class="lab" id="p-s">${u.textSize}</p><div class="seg" role="group" aria-labelledby="p-s">${[['1rem', 'A', .85], ['1.125rem', 'A', 1], ['1.3rem', 'A', 1.2], ['1.5rem', 'A', 1.4]].map(([v, t, z]) => `<button type="button" data-size="${v}" style="font-size:${z}rem" aria-label="${v}">${t}</button>`).join('')}</div></div>
 <div><p class="lab" id="p-t">${u.theme}</p><div class="seg" role="group" aria-labelledby="p-t">${[['', u.themeAuto], ['light', u.themeLight], ['dark', u.themeDark]].map(([v, t]) => `<button type="button" data-theme-set="${v}">${t}</button>`).join('')}</div></div>
-<label class="check"><input type="checkbox" id="p-w"${prefs.wide ? ' checked' : ''}>${u.wide}</label>`);
+<label class="tick"><input type="checkbox" id="p-w"${prefs.wide ? ' checked' : ''}>${u.wide}</label>`);
   const paint = () => { box.querySelectorAll('[data-size]').forEach((b) => b.setAttribute('aria-pressed', String((prefs.size || '1.125rem') === b.dataset.size))); box.querySelectorAll('[data-theme-set]').forEach((b) => b.setAttribute('aria-pressed', String((prefs.theme || '') === b.dataset.themeSet))); };
   box.addEventListener('click', (e) => {
     const a = e.target.closest('[data-size]'); const t = e.target.closest('[data-theme-set]');
