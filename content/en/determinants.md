@@ -66,7 +66,7 @@ The solution of $A\mathbf{x} = \mathbf{b}$ can be written with determinants alon
 
 :::eq cramer
 
-The inverse too: $A^{-1} = C^T/\det A$, where $C$ is the matrix of cofactors. These formulas are excellent for **proving** and dreadful for calculating: for $n = 10$, elimination is thousands of times faster. Use Cramer for 2 × 2, for 3 × 3 and when there are letters instead of numbers.
+The inverse too: $A^{-1} = C^T/\det A$, where $C$ is the matrix of cofactors. These formulas are excellent for **proving** and dreadful for calculating: for $n = 10$, elimination is more than a hundred thousand times faster than Cramer by cofactors. Use Cramer for 2 × 2, for 3 × 3 and when there are letters instead of numbers.
 
 :::deep Why Cramer’s rule works
 Write $\mathbf{b} = x_1\mathbf{a}_1 + x_2\mathbf{a}_2 + \dots$, where $\mathbf{a}_j$ are the columns of $A$. Put $\mathbf{b}$ in place of column 1 and use linearity:
@@ -78,7 +78,7 @@ All the terms except the first have two equal columns and vanish.
 
 ## The determinant and electrons
 
-Here mathematics meets chemistry. Swapping two electrons must flip the sign of the wave function, and that is the [[pauli-principle]]. The determinant does this for free. In 1929, John Slater proposed building the wave function of several electrons like this [@slater1929]:
+Here mathematics meets chemistry. Swapping two electrons must flip the sign of the wave function, and that is the [[pauli-principle]]. The determinant does this for free. Heisenberg and Dirac had already written this in 1926. In 1929, John Slater made the determinant the tool for several electrons, and it took his name [@slater1929]:
 
 :::eq slater2
 
@@ -94,7 +94,7 @@ The volume of a crystal cell is also a determinant, with the three lattice vecto
 
 :::deep Answers
 1. $2^3\cdot5 = 40$, because each of the three columns doubles. That of the inverse is $1/5$.
-2. From $M^TM = I$ comes $(\det M)^2 = 1$. The $+$ sign is a rotation, and the $-$ a reflection.
+2. From $M^TM = I$ comes $(\det M)^2 = 1$. The $+$ sign is a rotation, and the $-$ a reflection, alone or combined with a rotation, like inversion.
 3. The determinant of the integers is 2, and the factor is $(a/2)^3$. So $V = a^3/4$: a quarter of the cube, as expected for four points per cube.
 :::
 

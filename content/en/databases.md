@@ -25,7 +25,7 @@ The Materials Project itself warns: PBE underestimates gaps systematically, and 
 A CIF file brings the cell, the space group, the positions and, if it was measured, how. Before using it, check:
 
 1. **Temperature and pressure** of the measurement. The material may have another phase in your case.
-2. **Partial occupancy.** A site with 0.5 Fe and 0.5 Co is an average, and no DFT program accepts half an atom.
+2. **Partial occupancy.** A site with 0.5 Fe and 0.5 Co is an average, and an ordinary DFT calculation asks for whole atoms. Build a larger cell with both, or use a method made for mixtures, such as the virtual crystal.
 3. **Hydrogens.** X-rays hardly see them, and sometimes they are missing from the file ({ch:diffraction}).
 4. **Distances.** Two atoms at 0.8 Å are an error in reading the file.
 
@@ -63,7 +63,7 @@ print(si.get_all_distances(mic=True)[0].round(3))   # 2.352 Å
 
 :::steps From the database to your calculation
 1. Find the material in both types of database, measured and calculated.
-? If the lattices differ by more than 3%, they are not the same phase, or there is an error.
+? If the lattices differ by more than 3%, be suspicious: another phase, or an error. The exception is the distance between layers of a layered material, which PBE gets very wrong.
 2. Write down the identifier, the date and the version of the database.
 ? Databases are recalculated. Today's number may change.
 3. Relax with **your** functional before any other calculation.

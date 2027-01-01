@@ -25,7 +25,7 @@ O paralelepípedo formado pelos três vetores é uma [[unit-cell|célula]]. Empi
 
 :::eq cell-volume
 
-Quando a célula contém exatamente um ponto da rede, ela é [[primitive-cell|primitiva]]: é a menor possível. Existem muitas formas de escolhê-la, todas com o mesmo volume [@delftcryst]. Uma delas é especial. Pegue um ponto da rede e fique com toda a região que está mais perto dele que de qualquer outro. É a [[wigner-seitz]], a única que mostra toda a simetria da rede. No espaço recíproco ela vai trocar de nome para zona de Brillouin.
+Quando a célula contém exatamente um ponto da rede, ela é [[primitive-cell|primitiva]]: é a menor possível. Existem muitas formas de escolhê-la, todas com o mesmo volume [@delftcryst]. Uma delas é especial. Pegue um ponto da rede e fique com toda a região que está mais perto dele que de qualquer outro. É a [[wigner-seitz]], que sempre mostra toda a simetria da rede. No espaço recíproco ela vai trocar de nome para zona de Brillouin.
 
 Muitas vezes a célula primitiva é torta e esconde a simetria. Por isso usa-se também a [[conventional-cell|célula convencional]], maior e mais bonita. A do cobre é um cubo com 4 pontos da rede, e a primitiva tem um quarto desse volume.
 
@@ -39,12 +39,12 @@ Use a primitiva para calcular, porque menos átomos quer dizer matriz menor. Use
 
 - **Cúbica de face centrada (cfc):** cobre, alumínio, prata, ouro. Cada átomo tem 12 vizinhos. É o empilhamento de laranjas.
 - **Cúbica de corpo centrado (ccc):** ferro, tungstênio, sódio. São 8 vizinhos, mais 6 só 15% mais longe.
-- **Hexagonal compacta (hc):** magnésio, zinco. Também 12 vizinhos. A diferença para a cfc é a ordem das camadas: ABAB em vez de ABCABC.
+- **Hexagonal compacta (hc):** magnésio, zinco. Também 12 vizinhos, se as esferas forem perfeitas; no zinco, 6 deles ficam 9% mais longe. A diferença para a cfc é a ordem das camadas: ABAB em vez de ABCABC.
 - **Diamante:** carbono, silício, germânio. Rede cfc com base de dois átomos, em $(0,0,0)$ e $(\frac14,\frac14,\frac14)$. Só 4 vizinhos.
 - **Sal-gema:** NaCl e muitos óxidos. Rede cfc com base de dois íons.
 - **Cloreto de césio:** rede cúbica *simples* com base de dois íons. Parece ccc, mas não é, porque o centro e o canto são átomos diferentes.
 
-Quantas redes diferentes existem? Em três dimensões, Auguste Bravais mostrou que são só 14, agrupadas em 7 sistemas [@iucrbravais; @itahist]. Todo cristal já encontrado usa uma delas. O que varia sem limite é a base.
+Quantas redes diferentes existem? Em três dimensões, Auguste Bravais mostrou que são só 14, agrupadas em 7 sistemas [@iucrbravais; @itahist]. Todo cristal que se repete usa uma delas. O que varia sem limite é a base.
 
 ## Quanto do espaço os átomos ocupam
 

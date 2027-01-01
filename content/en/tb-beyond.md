@@ -48,7 +48,7 @@ In 2005, Charles Kane and Eugene Mele showed that, in graphene, a tiny spin-orbi
 
 ## A magnetic field, with no parameter at all
 
-The field does not change the size of the hoppings. It changes their **phase**: on going around a closed loop, the electron gains a phase equal to the flux inside it, measured in units of $h/e$, the [[flux-quantum]].
+The field does not change the size of the hoppings. It changes their **phase**: on going around a closed loop, the electron gains a phase of $2\pi$ times the flux inside it, measured in units of $h/e$, the [[flux-quantum]].
 
 :::eq peierls
 
@@ -61,7 +61,7 @@ Highlight 1/5: five sub-bands, with the bottom at −2.966. Raise the denominato
 :::steps Can this be seen in the laboratory?
 1. A flux quantum is $h/e = 4136\ \mathrm{T\,nm^2}$. In a crystal with $a = 0{,}25\ \mathrm{nm}$, the cell has $0{,}0625\ \mathrm{nm^2}$.
 ? The sum asks for 66 thousand tesla.
-2. The largest continuous field available to users is 45 T [@maglab].
+2. The largest continuous fields available to users are about 45 T [@maglab].
 ? A factor of a thousand is missing. It is not a matter of waiting for better magnets.
 3. So make the cell larger. Graphene on boron nitride forms a [[moire]] with a period of up to about 13 nm.
 ? The two lattices are almost equal, and the difference repeats only once in a while.

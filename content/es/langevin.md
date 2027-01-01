@@ -1,5 +1,5 @@
 ---
-lead: Un grano en un vaso de agua tiembla sin parar, y nunca se cansa. El líquido lo frena y lo empuja a la vez, y las dos cosas son una sola. Entender esto, en 1905, convenció al mundo de que los átomos existen. Hoy es la base de las simulaciones de casi todo lo que es blando, vivo o pequeño.
+lead: Un grano en un vaso de agua tiembla sin parar, y nunca se cansa. El líquido lo frena y lo empuja a la vez, y las dos cosas son una sola. Entender esto, en 1905, abrió el camino a las medidas que convencieron al mundo de que los átomos existen. Hoy es la base de las simulaciones de casi todo lo que es blando, vivo o pequeño.
 - escribir la ecuación de Langevin y decir qué es cada término
 - usar la relación de Einstein con números reales
 - distinguir vuelo recto de difusión
@@ -7,7 +7,7 @@ lead: Un grano en un vaso de agua tiembla sin parar, y nunca se cansa. El líqui
 ---
 ## Fricción y ruido
 
-Una esfera de una micra en agua sufre billones de choques por segundo. Nadie va a describirlos uno a uno. Paul Langevin, en 1908, separó su efecto en dos: un freno, que es la media, y un ruido, que es el resto.
+Una esfera de una micra en agua sufre unos $10^{19}$ choques por segundo. Nadie va a describirlos uno a uno. Paul Langevin, en 1908, separó su efecto en dos: un freno, que es la media, y un ruido, que es el resto.
 
 :::eq langevin
 

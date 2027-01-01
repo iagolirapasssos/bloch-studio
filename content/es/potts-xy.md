@@ -23,7 +23,7 @@ En la red cuadrada se conoce la frontera: continua hasta $q = 4$, de primer orde
 
 :::sim potts
 
-Con $q = 3$ en $T_c$, el histograma de la energía es una colina ancha. Cambia a $q = 10$ y pulsa "Mezclar". La red tarda, y entonces se decide de golpe. Ahora pulsa "Un solo color" a la misma temperatura: el sistema sigue ordenado. En $T_c$ las dos situaciones son igual de buenas, y cada una es estable durante mucho tiempo. Las dos colinas del histograma son las dos fases.
+Con $q = 3$ en $T_c$, el histograma de la energía es una colina ancha. Cambia a $q = 10$ y pulsa "Mezclar". La red sigue desordenada, y la colina queda a la derecha de la línea discontinua. Ahora pulsa "Un solo color" a la misma temperatura: el sistema sigue ordenado, y la colina aparece a la izquierda. En $T_c$ las dos situaciones son igual de buenas, y cada una es estable durante mucho tiempo. Las dos colinas son las dos fases. Con paciencia, verás la red saltar de una a otra.
 
 :::steps ¿Qué tan fuerte es el salto?
 1. Con $q = 10$, $T_c = 1/\ln(1 + \sqrt{10}) = 0{,}7012$.
@@ -73,7 +73,7 @@ Pulsa "Mezclar" en $T = 0{,}3$ y observa. Los vórtices nacen por docenas, encue
 
 :::eq kt
 
-Ninguna constante del material aparece en la razón. En una película de helio, $\Upsilon$ es la densidad del superfluido, y el salto se midió en los años 1970. En la simulación, compara las dos últimas lecturas: en 0,85 la rigidez aún está por encima de la línea universal, y en 1,0 ya está por debajo. En una red infinita sería exactamente cero.
+Ninguna constante del material aparece en la razón. En una película de helio, $\Upsilon$ es proporcional a la densidad del superfluido, y el salto se midió en los años 1970. En la simulación, compara las dos últimas lecturas: en 0,85 la rigidez aún está por encima de la línea universal, y en 1,0 ya está por debajo. En una red infinita sería exactamente cero.
 
 La fase fría también es extraña. Las correlaciones no quedan constantes, como en una fase ordenada, ni caen como una exponencial, como en una desordenada. Caen como una potencia, en todo el intervalo por debajo de la transición. Es como si el sistema entero se quedara parado en un punto crítico. Y la longitud de correlación, al llegar por arriba, diverge más deprisa que cualquier potencia, como $\exp(c/\sqrt{T - T_{KT}})$ [@tongsft].
 

@@ -33,7 +33,7 @@ Rellena esta ficha para cualquier artículo. Si una línea queda vacía, busca e
 3. En **Estudio**, activa **Bandas** y **Estados en los átomos**. Desactiva **Barrido del gap**.
 ? Son las dos cosas que muestra la figura del artículo.
 4. **Correr**.
-? Aquí tardó 2,4 segundos: gap de 1,247 eV, directo, en $\Gamma$. Nivel de Fermi en $-0{,}261\ \mathrm{eV}$.
+? Aquí tardó 2,4 segundos: gap de 1,247 eV, directo, en $\Gamma$. El tight binding del artículo da 1,27 eV, y la causa de los 0,02 eV no se encontró: anótalo. Nivel de Fermi en $-0{,}261\ \mathrm{eV}$.
 :::
 
 :::steps El gap frente al ancho
@@ -57,12 +57,14 @@ Gaps en electronvoltios. La línea de arriba de cada par es el tight binding reh
 | l-AB, DFT | 1,30 | 0,48 | 0,17 | 0,05 |
 | o-AA, tight binding | 0,68 | 0,23 | 0,07 | 0,003 |
 | o-AA, DFT | 0,74 | 0,18 | 0,01 | |
-| t-AB, tight binding | 1,12 | 0,99 | 0,93 | 0,89 |
-| t-AB, DFT | 1,23 | 1,05 | 0,96 | 0,91 |
+| t-AB (α-β), tight binding | 1,12 | 0,87 | 0,76 | 0,71 |
+| t-AB (α-β), DFT | 1,23 | 1,05 | 0,96 | 0,91 |
+| t-AB (β-β), tight binding | 1,12 | 0,99 | 0,93 | 0,89 |
+| t-AB (β-β), DFT | 1,23 | 0,99 | 0,90 | 0,85 |
 
 Todos los valores, bandas y estados están en la [página de resultados](https://iagolirapasssos.github.io/vello-tb/results/) del proyecto [@vellotb]. Lee la tabla en tres niveles:
 
-- **Tendencia:** las familias l y o cierran el gap con el ancho, y la t casi no lo cierra. El modelo de un parámetro acierta eso solo.
+- **Tendencia:** las familias l y o cierran el gap con el ancho, y la t no lo cierra. El modelo de un parámetro acierta eso, pero en la t-AB (α-β) queda hasta 0,20 eV por debajo de la DFT. Las letras griegas dicen cómo se unen las unidades de naftaleno vecinas: α-β cierra un pentágono, β-β, un hexágono.
 - **Número:** en la l-AB la diferencia típica es de 0,06 eV. Es menor que la incertidumbre de la propia DFT, que suele equivocar gaps por mucho más.
 - **Error relativo:** en el ancho 4, 0,13 frente a 0,05 es un factor de casi tres. Cerca de cero, un error absoluto pequeño esconde una mala predicción.
 

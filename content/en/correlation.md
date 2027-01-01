@@ -30,8 +30,8 @@ What happens halfway? Dynamical mean-field theory, **DMFT**, answers by looking 
 ? Removing the only electron of an atom, or adding a second one.
 2. The central peak is the [[quasiparticle|quasiparticles]]: heavy electrons, with weight $Z$ and mass $m/Z$.
 ? They move, but wait for the neighbour to make room.
-3. With $U = 2D$, $Z = 0.35$. With $U = 3.25D$, $0.035$. Slightly above, the peak vanishes at once.
-? On the way back, the insulator holds until $U$ near $2.75D$. Two solutions in the same range: the transition is first order.
+3. Call $D$ half the width of the band. With $U = 2D$, $Z = 0.35$. With $U = 3.25D$, $0.035$. Slightly above, the peak vanishes at once.
+? On the way back, the insulator holds until $U$ near $3D$. Two solutions in the same range: the transition is first order.
 :::
 
 That is what is seen in V₂O₃. With a little chromium it is an insulator; with pressure, or with titanium, it becomes a metal, and in between both coexist [@mcwhan1973].
@@ -54,7 +54,7 @@ Another route is to build the model. In 2017, Anton Mazurenko and colleagues ass
 
 ## A spin in the middle of the metal
 
-Since the 1930s it was known that gold and copper with a little iron have a resistance that **rises again** in the cold. Jun Kondo explained it in 1964: the spin of the iron scatters the electrons by flipping with them, and this process gets stronger the lower the energy, as $\ln(1/T)$ [@kondo1964]. In the end the electrons form a cloud around the spin and hide it.
+Since the 1930s it was known that the resistance of almost pure gold and copper **rises again** in the cold. In the early 1960s it became clear that a little magnetic impurity, such as iron, was to blame. Jun Kondo explained it in 1964: the spin of the iron scatters the electrons by flipping with them, and this process gets stronger the lower the energy, as $\ln(1/T)$ [@kondo1964]. In the end the electrons form a cloud around the spin and hide it.
 
 With a spin in each cell, **heavy fermions** are born. In CeAl₃, the electronic heat capacity is more than a thousand times that of an ordinary metal: the electrons behave as if they had hundreds of times their mass [@andres1975].
 
@@ -68,12 +68,12 @@ With a spin in each cell, **heavy fermions** are born. In CeAl₃, the electroni
 | small model, exact answer | exact diagonalization, tensor networks, Monte Carlo |
 
 :::care A gap does not prove Mott
-A calculation with antiferromagnetic order doubles the cell and opens a gap even with small $U$. That is a magnetic band insulator. The test for Mott is another: heat above the ordering temperature. If it remains an insulator, with no order at all, repulsion is to blame.
+A calculation with antiferromagnetic order doubles the cell and can open a gap even with small $U$. That is a magnetic band insulator. The test for Mott is another: heat above the ordering temperature. If it remains an insulator, with no order at all, repulsion is to blame.
 :::
 
 ## Exercises
 
-1. An oxide has $t = 0.3$ eV on a square lattice, whose band measures $8t$, and $U = 4$ eV. Is it a metal or an insulator with one electron per atom? How much is $J = 4t^2/U$?
+1. An oxide has $t = 0.3$ eV on a square lattice, whose band measures $8t$, and $U = 4$ eV. Is it a metal or an insulator with one electron per atom? How much is $J = 4t^2/U$, in the convention $H = J\sum\mathbf S_i\cdot\mathbf S_j$?
 2. You measure an electronic heat capacity 5 times larger than that of the DFT calculation. What is the approximate $Z$?
 3. Why does squeezing a Mott insulator usually turn it into a metal?
 

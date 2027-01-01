@@ -61,7 +61,7 @@ La SCAN obedece las 17 condiciones exactas conocidas que un funcional de ese pel
 
 ## Tres enfermedades conocidas
 
-**Autointeracción.** En el simulador de H₂⁺ de {ch:many-body}, hay un solo electrón. Aun así, la PBE falla por 2,2 eV cuando la molécula se separa: la mitad del electrón de cada lado repele a la otra mitad. Perdew y Alex Zunger propusieron en 1981 una corrección que resta eso orbital por orbital [@perdewzunger1981]. Los funcionales comunes dispersan demasiado los electrones, y el defecto pesa en estados d, f, defectos y transferencia de carga [@cohen2008].
+**Autointeracción.** En el simulador de H₂⁺ de {ch:many-body}, hay un solo electrón. Aun así, la PBE falla por 2,2 eV, hacia abajo, cuando la molécula se separa: con medio electrón en cada lado, el intercambio aproximado descuenta más que la repulsión del electrón consigo mismo, y la división sale demasiado barata. Perdew y Alex Zunger propusieron en 1981 una corrección que resta eso orbital por orbital [@perdewzunger1981]. Los funcionales comunes dispersan demasiado los electrones, y el defecto pesa en estados d, f, defectos y transferencia de carga [@cohen2008].
 
 **Correlación fuerte.** La separación del H₂. Vuelve en {ch:gap-problem}.
 

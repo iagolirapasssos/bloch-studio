@@ -40,7 +40,7 @@ An electron hopping on a square lattice can move along $x$ or along $y$, and nei
 
 ## States that do not separate
 
-Not every vector of $V \otimes W$ is a product $a \otimes b$. A product has $m + n$ free numbers, and the space has $mn$. Most states are sums of products and cannot be written otherwise. They are [[entanglement|entangled]].
+Not every vector of $V \otimes W$ is a product $a \otimes b$. A product has $m + n - 1$ free numbers, and the space has $mn$. Most states are sums of products and cannot be written otherwise. They are [[entanglement|entangled]].
 
 The test uses what you already know. Arrange the coefficients $c_{ij}$ in a matrix and calculate the [[svd]]. The result is the Schmidt decomposition [@tongtqm5]:
 

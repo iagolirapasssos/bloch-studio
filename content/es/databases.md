@@ -25,7 +25,7 @@ El propio Materials Project avisa: la PBE subestima los gaps de modo sistemátic
 Un archivo CIF trae la celda, el grupo espacial, las posiciones y, si fue medido, cómo. Antes de usarlo, comprueba:
 
 1. **Temperatura y presión** de la medida. El material puede tener otra fase en tu caso.
-2. **Ocupación parcial.** Un sitio con 0,5 Fe y 0,5 Co es un promedio, y ningún programa de DFT acepta medio átomo.
+2. **Ocupación parcial.** Un sitio con 0,5 Fe y 0,5 Co es un promedio, y un cálculo corriente de DFT pide átomos enteros. Monta una celda mayor con los dos, o usa un método propio para mezclas, como el del cristal virtual.
 3. **Hidrógenos.** Los rayos X casi no los ven, y a veces faltan en el archivo ({ch:diffraction}).
 4. **Distancias.** Dos átomos a 0,8 Å son un error de lectura del archivo.
 
@@ -63,7 +63,7 @@ print(si.get_all_distances(mic=True)[0].round(3))   # 2.352 Å
 
 :::steps De la base a tu cálculo
 1. Encuentra el material en los dos tipos de base, medido y calculado.
-? Si las redes difieren más de 3%, no son la misma fase, o hay un error.
+? Si las redes difieren más de 3%, desconfía: otra fase, o un error. La excepción es la distancia entre capas de un material laminar, que la PBE falla mucho.
 2. Anota el identificador, la fecha y la versión de la base.
 ? Las bases se recalculan. El número de hoy puede cambiar.
 3. Relaja con **tu** funcional antes de cualquier otra cuenta.

@@ -40,7 +40,7 @@ En 1952, Warren Henry midió sales de cromo, hierro y gadolinio cerca del helio 
 
 :::eq heisenberg-h
 
-Con $J > 0$ los vecinos quedan paralelos. Con $J < 0$, opuestos: es el [[antiferromagnet]], cuya magnetización total es cero. En los óxidos el signo suele ser ese, porque los electrones ganan energía saltando por encima del oxígeno, y solo saltan adonde hay sitio para su espín. Philip Anderson lo llamó **superintercambio** [@anderson1950]. El orden alternado se vio en 1949, con neutrones, en el óxido de manganeso: aparecieron picos de Bragg nuevos, de una celda dos veces mayor [@shull1949].
+Con $J > 0$ los vecinos quedan paralelos. Con $J < 0$, opuestos: es el [[antiferromagnet]], cuya magnetización total es cero. En los óxidos el signo suele ser ese, porque los electrones ganan energía saltando por encima del oxígeno, y solo saltan adonde hay sitio para su espín. Es el **superintercambio**, propuesto por Hendrik Kramers en 1934 y desarrollado por Philip Anderson en 1950 [@anderson1950]. El orden alternado se vio en 1949, con neutrones, en el óxido de manganeso: aparecieron picos de Bragg nuevos, de una celda dos veces mayor [@shull1949].
 
 En el hierro los electrones magnéticos también conducen, y la cuenta se hace con bandas. Voltear espines cuesta energía cinética, porque hay que ocupar estados más altos, y ahorra repulsión. Vale la pena cuando hay muchos estados en el nivel de Fermi. Es el criterio de Stoner, $I\,g(E_F) > 1$, y explica por qué son imanes justo los metales con un pico estrecho de electrones $3d$ ahí.
 

@@ -33,7 +33,7 @@ Preencha essa ficha para qualquer artigo. Se uma linha ficar vazia, procure no m
 3. Em **Estudo**, ligue **Bandas** e **Estados nos átomos**. Desligue **Varredura do gap**.
 ? São as duas coisas que a figura do artigo mostra.
 4. **Rodar**.
-? Aqui levou 2,4 segundos: gap de 1,247 eV, direto, em $\Gamma$. Nível de Fermi em $-0{,}261\ \mathrm{eV}$.
+? Aqui levou 2,4 segundos: gap de 1,247 eV, direto, em $\Gamma$. O tight binding do artigo dá 1,27 eV, e a causa dos 0,02 eV não foi achada: anote. Nível de Fermi em $-0{,}261\ \mathrm{eV}$.
 :::
 
 :::steps O gap contra a largura
@@ -57,12 +57,14 @@ Gaps em elétron-volts. A linha de cima de cada par é o tight binding refeito a
 | l-AB, DFT | 1,30 | 0,48 | 0,17 | 0,05 |
 | o-AA, tight binding | 0,68 | 0,23 | 0,07 | 0,003 |
 | o-AA, DFT | 0,74 | 0,18 | 0,01 | |
-| t-AB, tight binding | 1,12 | 0,99 | 0,93 | 0,89 |
-| t-AB, DFT | 1,23 | 1,05 | 0,96 | 0,91 |
+| t-AB (α-β), tight binding | 1,12 | 0,87 | 0,76 | 0,71 |
+| t-AB (α-β), DFT | 1,23 | 1,05 | 0,96 | 0,91 |
+| t-AB (β-β), tight binding | 1,12 | 0,99 | 0,93 | 0,89 |
+| t-AB (β-β), DFT | 1,23 | 0,99 | 0,90 | 0,85 |
 
 Todos os valores, bandas e estados estão na [página de resultados](https://iagolirapasssos.github.io/vello-tb/results/) do projeto [@vellotb]. Leia a tabela em três níveis:
 
-- **Tendência:** as famílias l e o fecham o gap com a largura, e a t quase não fecha. O modelo de um parâmetro acerta isso sozinho.
+- **Tendência:** as famílias l e o fecham o gap com a largura, e a t não fecha. O modelo de um parâmetro acerta isso, mas na t-AB (α-β) fica até 0,20 eV abaixo da DFT. As letras gregas dizem como as unidades de naftaleno vizinhas se ligam: α-β fecha um pentágono, β-β, um hexágono.
 - **Número:** na l-AB a diferença típica é de 0,06 eV. É menor que a incerteza da própria DFT, que costuma errar gaps por muito mais.
 - **Erro relativo:** na largura 4, 0,13 contra 0,05 é um fator de quase três. Perto de zero, o erro absoluto pequeno esconde uma previsão ruim.
 

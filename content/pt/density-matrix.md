@@ -44,7 +44,7 @@ A mistura também aparece sem ignorância nenhuma. Pegue dois spins no singleto,
 
 ## O teste de Bell
 
-Talvez os spins já saiam com as respostas combinadas, como um par de luvas em caixas separadas. John Bell mostrou em 1964 que essa ideia tem consequência medível. Alice escolhe entre dois ângulos, $a$ ou $a'$. Bob, longe, entre $b$ e $b'$. Cada resposta é $\pm1$.
+Talvez os spins já saiam com as respostas combinadas, como um par de luvas em caixas separadas. John Bell mostrou em 1964 que essa ideia tem consequência medível. A versão usada nos laboratórios, de Clauser, Horne, Shimony e Holt, é de 1969. Alice escolhe entre dois ângulos, $a$ ou $a'$. Bob, longe, entre $b$ e $b'$. Cada resposta é $\pm1$.
 
 :::eq chsh
 
@@ -68,7 +68,7 @@ O que Bob faz não muda $\rho_A$. Alice vê caras e coroas ao acaso, haja o que 
 
 Nenhum sistema está isolado. Se o ar em volta bate em um objeto e fica diferente conforme ele está à esquerda ou à direita, objeto e ar se emaranham. Some sobre o ar, e as coerências do objeto somem. É a [[decoherence]] [@zurek2003]. Ela não escolhe um resultado: só transforma a superposição em algo que se comporta como mistura. Por que vemos **um** resultado é uma pergunta de interpretação ainda aberta.
 
-Em um [[qubit]], o estrago se resume a dois tempos. $T_1$: quanto leva para o nível de cima cair. $T_2$: quanto dura a coerência. Perder a energia também apaga a fase, e por isso $T_2 \le 2T_1$. A equação mais geral desse tipo, sem memória do passado, foi achada por Göran Lindblad [@lindblad1976]:
+Em um [[qubit]], o estrago se resume a dois tempos. $T_1$: quanto leva para o nível de cima cair. $T_2$: quanto dura a coerência. Perder a energia também apaga a fase, e por isso $T_2 \le 2T_1$. A equação mais geral desse tipo, sem memória do passado, foi achada em 1976 por Göran Lindblad e, de forma independente, por Gorini, Kossakowski e Sudarshan [@lindblad1976]:
 
 :::eq lindblad-eq
 

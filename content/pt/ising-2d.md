@@ -46,7 +46,8 @@ O expoente $1/8$ é pequeno, e faz uma coisa surpreendente. Em $T = 2{,}2$, a ap
 | 2,0 | 0,911 |
 | 2,2 | 0,785 |
 | 2,26 | 0,613 |
-| 2,269 | 0 |
+| 2,269 | 0,377 |
+| $T_c = 2{,}26919$ | 0 |
 
 ## Na sua tela
 
@@ -55,7 +56,7 @@ O expoente $1/8$ é pequeno, e faz uma coisa surpreendente. Em $T = 2{,}2$, a ap
 Siga este roteiro, com calma:
 
 1. Em $T = 1{,}5$, aperte "Embaralhar". Manchas aparecem, crescem e se engolem. Às vezes o sistema para em duas faixas, e fica assim por muito tempo. Isso não é equilíbrio, é o caminho até ele.
-2. Suba para $T = 3{,}5$. A figura vira um chuvisco. Os valores medidos batem com os exatos entre parênteses em poucos segundos.
+2. Suba para $T = 3{,}5$. A figura vira um chuvisco. A energia medida bate com a exata, entre parênteses, em poucos segundos. A magnetização fica um pouco acima de zero, porque a rede é finita.
 3. Ponha $T = 2{,}27$ e espere. Há manchas de todos os tamanhos, dentro de outras manchas. A magnetização passeia sem se decidir, e a média medida não bate com a exata. Não é defeito: a rede é finita, e a simulação ficou lenta.
 4. Ainda ali, troque Metropolis por Wolff. A figura muda por inteiro a cada quadro. A diferença entre os dois algoritmos é assunto de {ch:criticality}.
 5. Em $T = 1{,}8$, com tudo alinhado para cima, leve o campo a $-0{,}1$. O sistema resiste. De repente uma mancha para baixo passa de certo tamanho e toma tudo. É assim que uma gota se forma em um vapor, e que um disco magnético perde um bit.
@@ -70,7 +71,7 @@ Em uma rede finita, a magnetização média com sinal é zero em qualquer temper
 
 ## O modelo saiu do papel
 
-Durante décadas, um ímã de uma única camada foi só um exercício. Em um plano, spins livres para girar em qualquer direção não podem se ordenar acima do zero absoluto, resultado conhecido como teorema de Mermin e Wagner [@tongsft]. Só há saída se o cristal prender os spins a um eixo, e isso é exatamente o modelo de Ising.
+Durante décadas, ímãs de uma única camada só existiram no papel ou presos à superfície de outro cristal. Em um plano, spins livres para girar em qualquer direção não podem se ordenar acima do zero absoluto, resultado conhecido como teorema de Mermin e Wagner [@tongsft]. Com interações de curto alcance, a saída é o cristal preferir um eixo. Restam então dois sentidos, e a transição passa a ser do tipo do modelo de Ising.
 
 Em 2016, um grupo coreano mostrou que o FePS₃ mantém a ordem magnética até uma camada, com temperatura de cerca de 118 K, quase igual à do cristal grosso, e comparou os dados com a solução de Onsager [@lee2016]. Em 2017 veio o CrI₃: uma camada só é um ímã de Ising até 45 K, contra 61 K no cristal [@huang2017]. Hoje, esses materiais são candidatos a memórias e a dispositivos em que uma tensão elétrica controla o magnetismo, tema de {ch:two-d}.
 

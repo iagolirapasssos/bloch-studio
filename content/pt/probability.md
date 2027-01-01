@@ -16,7 +16,7 @@ A raiz da variância, $\sigma$, chama-se desvio padrão e tem a mesma unidade de
 Agora some muitos sorteios. Se eles são [[independent]], isto é, se um não muda as chances do outro, vale uma regra simples: as médias se somam, e as variâncias também. Os desvios padrão, não. É essa diferença que faz a física estatística funcionar.
 
 :::idea A raiz que salva tudo
-Com $N$ sorteios iguais, a soma cresce como $N$ e a largura como $\sqrt{N}$. A incerteza relativa cai como $1/\sqrt{N}$. Com $N = 100$, ela é da ordem de 10%. Com os $10^{22}$ átomos de um grão de sal, é de uma parte em cem bilhões. Por isso uma mesa não treme, embora os seus átomos tremam sem parar.
+Com $N$ sorteios iguais, a soma cresce como $N$ e a largura como $\sqrt{N}$. A incerteza relativa cai como $1/\sqrt{N}$. Com $N = 100$, ela é da ordem de 10%. Com os $10^{18}$ átomos de um grão de sal, é de uma parte em um bilhão. Por isso uma mesa não treme, embora os seus átomos tremam sem parar.
 :::
 
 ## O passeio aleatório

@@ -23,7 +23,7 @@ On the square lattice the border is known: continuous up to $q = 4$, first order
 
 :::sim potts
 
-With $q = 3$ at $T_c$, the histogram of the energy is one broad hill. Change to $q = 10$ and press "Shuffle". The lattice hesitates, and then makes up its mind all at once. Now press "One colour only" at the same temperature: the system stays ordered. At $T_c$ both situations are equally good, and each one is stable for a long time. The two hills in the histogram are the two phases.
+With $q = 3$ at $T_c$, the histogram of the energy is one broad hill. Change to $q = 10$ and press "Shuffle". The lattice stays disordered, and the hill sits to the right of the dashed line. Now press "One colour only" at the same temperature: the system stays ordered, and the hill appears on the left. At $T_c$ both situations are equally good, and each one is stable for a long time. The two hills are the two phases. With patience, you will see the lattice jump from one to the other.
 
 :::steps How strong is the jump?
 1. With $q = 10$, $T_c = 1/\ln(1 + \sqrt{10}) = 0{,}7012$.
@@ -73,7 +73,7 @@ Which quantity should be measured, if the magnetization is zero on both sides? T
 
 :::eq kt
 
-No constant of the material appears in the ratio. In a film of helium, $\Upsilon$ is the density of the superfluid, and the jump was measured in the 1970s. In the simulation, compare the last two readouts: at 0.85 the stiffness is still above the universal line, and at 1.0 it is already below it. In an infinite lattice it would be exactly zero.
+No constant of the material appears in the ratio. In a film of helium, $\Upsilon$ is proportional to the density of the superfluid, and the jump was measured in the 1970s. In the simulation, compare the last two readouts: at 0.85 the stiffness is still above the universal line, and at 1.0 it is already below it. In an infinite lattice it would be exactly zero.
 
 The cold phase is strange too. The correlations neither stay constant, as in an ordered phase, nor fall as an exponential, as in a disordered one. They fall as a power, across the whole range below the transition. It is as if the entire system stood still at a critical point. And the correlation length, approached from above, diverges faster than any power, as $\exp(c/\sqrt{T - T_{KT}})$ [@tongsft].
 

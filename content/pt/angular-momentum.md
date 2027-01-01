@@ -60,7 +60,7 @@ Para dois spins ½, $\mathbf{S}_1\cdot\mathbf{S}_2$ vale $\tfrac12(2 - \tfrac34 
 
 :::sim twospins
 
-Aumente o campo. O tripleto se abre em três, e em $g\mu_BB = J$ o estado $|{\uparrow\uparrow}\rangle$ passa a ser o de menor energia: o par antiferromagnético vira um ímã de repente. Ligue agora a diferença de campo entre os dois spins. O singleto e o tripleto do meio se misturam. Em pares de pontos quânticos, essa mistura controlada serve de qubit.
+Aumente o campo. O tripleto se abre em três, e em $g\mu_BB = J$ o estado $|{\uparrow\uparrow}\rangle$, em que a seta marca o sentido do ímã de cada elétron, passa a ser o de menor energia: o par antiferromagnético vira um ímã de repente. Ligue agora a diferença de campo entre os dois spins. O singleto e o tripleto do meio se misturam. Em pares de pontos quânticos, essa mistura controlada serve de qubit.
 
 ## Exercícios
 

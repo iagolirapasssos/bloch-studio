@@ -64,7 +64,7 @@ Um modelo real tem muitos parâmetros além de $K$: acoplamentos entre segundos 
 No ponto crítico de Ising, só duas direções são relevantes: a temperatura e o campo. Todas as outras são irrelevantes. Um material e um modelo de brinquedo começam em lugares muito distantes, e o fluxo leva os dois ao mesmo ponto [@tongsft]. **É essa a explicação da [[universality]].** A química está escrita nas direções que desaparecem.
 
 :::idea O teorema central do limite era isto
-Some variáveis aos pares e reescale por $\sqrt2$. Repita. Quase toda distribuição de variância finita caminha para o mesmo ponto fixo: a curva em sino. Os detalhes do sorteio original são irrelevantes, no sentido técnico da palavra. O capítulo {ch:probability} já tinha um grupo de renormalização escondido [@sethna].
+Tome variáveis de média zero, some-as aos pares e reescale por $\sqrt2$. Repita. Quase toda distribuição de variância finita caminha para o mesmo ponto fixo: a curva em sino. Os detalhes do sorteio original são irrelevantes, no sentido técnico da palavra. O capítulo {ch:probability} já tinha um grupo de renormalização escondido [@sethna].
 :::
 
 ## Quatro menos épsilon

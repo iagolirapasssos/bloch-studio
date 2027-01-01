@@ -41,7 +41,7 @@ Only averages can be compared with the laboratory, and $\langle\psi(t)|\hat A|\p
 
 :::eq heisenberg-eq
 
-It looks like classical mechanics, and it reveals two things. **Whatever commutes with $\hat H$ is conserved.** And, for a particle in a potential, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ and $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: the averages follow Newton’s law. This is Ehrenfest’s theorem, and it explains why a ball does not need quantum mechanics.
+It looks like classical mechanics, and it reveals two things. **Whatever commutes with $\hat H$ is conserved.** And, for a particle in a potential, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ and $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: the average momentum changes with the average of the force. This is Ehrenfest’s theorem. If the packet is narrow compared with the distance over which the force varies, the averages follow Newton’s law, and that is why a ball does not need quantum mechanics.
 
 ## The Bloch sphere
 

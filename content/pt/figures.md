@@ -16,7 +16,7 @@ Em 1984, William Cleveland e Robert McGill testaram com que precisão as pessoas
 1. posição em uma escala comum
 2. comprimento, direção, ângulo
 3. área
-4. volume e tom de cor
+4. volume, e por último a claridade e a força da cor
 
 Por isso o que é importante vai para a posição, e a cor fica para separar grupos. Pizzas pedem ângulos, e barras em 3D pedem volumes: o leitor erra, e a culpa é do gráfico.
 
@@ -68,10 +68,10 @@ A tela imita a visão sem o cone verde com o modelo de Machado, Oliveira e Ferna
 ```
 import numpy as np, matplotlib.pyplot as plt
 e, gap = np.loadtxt("dados/limpos/agnr13.csv", delimiter=",", unpack=True)
-fig, ax = plt.subplots(figsize=(3.35, 2.4))          # 8.5 cm
+fig, ax = plt.subplots(figsize=(3.35, 2.4), layout="constrained")   # 8.5 cm
 ax.plot(e, gap, "o-", ms=4, lw=1)
 ax.set(xlabel="Deformação (%)", ylabel="Gap (eV)", ylim=(0, None))
-fig.savefig("figuras/gap.pdf", bbox_inches="tight")
+fig.savefig("figuras/gap.pdf")
 ```
 
 :::vello Figuras da IDE

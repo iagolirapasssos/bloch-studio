@@ -13,7 +13,7 @@ Durante anos, medidas em semicondutores não se repetiam de um laboratório para
 
 ## Um elétron a mais, quase solto
 
-O fósforo está à direita do silício na tabela periódica. Quatro dos seus cinco elétrons fazem as ligações. O quinto sobra, preso só pela carga $+e$ do núcleo. É um átomo de hidrogênio dentro do cristal, com duas diferenças: a massa é a efetiva, e a atração é enfraquecida pela permissividade do silício. O átomo que doa se chama [[donor]].
+O fósforo está à direita do silício na tabela periódica. Quatro dos seus cinco elétrons fazem as ligações. O quinto sobra, preso só pela carga $+e$ que o íon tem a mais. É um átomo de hidrogênio dentro do cristal, com duas diferenças: a massa é a efetiva, e a atração é enfraquecida pela permissividade do silício. O átomo que doa se chama [[donor]].
 
 :::eq shallow-donor
 

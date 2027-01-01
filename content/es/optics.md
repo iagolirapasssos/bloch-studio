@@ -11,7 +11,7 @@ Parte de la luz vuelve en la superficie. Parte se absorbe en el camino. El resto
 
 :::eq beer-lambert
 
-El silicio refleja cerca de un tercio de la luz roja, porque tiene $n = 3{,}94$ a 600 nm [@pvsi]. De ahí viene el gris metálico, y por eso toda célula solar lleva una capa antirreflectante. Lo que entra se absorbe en distancias muy distintas:
+El silicio refleja cerca de un tercio de la luz naranja, porque tiene $n = 3{,}94$ a 600 nm [@pvsi]. De ahí viene el gris metálico, y por eso toda célula solar lleva una capa antirreflectante. Lo que entra se absorbe en distancias muy distintas:
 
 | luz | $\alpha$ (cm⁻¹) | $1/\alpha$ |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ Esto crea estados **por debajo** del gap, y líneas finas en el espectro. Roger 
 | cristal | unión | a 300 K |
 | --- | --- | --- |
 | GaAs | 4 meV | deshecho por el calor |
-| Cu₂O | cerca de 100 meV | sobrevive |
+| Cu₂O | cerca de 150 meV | sobrevive |
 | lámina de WS₂ | 320 meV [@chernikov2014] | manda en el espectro |
 
 :::story Un átomo de dos micrómetros
-En 2014, Tomasz Kazimierczuk y colegas vieron en el óxido de cobre excitones con número cuántico hasta $n = 25$. El mayor supera los 2 micrómetros de punta a punta: un "átomo" del tamaño de una bacteria, con miles de millones de átomos de verdad dentro [@kazimierczuk2014].
+En 2014, Tomasz Kazimierczuk y colegas vieron en el óxido de cobre excitones con número cuántico hasta $n = 25$. El mayor supera los 2 micrómetros de punta a punta: un "átomo" del tamaño de una bacteria, con cientos de miles de millones de átomos de verdad dentro [@kazimierczuk2014].
 :::
 
 En láminas de un átomo de espesor la unión crece mucho, porque el par queda confinado en un plano y hay menos material para apantallarlo. Ya no es la serie del hidrógeno: el apantallamiento depende de la distancia [@chernikov2014].
@@ -78,7 +78,7 @@ Y está el caso más limpio de todos: una lámina de grafeno absorbe $\pi e^2/(4
 El método más común es el gráfico de Tauc: traza $(\alpha\hbar\omega)^2$ contra la energía, prolonga la recta y lee el gap en el eje. Para un gap indirecto, usa $(\alpha\hbar\omega)^{1/2}$.
 
 :::care Tres gaps con el mismo nombre
-El **gap óptico** ya descuenta la unión del excitón. El **gap fundamental** es el de soltar electrón y hueco, medido por fotoemisión. El **gap de Kohn y Sham** es el del cálculo corriente de DFT, y suele ser el menor (capítulo {ch:gap-problem}). En una lámina de WS₂ los dos primeros difieren en 0,3 eV. Di siempre cuál de ellos está en tu tabla.
+El **gap óptico** ya descuenta la unión del excitón. El **gap fundamental** es el de soltar electrón y hueco, medido por fotoemisión directa e inversa, o por efecto túnel. El **gap de Kohn y Sham** es el del cálculo corriente de DFT, y suele ser el menor (capítulo {ch:gap-problem}). En una lámina de WS₂ los dos primeros difieren en 0,3 eV. Di siempre cuál de ellos está en tu tabla.
 :::
 
 Para calcular un espectro con excitones, la receta tiene tres pisos: DFT, luego GW para corregir el gap, luego la ecuación de Bethe y Salpeter, que hace que electrón y hueco se atraigan [@rohlfing2000]. Es caro, y es lo que se puede comparar con el laboratorio.

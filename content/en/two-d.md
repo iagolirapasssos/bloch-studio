@@ -48,7 +48,7 @@ We redid this calculation for the book, with the parameters of Mikito Koshino an
 
 :::sim magic
 
-In such a narrow band the electrons have almost no kinetic energy, and repulsion rules. In 2018, Pablo Jarillo-Herrero's group measured devices at 1.1° and found an insulator where band theory would give a metal [@cao2018b], and, next to it, superconductivity up to 1.7 K, with only $10^{11}$ electrons per cm² [@cao2018].
+In such a narrow band the electrons have almost no kinetic energy, and repulsion rules. In 2018, Pablo Jarillo-Herrero's group measured devices at 1.1° and found an insulator where band theory would give a metal [@cao2018b], and, next to it, superconductivity up to 1.7 K, with only some $10^{11}$ carriers per cm², counted from the insulator [@cao2018].
 
 :::care What this calculation lacks
 The continuum model ignores the repulsion, which at the magic angle is larger than the band width. It also ignores that the sheets deform and that the angle varies within the same sample. It says **where** to look. What is found there needs another theory.
@@ -58,7 +58,7 @@ In sheets of WSe₂ on WS₂, the moiré exists even without turning, because th
 
 ## How many there are
 
-In 2018, Nicolas Mounet and colleagues ran more than a hundred thousand known crystals through DFT and found 1036 that exfoliate easily [@mounet2018]. The open database C2DB has structure, stability, bands and responses of thousands of sheets, real or imagined [@haastrup2018].
+In 2018, Nicolas Mounet and colleagues started from more than a hundred thousand known crystals, picked out by geometry some 5600 made of layers, ran those through DFT and found 1036 that exfoliate easily [@mounet2018]. The open database C2DB has structure, stability, bands and responses of thousands of sheets, real or imagined [@haastrup2018].
 
 Before choosing a material from a database, check three columns: the energy above the most stable phase, the absence of phonons with imaginary frequency (chapter {ch:phonons}) and the functional used for the gap (chapter {ch:gap-problem}).
 

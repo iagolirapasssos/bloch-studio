@@ -61,9 +61,9 @@ Put the wire in a magnetic field. It pushes the electrons sideways, and charge p
 
 :::eq hall
 
-The time $\tau$ is gone. Only the count is left, and with it the toughest test of the model. The table shows how many electrons per atom the measurement indicates, next to the valence [@ritchie2021]:
+The time $\tau$ is gone. Only the count is left, and with it the toughest test of the model. The table divides the number of carriers that the measurement indicates by the number of valence electrons. If the model were right, it would give 1 for all [@ritchie2021]:
 
-| Metal | Valence | Measured by the Hall effect |
+| Metal | Valence | Measured divided by expected |
 |---|---|---|
 | Sodium | 1 | 1.2 |
 | Copper | 1 | 1.5 |
@@ -71,12 +71,12 @@ The time $\tau$ is gone. Only the count is left, and with it the toughest test o
 | Beryllium | 2 | −0.2 |
 | Aluminium | 3 | −0.3 |
 
-Sodium, copper and silver pass. In beryllium and aluminium **the sign is reversed**: the current behaves as if made of positive charges. No negative ball does that. The explanation has a name, [[hole|hole]], and waits for you in the chapter {ch:bands}.
+Sodium, copper and silver pass. In beryllium, and in aluminium in a strong magnetic field, **the sign is reversed**: the current behaves as if made of positive charges. No negative ball does that. The explanation has a name, [[hole|hole]], and waits for you in the chapter {ch:bands}.
 
-The second formula is another count, with light. Displace all the electrons at once: the ions pull them back, and the whole set oscillates at the plasma frequency. In aluminium, with three electrons per atom, the sum gives $\hbar\omega_p = 15{,}8\ \mathrm{eV}$, equal to the measured value [@ritchie2021]. The three electrons are there. The trouble is in how they respond to the magnetic field.
+The second formula is another count, with light. Displace all the electrons at once: the ions pull them back, and the whole set oscillates at the plasma frequency. In aluminium, with three electrons per atom, the sum gives $\hbar\omega_p = 15.8\ \mathrm{eV}$, and the measured value is close to 15.3 [@ritchie2021]. The three electrons are there. The trouble is in how they respond to the magnetic field.
 
 :::idea What is left of Drude’s model
-The formula $\sigma = ne^2\tau/m$ survives throughout solid state physics, with three corrections. The $\tau$ is the time between collisions with **defects and vibrations**, not with atoms. The mass becomes the [[effective-mass]]. And only the electrons at the Fermi level count.
+The formula $\sigma = ne^2\tau/m$ survives throughout solid state physics, with two corrections. The $\tau$ is the time between collisions with **defects and vibrations**, not with atoms. The mass becomes the [[effective-mass]]. The $n$ is still the total, although the current is carried by the electrons at the Fermi level: the chapter {ch:transport} shows why.
 :::
 
 :::check
@@ -90,11 +90,11 @@ A very pure copper wire, at 4 K, has a resistivity a thousand times smaller than
 - The time between collisions | It depends on the material and the temperature, not on the field.
 + The drift velocity | Yes. And with it, the current.
 - The conductivity | It does not depend on the field. That is Ohm’s law.
-? Why does the lamp light at once, if the drift is tenths of a millimetre per second?
+? Why does the lamp light at once, if the drift is hundredths of a millimetre per second?
 + Because the field settles almost at the speed of light and moves all the electrons together | Yes. The electrons of the filament were already there.
 - Because some electrons are very fast and arrive first | No electron needs to make the trip.
 - Because the wire is short | With a wire one kilometre long it would be the same.
-? The Hall effect of aluminium has the reversed sign. What does that mean?
+? In a strong field, the Hall effect of aluminium has the reversed sign. What does that mean?
 - That aluminium conducts through protons | The protons are locked in the nuclei.
 - That the measurement is wrong | The result repeats in many laboratories and in other metals.
 + That free electrons are not enough to describe the metal | Right. The crystal changes the response of the electron.

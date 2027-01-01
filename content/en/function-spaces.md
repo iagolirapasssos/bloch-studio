@@ -30,7 +30,7 @@ On an interval of length $L$, with fixed ends, the functions $u_n(x) = \sqrt{2/L
 
 $$\frac{2}{L}\int_0^L \sin\frac{m\pi x}{L}\,\sin\frac{n\pi x}{L}\,dx = \delta_{mn}$$
 
-And every reasonable function is a sum of them, with coefficients that come from the inner product, like the shadow of a vector on an axis:
+And every reasonable function is a sum of them, with coefficients that come from the inner product, $c_n = \int u_n^*(x)\,f(x)\,dx$, like the shadow of a vector on an axis. For a function of period $a$, the waves $e^{i2\pi nx/a}$ are used, and it is customary to put the $1/a$ in the coefficient:
 
 :::eq fourier-coef
 
@@ -97,7 +97,7 @@ Not everything carries over without care. A Hermitian operator may have no eigen
 :::deep Answers
 1. $\int_{-1}^1 x\,dx = 0$, and $\int_0^1 x\,dx = 1/2$. Orthogonality depends on the interval.
 2. $9$ and $0$. In general, $\delta(2x) = \tfrac12\delta(x)$.
-3. $1$, $x$ and $x^2 - \tfrac13$: the Legendre polynomials, up to a factor. They are the angular part of the hydrogen orbitals.
+3. $1$, $x$ and $x^2 - \tfrac13$: the Legendre polynomials, up to a factor. With $x = \cos\theta$, they are the angular part of the hydrogen orbitals that are symmetric about the $z$ axis.
 :::
 
 ## Test what stayed

@@ -58,20 +58,20 @@ Now a miniature research question: what does a vacancy do to graphene?
 4. Turn on **Bands** and **States on the atoms**, turn off **Light** and **Conductance**, and run.
 ? Turning off what does not answer the question saves time and avoids distraction.
 5. Look for the flat band at zero and see on which atoms it lives.
-? In an independent calculation, the state stays at zero at every $\mathbf{k}$, with 100% of the weight on B. The next level starts at 0.80 eV with $5\times5$ and at 0.54 eV with $7\times7$: that interval depends on the size of the cell, and so it is **not** a property of an isolated vacancy.
+? In an independent calculation, the state stays at zero at every $\mathbf{k}$, with 100% of the weight on B. The next level starts at 0.67 eV with $5\times5$ and at 0.42 eV with $7\times7$, at the K point of the smaller zone: that interval depends on the size of the cell, and so it is **not** a property of an isolated vacancy.
 :::
 
 The calculation ignores that the atoms around the hole move, and that a half-filled state at zero energy tends to become magnetic. Write that next to the result. An honest calculation comes with the list of what was left out.
 
 ## Repeating with a program
 
-Pressing buttons ten times gives ten chances of a mistake. The **VelloScript** tab runs the same study inside a loop. This is the example of the project’s guide, which calculates the gap of thirteen nanotubes and draws the plot:
+Pressing buttons ten times gives ten chances of a mistake. The **VelloScript** tab runs the same study inside a loop. This program, adapted from the project’s guide, calculates the gap of thirteen nanotubes and draws the plot:
 
 ```
 let gaps = []
 for n in 4..=16 {
   let r = await study({
-    model: "graphene-pz",
+    model: {use: "graphene-pz", frames: "scalar"},
     structure: {build: {kind: "nanotube", n: n, m: 0, cells: 1}},
     study: {optics: false, transport: false, energy: false}
   })
@@ -80,14 +80,14 @@ for n in 4..=16 {
 plot("Gap of (n, 0) tubes", {"n": Array.from({length: 13}, (_, i) => i + 4), "Gap (eV)": gaps}, {dots: true})
 ```
 
-You already know what to expect: values close to zero at 6, 9, 12 and 15, and the others falling as $1/n$. If that is not what you see, the fault lies with the program, the model or your prediction, and finding out which of the three is the work.
+You already know what to expect: values close to zero at 6, 9, 12 and 15, and the others falling as $1/n$. If that is not what you see, the fault lies with the program, the model or your prediction, and finding out which of the three is the work. Then remove the option `frames`, which here switches the curvature off, and see what changes.
 
 ## Keeping
 
 A result that cannot be redone is not a result. Save the project file, and not only the figure: it holds the structure, the model and all the options. Note the version of the program. The data leave as CSV, JSON or HDF5, and the **Article** tab writes a draft with the methods, equations and references of what was calculated. It is a draft: the final text and the responsibility are yours.
 
 :::check
-Run the cases $n = 9$ and $n = 10$ of the loop and compare with the chapter {ch:ribbons-tubes}. With $t = 2{,}7\ \mathrm{eV}$ and a flat sheet, the values are 0 and 0.95 eV. Small differences come from the curvature, which the program takes into account when the axes of the orbitals follow the surface. Look for that option under **Model**.
+Run the cases $n = 9$ and $n = 10$ of the loop and compare with the chapter {ch:ribbons-tubes}. With $t = 2{,}7\ \mathrm{eV}$ and a flat sheet, the values are 0 and 0.95 eV. Without programming, they ask for **Model > Axes of the orbitals** set to **no angles**. On automatic, the orbitals follow the surface, and this model, which has no σ part, exaggerates the curvature: it gives about 0.20 and 0.75 eV.
 :::
 
 ## Test what stayed

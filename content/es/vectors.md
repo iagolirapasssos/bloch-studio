@@ -36,7 +36,7 @@ Un [[vector-space]] es cualquier conjunto en el que se puede sumar y multiplicar
 
 La lista parece burocracia, pero rinde: todo lo que se demuestre solo con ella vale para **todos** los espacios a la vez. He aquí cuatro:
 
-- **Listas de $n$ números reales, $\mathbb{R}^n$, o complejos, $\mathbb{C}^n$.** La mecánica cuántica usa los complejos, y no por capricho: hay experimentos en red en los que una teoría solo con números reales predice resultados distintos [@renou2021].
+- **Listas de $n$ números reales, $\mathbb{R}^n$, o complejos, $\mathbb{C}^n$.** La mecánica cuántica usa los complejos, y no por capricho: hay experimentos en red en los que una teoría solo con números reales, que una sistemas con la misma regla, predice resultados distintos [@renou2021].
 - **Polinomios de grado hasta 2.** Suma $1 + x$ con $3x^2$ y el resultado sigue siendo un polinomio de grado hasta 2.
 - **Matrices 2 × 2.** Se suman elemento a elemento.
 - **Funciones de onda.** Si $\psi_1$ y $\psi_2$ son estados posibles, $\alpha\psi_1 + \beta\psi_2$ también lo es. Los físicos lo llaman [[superposition]].

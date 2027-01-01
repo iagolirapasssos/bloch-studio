@@ -42,11 +42,11 @@ Resolva $10^{-4}x + y = 1$ e $x + y = 2$ guardando só três algarismos. A respo
 
 ## Uma, nenhuma ou infinitas
 
-O número de pivôs é o [[rank]] da matriz, $r$. Ele conta quantas equações dizem algo novo e decide tudo:
+O número de pivôs é o [[rank]] da matriz, $r$. Ele conta quantas equações dizem algo novo e, junto com o lado direito, decide tudo:
 
 | Situação | Sinal na escada | Soluções |
 | --- | --- | --- |
-| posto igual ao número de incógnitas | um pivô em cada coluna | uma |
+| posto igual ao número de incógnitas, sem contradição | um pivô em cada coluna | uma |
 | linha $0 = c$, com $c \neq 0$ | o lado direito contradiz as linhas | nenhuma |
 | colunas sem pivô, sem contradição | $n - r$ incógnitas livres | infinitas |
 

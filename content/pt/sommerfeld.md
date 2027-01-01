@@ -1,5 +1,5 @@
 ---
-lead: Troque uma única peça do modelo de Drude, a estatística, e quase tudo entra no lugar. Os elétrons são férmions e enchem os estados de baixo para cima. O último deles anda a mais de mil quilômetros por segundo, mesmo no zero absoluto, e só os da beirada participam da festa.
+lead: Troque uma única peça do modelo de Drude, a estatística, e quase tudo entra no lugar. Os elétrons são férmions e enchem os estados de baixo para cima. O último deles anda a cerca de mil quilômetros por segundo, mesmo no zero absoluto, e só os da beirada participam da festa.
 - calcular a energia, a temperatura e a velocidade de Fermi de um metal
 - explicar por que os elétrons quase não guardam calor
 - separar elétrons e vibrações em uma medida de calor específico
@@ -68,7 +68,7 @@ Quanto calor os elétrons do cobre guardam a 300 K? $\gamma T = 0{,}695\times10^
 O gás de Sommerfeld conserta o calor, a velocidade e a razão de Lorenz. Mesmo assim, quatro perguntas simples ficam de pé:
 
 - Por que o diamante não conduz, se tem mais elétrons por volume que o cobre?
-- Por que o sinal do efeito Hall se inverte no berílio e no alumínio?
+- Por que o sinal do efeito Hall se inverte no berílio e, em campo forte, no alumínio?
 - Por que o elétron anda 39 nm sem esbarrar nos átomos?
 - Por que o berílio guarda só um terço do calor previsto?
 

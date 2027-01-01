@@ -30,7 +30,7 @@ Em um intervalo de comprimento $L$, com as pontas presas, as funções $u_n(x) =
 
 $$\frac{2}{L}\int_0^L \sin\frac{m\pi x}{L}\,\sin\frac{n\pi x}{L}\,dx = \delta_{mn}$$
 
-E toda função razoável é uma soma delas, com coeficientes que saem do produto interno, como a sombra de um vetor em um eixo:
+E toda função razoável é uma soma delas, com coeficientes que saem do produto interno, $c_n = \int u_n^*(x)\,f(x)\,dx$, como a sombra de um vetor em um eixo. Para uma função de período $a$, usam-se as ondas $e^{i2\pi nx/a}$, e é costume pôr o $1/a$ no coeficiente:
 
 :::eq fourier-coef
 
@@ -97,7 +97,7 @@ Nem tudo passa sem cuidado. Um operador hermitiano pode não ter autovetor algum
 :::deep Respostas
 1. $\int_{-1}^1 x\,dx = 0$, e $\int_0^1 x\,dx = 1/2$. A ortogonalidade depende do intervalo.
 2. $9$ e $0$. Em geral, $\delta(2x) = \tfrac12\delta(x)$.
-3. $1$, $x$ e $x^2 - \tfrac13$: os polinômios de Legendre, a menos de um fator. São a parte angular dos orbitais do hidrogênio.
+3. $1$, $x$ e $x^2 - \tfrac13$: os polinômios de Legendre, a menos de um fator. Com $x = \cos\theta$, são a parte angular dos orbitais do hidrogênio com simetria em torno do eixo $z$.
 :::
 
 ## Teste o que ficou

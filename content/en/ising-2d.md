@@ -46,7 +46,8 @@ The exponent $1/8$ is small, and it does something surprising. At $T = 2{,}2$, o
 | 2.0 | 0.911 |
 | 2.2 | 0.785 |
 | 2.26 | 0.613 |
-| 2.269 | 0 |
+| 2.269 | 0.377 |
+| $T_c = 2.26919$ | 0 |
 
 ## On your screen
 
@@ -55,7 +56,7 @@ The exponent $1/8$ is small, and it does something surprising. At $T = 2{,}2$, o
 Follow this script, without hurrying:
 
 1. At $T = 1{,}5$, press "Shuffle". Patches appear, grow and swallow each other. Sometimes the system stops in two stripes, and stays like that for a long time. That is not equilibrium; it is the road to it.
-2. Go up to $T = 3{,}5$. The picture becomes a drizzle. The measured values match the exact ones in brackets within a few seconds.
+2. Go up to $T = 3{,}5$. The picture becomes a drizzle. The measured energy matches the exact one, in brackets, within a few seconds. The magnetization stays slightly above zero, because the lattice is finite.
 3. Set $T = 2{,}27$ and wait. There are patches of every size, inside other patches. The magnetization wanders without making up its mind, and the measured mean does not match the exact one. It is not a fault: the lattice is finite, and the simulation has become slow.
 4. Still there, switch from Metropolis to Wolff. The whole picture changes at every frame. The difference between the two algorithms is the subject of {ch:criticality}.
 5. At $T = 1{,}8$, with everything aligned upwards, take the field to $-0{,}1$. The system resists. Suddenly a downward patch passes a certain size and takes everything. This is how a droplet forms in a vapour, and how a magnetic disk loses a bit.
@@ -70,7 +71,7 @@ On a finite lattice, the mean magnetization with its sign is zero at any tempera
 
 ## The model left the page
 
-For decades a magnet of a single layer was only an exercise. In a plane, spins free to turn in any direction cannot order above absolute zero, a result known as the Mermin-Wagner theorem [@tongsft]. The only way out is for the crystal to tie the spins to an axis, and that is exactly the Ising model.
+For decades, magnets of a single layer existed only on paper or stuck to the surface of another crystal. In a plane, spins free to turn in any direction cannot order above absolute zero, a result known as the Mermin-Wagner theorem [@tongsft]. With short-range interactions, the way out is for the crystal to prefer an axis. Two directions are then left, and the transition becomes of the Ising type.
 
 In 2016 a Korean group showed that FePS₃ keeps its magnetic order down to one layer, with a temperature of about 118 K, almost the same as in the thick crystal, and compared the data with Onsager's solution [@lee2016]. In 2017 came CrI₃: a single layer is an Ising magnet up to 45 K, against 61 K in the crystal [@huang2017]. Today these materials are candidates for memories and for devices in which a voltage controls magnetism, a topic of {ch:two-d}.
 

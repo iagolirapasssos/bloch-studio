@@ -58,20 +58,20 @@ Agora uma pergunta de pesquisa em miniatura: o que uma vacância faz com o grafe
 4. Ligue **Bandas** e **Estados nos átomos**, desligue **Luz** e **Condutância**, e rode.
 ? Desligar o que não responde à pergunta economiza tempo e evita distração.
 5. Procure a banda plana em zero e veja em que átomos ela mora.
-? Em uma conta independente, o estado fica em zero em todo $\mathbf{k}$, com 100% do peso em B. O nível seguinte começa em 0,80 eV com $5\times5$ e em 0,54 eV com $7\times7$: esse intervalo depende do tamanho da célula, e portanto **não** é uma propriedade de uma vacância isolada.
+? Em uma conta independente, o estado fica em zero em todo $\mathbf{k}$, com 100% do peso em B. O nível seguinte começa em 0,67 eV com $5\times5$ e em 0,42 eV com $7\times7$, no ponto K da zona menor: esse intervalo depende do tamanho da célula, e portanto **não** é uma propriedade de uma vacância isolada.
 :::
 
 O cálculo ignora que os átomos em volta do buraco se deslocam, e que um estado meio cheio em energia zero tende a ficar magnético. Escreva isso ao lado do resultado. Um cálculo honesto vem com a lista do que ficou de fora.
 
 ## Repetir com um programa
 
-Apertar botões dez vezes produz dez chances de errar. A aba **VelloScript** roda o mesmo estudo dentro de um laço. Este é o exemplo do guia do projeto, que calcula o gap de treze nanotubos e desenha o gráfico:
+Apertar botões dez vezes produz dez chances de errar. A aba **VelloScript** roda o mesmo estudo dentro de um laço. Este programa, adaptado do guia do projeto, calcula o gap de treze nanotubos e desenha o gráfico:
 
 ```
 let gaps = []
 for n in 4..=16 {
   let r = await study({
-    model: "graphene-pz",
+    model: {use: "graphene-pz", frames: "scalar"},
     structure: {build: {kind: "nanotube", n: n, m: 0, cells: 1}},
     study: {optics: false, transport: false, energy: false}
   })
@@ -80,14 +80,14 @@ for n in 4..=16 {
 plot("Gap of (n, 0) tubes", {"n": Array.from({length: 13}, (_, i) => i + 4), "Gap (eV)": gaps}, {dots: true})
 ```
 
-Você já sabe o que esperar: valores perto de zero em 6, 9, 12 e 15, e os outros caindo com $1/n$. Se não for isso, a culpa é do programa, do modelo ou da sua previsão, e descobrir qual das três é o trabalho.
+Você já sabe o que esperar: valores perto de zero em 6, 9, 12 e 15, e os outros caindo com $1/n$. Se não for isso, a culpa é do programa, do modelo ou da sua previsão, e descobrir qual das três é o trabalho. Depois, tire a opção `frames`, que aqui desliga a curvatura, e veja o que muda.
 
 ## Guardar
 
 Um resultado que não pode ser refeito não é um resultado. Salve o arquivo do projeto, e não só a figura: ele contém a estrutura, o modelo e todas as opções. Anote a versão do programa. Os dados saem em CSV, JSON ou HDF5, e a aba **Artigo** escreve um rascunho com métodos, equações e referências do que foi calculado. É um rascunho: o texto final e a responsabilidade são seus.
 
 :::check
-Rode os casos $n = 9$ e $n = 10$ do laço e compare com o capítulo {ch:ribbons-tubes}. Com $t = 2{,}7\ \mathrm{eV}$ e folha plana, os valores são 0 e 0,95 eV. Pequenas diferenças vêm da curvatura, que o programa leva em conta quando os eixos dos orbitais seguem a superfície. Procure essa opção em **Modelo**.
+Rode os casos $n = 9$ e $n = 10$ do laço e compare com o capítulo {ch:ribbons-tubes}. Com $t = 2{,}7\ \mathrm{eV}$ e folha plana, os valores são 0 e 0,95 eV. Sem programar, eles pedem **Modelo > Eixos dos orbitais** em **sem ângulos**. No automático, os orbitais seguem a superfície, e este modelo, que não tem a parte σ, exagera a curvatura: dá cerca de 0,20 e 0,75 eV.
 :::
 
 ## Teste o que ficou

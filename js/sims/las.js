@@ -23,7 +23,7 @@ export const combo = {
   },
 };
 // ---------- a matriz mexe no plano ----------
-const PRE = { rot: [0.87, -0.5, 0.5, 0.87], shear: [1, 1, 0, 1], proj: [0.5, 0.5, 0.5, 0.5], flip: [0, 1, 1, 0], scale: [1.5, 0, 0, 0.7], sing: [1, 0.5, 2, 1] };
+const PRE = { rot: [0.8, -0.6, 0.6, 0.8], shear: [1, 1, 0, 1], proj: [0.5, 0.5, 0.5, 0.5], flip: [0, 1, 1, 0], scale: [1.5, 0, 0, 0.7], sing: [1, 0.5, 2, 1] };
 const EL = (id, v, n, h) => C(id, v, -2, 2, 0.1, T(`Elemento ${n}`, `Element ${n}`, `Elemento ${n}`), h, T('move uma das colunas, e a grade inteira vai junto.', 'it moves one of the columns, and the whole grid follows.', 'mueve una de las columnas, y toda la cuadrícula la sigue.'));
 export const grid2d = {
   id: 'grid2d', title: T('A matriz move o plano inteiro', 'The matrix moves the whole plane', 'La matriz mueve el plano entero'),

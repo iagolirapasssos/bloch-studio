@@ -101,7 +101,7 @@ Volte a esta tabela sempre que um nome aparecer. As provas das propriedades est�
 | Projetor | $P^2 = P = P^\dagger$ | autovalores 0 e 1 | medida, estados ocupados |
 | Permutação | um único 1 por linha e coluna | é ortogonal | partículas idênticas |
 | Nilpotente | $M^k = 0$ para algum $k$ | todos os autovalores são 0 | operadores que criam e destroem elétrons |
-| Positiva definida | $\mathbf{v}^\dagger M\mathbf{v} > 0$ | autovalores positivos | sobreposição $S$, estabilidade |
+| Positiva definida | $\mathbf{v}^\dagger M\mathbf{v} > 0$ para todo $\mathbf{v} \neq \mathbf{0}$ | autovalores positivos | sobreposição $S$, estabilidade |
 | Tridiagonal | só três diagonais | autovalores rápidos de achar | cadeia de átomos, poço em uma malha |
 | Circulante | cada linha é a anterior deslocada | ondas planas são os autovetores | anel de átomos, teorema de Bloch |
 | Estocástica | elementos $\ge 0$, colunas somam 1 | um autovalor é 1 | cadeias de Markov |

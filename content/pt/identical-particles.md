@@ -47,7 +47,7 @@ $J_{ab}$, a integral **direta**, é a repulsão entre duas nuvens de carga: fís
 1. O estado completo, espaço vezes spin, é antissimétrico. Logo espaço simétrico anda com o spin antissimétrico, o [[singlet]], e espaço antissimétrico, com o [[triplet]].
 ? O spin decide a forma da parte espacial, sem que haja força nenhuma sobre ele.
 2. $E_{\text{singleto}} = E_0 + J_{ab} + K_{ab}$ e $E_{\text{tripleto}} = E_0 + J_{ab} - K_{ab}$, com $K_{ab} > 0$.
-? No tripleto os elétrons se evitam, e se repelem menos.
+? Com os mesmos orbitais, os elétrons do tripleto se evitam e se repelem menos. No átomo de verdade os orbitais se reajustam, e o ganho aparece como mais atração do núcleo.
 3. A diferença $2K_{ab}$ pode ser escrita como uma energia entre spins: $-2K_{ab}\,\mathbf{S}_1\cdot\mathbf{S}_2/\hbar^2$, mais uma constante.
 ? $\mathbf{S}_1\cdot\mathbf{S}_2$ vale $\hbar^2/4$ e $-3\hbar^2/4$: a distância é 1.
 4. No hélio excitado, $1s2s$, o tripleto fica 0,80 eV abaixo do singleto [@nisthe].
@@ -81,7 +81,7 @@ Não há uma quinta força na natureza. Há a repulsão elétrica de sempre, cal
 - Qualquer coisa | A simetria não deixa escolha.
 ? Por que o tripleto do hélio excitado tem energia menor?
 - Porque os spins se atraem magneticamente | Esse efeito é dez mil vezes menor.
-+ Porque nele os elétrons ficam mais longe um do outro | Isso. A repulsão elétrica média cai.
++ Porque a troca muda a forma das nuvens e, nele, os elétrons ficam mais presos ao núcleo | Isso. Com orbitais fixos parece que só a repulsão cai; no átomo de verdade, o que mais conta é a atração do núcleo.
 - Porque tem menos elétrons | São dois nos dois casos.
 ? O que um único determinante de Slater deixa de fora?
 - O princípio de Pauli | Ele está embutido no determinante.

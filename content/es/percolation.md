@@ -1,5 +1,5 @@
 ---
-lead: Cierra enlaces de una red al azar, uno por uno. Durante mucho tiempo no pasa nada. Entonces, de repente, hay un camino de punta a punta. La percolación es la transición de fase más simple que existe, y su versión con tiempo describe epidemias, incendios y la llegada de la turbulencia.
+lead: Abre enlaces de una red al azar, uno por uno. Durante mucho tiempo no pasa nada. Entonces, de repente, hay un camino de punta a punta. La percolación es la transición de fase más simple que existe, y su versión con tiempo describe epidemias, incendios y la llegada de la turbulencia.
 - definir el umbral de percolación y el parámetro de orden
 - usar los exponentes exactos de dos dimensiones
 - explicar qué es un estado absorbente

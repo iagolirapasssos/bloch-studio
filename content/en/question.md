@@ -76,7 +76,7 @@ If there is no answer in ten days, write again, with the same courtesy. Full inb
 :::quiz
 ? Which of these is a research question?
 - Study of electronic properties of MoS₂ | It is a topic.
-+ Does a MoS₂ bilayer still have a direct gap under 2% strain? | Right. There is a yes, a no and a way to find out.
++ Does a MoS₂ monolayer still have a direct gap under 2% strain? | Right. There is a yes, a no and a way to find out.
 - Why does the universe exist? | The reasonable attack is missing.
 ? When should you write what would refute the hypothesis?
 + Before calculating | Exactly.

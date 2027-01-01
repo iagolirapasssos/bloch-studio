@@ -11,7 +11,7 @@ Parte da luz volta na superfície. Parte é absorvida no caminho. O resto sai do
 
 :::eq beer-lambert
 
-O silício reflete cerca de um terço da luz vermelha, porque tem $n = 3{,}94$ a 600 nm [@pvsi]. É dali que vem o cinza metálico, e por isso toda célula solar leva uma camada antirreflexo. O que entra é absorvido em distâncias muito diferentes:
+O silício reflete cerca de um terço da luz laranja, porque tem $n = 3{,}94$ a 600 nm [@pvsi]. É dali que vem o cinza metálico, e por isso toda célula solar leva uma camada antirreflexo. O que entra é absorvido em distâncias muito diferentes:
 
 | luz | $\alpha$ (cm⁻¹) | $1/\alpha$ |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ Isso cria estados **abaixo** do gap, e linhas finas no espectro. Roger Elliott m
 | cristal | ligação | a 300 K |
 | --- | --- | --- |
 | GaAs | 4 meV | desfeito pelo calor |
-| Cu₂O | cerca de 100 meV | sobrevive |
+| Cu₂O | cerca de 150 meV | sobrevive |
 | folha de WS₂ | 320 meV [@chernikov2014] | manda no espectro |
 
 :::story Um átomo de dois micrômetros
-Em 2014, Tomasz Kazimierczuk e colegas viram no óxido de cobre éxcitons com número quântico até $n = 25$. O maior deles passa de 2 micrômetros de ponta a ponta: um "átomo" do tamanho de uma bactéria, com bilhões de átomos de verdade dentro [@kazimierczuk2014].
+Em 2014, Tomasz Kazimierczuk e colegas viram no óxido de cobre éxcitons com número quântico até $n = 25$. O maior deles passa de 2 micrômetros de ponta a ponta: um "átomo" do tamanho de uma bactéria, com centenas de bilhões de átomos de verdade dentro [@kazimierczuk2014].
 :::
 
 Em folhas de um átomo de espessura a ligação cresce muito, porque o par fica preso em um plano e há menos material para blindá-lo. Não é mais a série do hidrogênio: a blindagem depende da distância [@chernikov2014].
@@ -78,7 +78,7 @@ E há o caso mais limpo de todos: uma folha de grafeno absorve $\pi e^2/(4\pi\va
 O método mais comum é o gráfico de Tauc: trace $(\alpha\hbar\omega)^2$ contra a energia, prolongue a reta e leia o gap no eixo. Para um gap indireto, use $(\alpha\hbar\omega)^{1/2}$.
 
 :::care Três gaps com o mesmo nome
-O **gap óptico** já desconta a ligação do éxciton. O **gap fundamental** é o de soltar elétron e buraco, medido por fotoemissão. O **gap de Kohn e Sham** é o do cálculo comum de DFT, e costuma ser o menor (capítulo {ch:gap-problem}). Em uma folha de WS₂ os dois primeiros diferem em 0,3 eV. Diga sempre qual deles está na sua tabela.
+O **gap óptico** já desconta a ligação do éxciton. O **gap fundamental** é o de soltar elétron e buraco, medido por fotoemissão direta e inversa, ou por tunelamento. O **gap de Kohn e Sham** é o do cálculo comum de DFT, e costuma ser o menor (capítulo {ch:gap-problem}). Em uma folha de WS₂ os dois primeiros diferem em 0,3 eV. Diga sempre qual deles está na sua tabela.
 :::
 
 Para calcular um espectro com éxcitons, a receita é em três andares: DFT, depois GW para corrigir o gap, depois a equação de Bethe e Salpeter, que põe elétron e buraco para se atrair [@rohlfing2000]. É caro, e é o que dá para comparar com o laboratório.

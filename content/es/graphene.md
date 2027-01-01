@@ -39,7 +39,7 @@ Es un [[dirac-cone]]. Un electrón común tiene energía $\hbar^2k^2/2m$. Aquí 
 La descripción se hizo famosa en 2005, cuando dos grupos midieron el efecto Hall cuántico en la lámina y encontraron la secuencia propia de esas partículas [@novoselov2005]. La lámina se había aislado un año antes [@novoselov2004]. La revisión de Castro Neto y colaboradores [@castroneto2009] reúne lo que se deduce del cono.
 
 :::idea Por qué el contacto no se deshace
-Una perturbación pequeña desplaza el cono, pero no abre gap, si trata a A y B de la misma manera. El contacto está protegido por dos simetrías juntas: la de inversión, que intercambia A y B, y la de inversión temporal. Rompe la primera, y el gap se abre. Es lo que hace el segundo control de la simulación, y lo que ocurre en el nitruro de boro, donde A es boro y B es nitrógeno.
+Una perturbación pequeña, que no cambia la celda ni afecta al espín, desplaza el cono, pero no abre gap, si trata a A y B de la misma manera. Sin contar el espín, el contacto está protegido por dos simetrías juntas: la de inversión, que intercambia A y B, y la de inversión temporal. Rompe la primera, y el gap se abre. Es lo que hace el segundo control de la simulación, y lo que ocurre en el nitruro de boro, donde A es boro y B es nitrógeno.
 :::
 
 ## Lo que el modelo acierta y lo que no

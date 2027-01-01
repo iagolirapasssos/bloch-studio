@@ -38,7 +38,7 @@ Juntos, eles definem um [[orbital]]. O elétron tem ainda o [[spin]], com dois v
 
 :::sim orbital
 
-Use a simulação para conferir a regra dos nós. O orbital de número $n$ e momento $\ell$ tem $n - \ell - 1$ esferas onde a onda se anula, e $\ell$ planos ou cones [@zwiebachh]. O 2s tem uma esfera, o 2p tem um plano, o 3d tem dois planos. O total é sempre $n - 1$, como no poço do capítulo anterior.
+Use a simulação para conferir a regra dos nós. O orbital de número $n$ e momento $\ell$ tem $n - \ell - 1$ esferas onde a onda se anula, e $\ell$ planos ou cones [@zwiebachh]. O 2s tem uma esfera, o 2p tem um plano, o 3d xz tem dois planos, e o 3d z², dois cones. O total é sempre $n - 1$, como no poço de {ch:quantum}.
 
 Olhe também para o gráfico da direita. No 1s do hidrogênio, a distância mais provável é $53\ \mathrm{pm}$, exatamente $a_0$. Aumente a carga para $Z = 6$: o orbital encolhe seis vezes. É o que acontece com os elétrons internos de um átomo de carbono, que ficam colados ao núcleo e não participam de nada.
 

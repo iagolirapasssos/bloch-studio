@@ -77,7 +77,7 @@ El proyecto **Nuevo > Nanocinta de 7 filas: tight binding y DFT** calcula la mis
 + la mitad | Eso es. $E_g$ varía con $1/d$.
 - el doble | Es lo contrario: más ancho, más cerca del grafeno.
 ? En el modelo de un solo salto, la cinta armchair de 8 líneas no tiene gap. La DFT encuentra uno. ¿Qué le falta al modelo?
-- Más vecinos lejanos | Solos, no lo explican.
+- Segundos vecinos | Desplazan las bandas, pero casi no abren gap. Los terceros, sí, también ayudan.
 + Enlaces distintos en el borde | Sí. Un salto mayor en el borde ya abre el gap.
 - Orbitales d del carbono | No intervienen cerca del nivel de Fermi.
 :::

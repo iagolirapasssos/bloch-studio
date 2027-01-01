@@ -24,7 +24,7 @@ Aplique um campo constante. O $k$ cresce sem parar, chega à beirada da zona e r
 Com "nunca", o vaivém é perfeito. Escolha colisões a cada 0,3 ps, menos de um período, e o elétron é devolvido ao fundo da banda antes de completar a volta. Surge uma deriva. **São as colisões que permitem uma corrente contínua.**
 
 :::steps Por que isso não acontece em um fio de cobre
-1. Em um fio comum, o campo é da ordem de $1\ \mathrm{V/m}$. Com $a = 0{,}3\ \mathrm{nm}$, o período é $T_B = 13{,}8\ \mathrm{\mu s}$.
+1. Em um fio comum, o campo é bem menor que $1\ \mathrm{V/m}$. Mesmo com $1\ \mathrm{V/m}$ e $a = 0{,}3\ \mathrm{nm}$, o período seria $T_B = 13{,}8\ \mathrm{\mu s}$.
 ? $h/e = 4{,}14\times10^{-15}\ \mathrm{V\,s}$, dividido por $3\times10^{-10}\ \mathrm{V}$.
 2. O tempo entre colisões é $2{,}5\times10^{-14}\ \mathrm{s}$.
 ? O elétron percorre um pedaço de $2\times10^{-9}$ da zona antes de recomeçar.
@@ -52,7 +52,7 @@ Para elétrons livres, $g(E_F) = 3n/2E_F$ e $E_F = \tfrac12mv_F^2$. Então $\tfr
 
 As fontes de colisão somam as suas taxas: $1/\tau = 1/\tau_{\text{defeitos}} + 1/\tau_{\text{vibrações}}$. É a regra de Matthiessen, uma boa aproximação. Os defeitos não dependem da temperatura. As vibrações, sim: acima da temperatura ambiente há um número delas proporcional a $T$, e a resistividade dos metais cresce em linha reta. No frio elas somem, e sobra um piso que mede a pureza da amostra.
 
-Nos semicondutores a história se inverte. O tempo entre colisões também cai com o calor, mas o número de portadores cresce como uma exponencial e ganha a disputa.
+Nos semicondutores puros a história se inverte. O tempo entre colisões também cai com o calor, mas o número de portadores cresce como uma exponencial e ganha a disputa.
 
 ## Calcular de verdade
 
@@ -62,7 +62,7 @@ As bandas saem de tight binding ou DFT. Delas saem $v$ e $g(E)$ sem nenhum parâ
 Com $\tau$ constante, um programa entrega $\sigma/\tau$. Publicar $\sigma$ em siemens por metro exige dizer de onde veio o $\tau$. Um artigo que não diz isso não pode ser reproduzido.
 :::
 
-Em um campo magnético, a segunda equação faz $\mathbf{k}$ andar em círculos sobre a [[fermi-surface]], sem mudar de energia. Contar essas órbitas em campos fortes é a maneira clássica de medir a forma dela. E há um termo que falta na primeira equação, ligado à geometria das ondas $u_{\mathbf{k}}$. Ele fica para o capítulo {ch:topology}.
+Em um campo magnético, a segunda equação faz $\mathbf{k}$ dar voltas sobre a [[fermi-surface]], em um plano perpendicular ao campo, sem mudar de energia. Contar essas órbitas em campos fortes é a maneira clássica de medir a forma dela. E há um termo que falta na primeira equação, ligado à geometria das ondas $u_{\mathbf{k}}$. Ele fica para o capítulo {ch:topology}.
 
 ## Teste o que ficou
 

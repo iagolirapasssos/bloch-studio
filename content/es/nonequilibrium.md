@@ -31,8 +31,8 @@ En un muelle que se vuelve 5 veces más duro, $\Delta F = \tfrac12\ln5 = 0{,}805
 2. El trabajo disipado es $2 - 0{,}805 = 1{,}2\,k_BT$.
 ? Es lo que se perdió por tener prisa.
 3. Reduce las repeticiones a 100 y sortea varias veces. La estimación de Jarzynski baila.
-? Depende de las pocas repeticiones con $W$ cerca de cero. Con 100 intentos, a veces no aparecen.
-4. Regla práctica: el número de repeticiones necesario crece como $e^{W_{dis}/k_BT}$. Con $20\,k_BT$ de disipación, serían $5\times10^8$.
+? Con 100 intentos, la estimación todavía falla unos $0{,}08\,k_BT$. Aquí las repeticiones que deciden, con $W$ cerca de cero, son comunes. Cuando son raras, el error es mucho mayor.
+4. Regla práctica: el número de repeticiones necesario crece como $e^{W_{dis}/k_BT}$. Aquí $W_{dis}$ es el del proceso hecho al revés. Si es de $20\,k_BT$, serán $5\times10^8$.
 ? El propio artículo de 1997 avisa: el método solo es práctico cuando la fluctuación del trabajo no es mucho mayor que $k_BT$ [@jarzynski1997]. Una igualdad exacta puede ser inútil en la práctica.
 :::
 

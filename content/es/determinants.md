@@ -66,7 +66,7 @@ La solución de $A\mathbf{x} = \mathbf{b}$ puede escribirse solo con determinant
 
 :::eq cramer
 
-La inversa también: $A^{-1} = C^T/\det A$, donde $C$ es la matriz de los cofactores. Son fórmulas excelentes para **demostrar** y pésimas para calcular: para $n = 10$, la eliminación es miles de veces más rápida. Usa Cramer en 2 × 2, en 3 × 3 y cuando haya letras en vez de números.
+La inversa también: $A^{-1} = C^T/\det A$, donde $C$ es la matriz de los cofactores. Son fórmulas excelentes para **demostrar** y pésimas para calcular: para $n = 10$, la eliminación es más de cien mil veces más rápida que Cramer por cofactores. Usa Cramer en 2 × 2, en 3 × 3 y cuando haya letras en vez de números.
 
 :::deep Por qué funciona la regla de Cramer
 Escribe $\mathbf{b} = x_1\mathbf{a}_1 + x_2\mathbf{a}_2 + \dots$, donde $\mathbf{a}_j$ son las columnas de $A$. Pon $\mathbf{b}$ en lugar de la columna 1 y usa la linealidad:
@@ -78,7 +78,7 @@ Todos los términos menos el primero tienen dos columnas iguales y se anulan.
 
 ## El determinante y los electrones
 
-Aquí las matemáticas se encuentran con la química. Intercambiar dos electrones tiene que invertir el signo de la función de onda, y eso es el [[pauli-principle]]. El determinante lo hace gratis. En 1929, John Slater propuso construir así la función de onda de varios electrones [@slater1929]:
+Aquí las matemáticas se encuentran con la química. Intercambiar dos electrones tiene que invertir el signo de la función de onda, y eso es el [[pauli-principle]]. El determinante lo hace gratis. Heisenberg y Dirac ya lo habían escrito en 1926. En 1929, John Slater hizo del determinante la herramienta para varios electrones, y se quedó con su nombre [@slater1929]:
 
 :::eq slater2
 
@@ -94,7 +94,7 @@ El volumen de la celda de un cristal también es un determinante, con los tres v
 
 :::deep Respuestas
 1. $2^3\cdot5 = 40$, porque cada una de las tres columnas se duplica. El de la inversa es $1/5$.
-2. De $M^TM = I$ sale $(\det M)^2 = 1$. El signo $+$ es de una rotación, y el $-$, de una reflexión.
+2. De $M^TM = I$ sale $(\det M)^2 = 1$. El signo $+$ es de una rotación, y el $-$, de una reflexión, sola o combinada con una rotación, como la inversión.
 3. El determinante de los enteros vale 2, y el factor es $(a/2)^3$. Luego $V = a^3/4$: un cuarto del cubo, como se espera de cuatro puntos por cubo.
 :::
 

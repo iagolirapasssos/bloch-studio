@@ -85,13 +85,13 @@ The half angle, $\theta/2$, has a strange consequence: turning a spin by 360° c
 
 ## The order matters in the exponent too
 
-With numbers, $e^{a+b} = e^ae^b$. With matrices, this holds only when they commute. In general, the [[bch-formula]] says
+With numbers, $e^{a+b} = e^ae^b$. With matrices, this is guaranteed only when they commute. In general, the [[bch-formula]] says
 
 :::eq bch
 
 The next terms bring commutators of commutators. If $[A, B]$ commutes with both, as for position and momentum, the formula stops at the second term.
 
-Programs exploit the small error at short times. Split the Hamiltonian into kinetic energy $T$, easy in the basis of waves, and potential $V$, easy in the basis of positions, and alternate: $e^{-i(T+V)\Delta t} \approx e^{-iV\Delta t/2}e^{-iT\Delta t}e^{-iV\Delta t/2}$, with an error that falls as $\Delta t^3$. It is the method used in the simulation of the chapter {ch:position-momentum}.
+Programs exploit the small error at short times. Split the Hamiltonian into kinetic energy $T$, easy in the basis of waves, and potential $V$, easy in the basis of positions, and alternate: $e^{-i(T+V)\Delta t} \approx e^{-iV\Delta t/2}e^{-iT\Delta t}e^{-iV\Delta t/2}$, with an error that falls as $\Delta t^3$. It is one of the most used methods for moving wave packets. The simulation of the chapter {ch:position-momentum} uses another, also with short steps: it alternates the real and imaginary parts of the wave.
 
 :::story
 Calculating $e^A$ well is harder than it looks. In 1978, Cleve Moler and Charles Van Loan wrote a paper entitled "Nineteen dubious ways to compute the exponential of a matrix", and in 2003 they returned to the subject, 25 years later [@moler2003]. The conclusion: some methods are better than others, and none suits everything. Adding the series term by term is among the worst: for $e^{-20}$, the terms exceed $10^7$ before cancelling.

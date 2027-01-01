@@ -52,7 +52,7 @@ Troque o potencial na linha do `H` e você resolve qualquer oscilador com defeit
 
 ## E a função de onda?
 
-A condição $\hat a|0\rangle = 0$, na base das posições, é $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. A solução é um sino. As outras saem aplicando $\hat a^\dagger$, que é uma derivada, quantas vezes for preciso:
+A condição $\hat a|0\rangle = 0$, na base das posições, é $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. A solução é um sino. As outras saem aplicando $\hat a^\dagger$, que multiplica por $x$ e subtrai uma derivada, quantas vezes for preciso:
 
 :::eq ho-wave
 
@@ -69,7 +69,7 @@ O sino vai e volta sem se deformar, com $\Delta x\,\Delta p = \hbar/2$ o tempo t
 :::deep Por que um coerente continua coerente
 Expanda em degraus: $\hat a|\alpha\rangle = \alpha|\alpha\rangle$ pede $c_{n+1}\sqrt{n+1} = \alpha c_n$, e daí $c_n = e^{-|\alpha|^2/2}\alpha^n/\sqrt{n!}$.
 
-Com o tempo, cada termo ganha $e^{-i(n + 1/2)\omega t}$. O fator $e^{-in\omega t}$ se junta a $\alpha^n$, e o estado é o mesmo com $\alpha$ trocado por $\alpha e^{-i\omega t}$. O número complexo $\alpha$ gira, e a sua parte real é a posição média.
+Com o tempo, cada termo ganha $e^{-i(n + 1/2)\omega t}$. O fator $e^{-in\omega t}$ se junta a $\alpha^n$, e o estado é o mesmo com $\alpha$ trocado por $\alpha e^{-i\omega t}$. O número complexo $\alpha$ gira, e a sua parte real dá a posição média, $\langle x\rangle = \sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$.
 :::
 
 ## Do oscilador ao fônon

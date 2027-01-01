@@ -21,7 +21,7 @@ Para números grandes, $\ln n! \approx n\ln n - n$ (Stirling), y la derivada de 
 Igualando $dF/dn$ a cero: $E_v - TS_v = k_BT\ln(N/n)$, o $n/N = e^{S_v/k_B}e^{-E_v/k_BT}$.
 :::
 
-¿Cómo se mide algo así? Ralph Simmons y Robert Balluffi tuvieron una idea limpia en los años 1960. Calentaron un metal y midieron dos dilataciones a la vez: la de la longitud de la barra y la de la celda, con rayos X. Si todos los sitios siguieran ocupados, las dos serían iguales. La barra creció un poco más que la celda. La diferencia son sitios nuevos, vacíos.
+¿Cómo se mide algo así? La idea es limpia, y Ralph Simmons y Robert Balluffi la llevaron a la precisión en los años 1960. Calentaron un metal y midieron dos dilataciones a la vez: la de la longitud de la barra y la de la celda, con rayos X. Si todos los sitios siguieran ocupados, las dos serían iguales. La barra creció un poco más que la celda. La diferencia son sitios nuevos, vacíos.
 
 :::sim vacancy
 
@@ -31,7 +31,7 @@ Igualando $dF/dn$ a cero: $E_v - TS_v = k_BT\ln(N/n)$, o $n/N = e^{S_v/k_B}e^{-E
 | Oro | 0,94 | $7{,}2\times10^{-4}$ |
 | Cobre | 1,17 | $1{,}9\times10^{-4}$ (a 1075 °C) |
 
-Los valores son medidos: aluminio [@simmons1960], oro [@simmons1962] y cobre [@simmons1963]. Fíjate en el resultado común. En el punto de fusión faltan algunos átomos de cada diez mil, casi el mismo número para metales muy distintos.
+Los valores son medidos: aluminio [@simmons1960], oro [@simmons1962] y cobre [@simmons1963]. Fíjate en el resultado común. En el punto de fusión faltan algunos átomos de cada diez mil, el mismo orden de magnitud para metales muy distintos.
 
 :::steps Enfriar un grano de cobre
 1. A 1075 °C, $n/N = e^{1{,}5}\,e^{-1{,}17/(k_B\cdot1348)} = 1{,}9\times10^{-4}$. En $1\ \mathrm{mm^3}$, con $8{,}5\times10^{19}$ átomos, son $1{,}6\times10^{16}$ vacantes.

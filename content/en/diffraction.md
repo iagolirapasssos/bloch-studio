@@ -70,7 +70,7 @@ The simulation does this calculation atom by atom. Compare with the intensities 
 | (422) | 88.03° | 19 | 17 |
 | (511) | 94.95° | 11 | 9 |
 
-The agreement is good, with a pattern: the calculation is a little too high at large angles. The reason is known and was left out of the model. The atoms vibrate, the average position is blurred, and that weakens the distant peaks more. It is the Debye-Waller factor, which will appear in the part on vibrations.
+The agreement is good, with a pattern: the calculation is a little too high at large angles. The atoms vibrate, the average position is blurred, and that weakens the distant peaks more. It is the Debye-Waller factor, which will appear in the part on vibrations. The calculation already includes it, with an average value; without it, $(511)$ would rise from 11 to 14. The small excess may come from that average value or from the measurement itself, of 1953.
 
 ## Going the other way
 

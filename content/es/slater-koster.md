@@ -18,7 +18,7 @@ Un orbital p se comporta como un vector. Puede descomponerse en una parte a lo l
 En 0° el acoplamiento es $V_{pp\sigma}$, en 90° es $V_{pp\pi}$, y en algún ángulo intermedio es **cero**. Con s y p, desaparece a 90°: lo que da el lóbulo positivo, lo quita el negativo.
 
 :::idea Cuatro números en lugar de infinitos
-Sin esta regla, cada dirección pediría un parámetro nuevo. Con ella, un material con orbitales s y p necesita cuatro integrales por distancia: $V_{ss\sigma}$, $V_{sp\sigma}$, $V_{pp\sigma}$ y $V_{pp\pi}$. La geometría hace el resto. Fue eso lo que convirtió a tight binding en un método práctico.
+Sin esta regla, cada dirección pediría un parámetro nuevo. Con ella, un cristal de un solo elemento, con orbitales s y p, necesita cuatro integrales por distancia: $V_{ss\sigma}$, $V_{sp\sigma}$, $V_{pp\sigma}$ y $V_{pp\pi}$. Con dos elementos, son cinco. La geometría hace el resto. Fue eso lo que convirtió a tight binding en un método práctico.
 :::
 
 ## Montar el silicio

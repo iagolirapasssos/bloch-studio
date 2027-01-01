@@ -55,7 +55,7 @@ DFTB starts from the same idea and calculates the tables of $H$ and $S$ with DFT
 
 ## Learning with machines
 
-Since 2022, neural networks have been trained to predict the matrix $H$ directly from the positions of the atoms. DeepH learns the DFT Hamiltonian and extends it to structures with thousands of atoms [@li2022]. DeePTB learns a Slater-Koster tight binding whose parameters depend on the environment, and has been used in simulations with temperature [@gu2024].
+Since the late 2010s, neural networks have been trained to predict the matrix $H$ directly from the positions of the atoms, first in molecules. In 2022 the idea reached crystals. DeepH learns the DFT Hamiltonian and extends it to structures with thousands of atoms [@li2022]. DeePTB learns a Slater-Koster tight binding whose parameters depend on the environment, and has been used in simulations with temperature [@gu2024].
 
 It is real progress and has the same limit as always: the network interpolates. Outside what it saw in training, it answers with the same confidence and no warning.
 

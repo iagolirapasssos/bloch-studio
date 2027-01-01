@@ -72,7 +72,7 @@ One day the invitation arrives. Accept it if you understand the subject, have no
 
 :::deep A possible answer
 1. "Thank you. For the systems of this work, of up to 10 thousand atoms, DFT is not feasible. We added Table 2, where the model is compared with DFT for the three smallest widths: the largest difference is 0.07 eV. The text on page 3 now states the limits."
-2. Only (a), if they also revise and approve the text.
+2. Only (a), if they also revise and approve the text, and agree to answer for the work.
 :::
 
 ## Test what stayed

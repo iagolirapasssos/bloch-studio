@@ -9,7 +9,7 @@ lead: Un electrón pasa junto a cien átomos sin chocar con ninguno. En 1928, un
 
 Felix Bloch llegó a Leipzig en 1927 y se convirtió en el primer doctorando de Werner Heisenberg. La tesis, *Sobre la mecánica cuántica de los electrones en redes cristalinas*, quedó lista en 1928 [@leipzig; @bloch1929]. La pregunta era la misma que dejamos abierta: ¿cómo atraviesa un electrón un bosque de iones sin dispersarse?
 
-La respuesta usa solo simetría. El cristal se repite. Quien está en una celda ve exactamente lo que vería en la siguiente. Entonces la *probabilidad* de hallar el electrón también tiene que repetirse. La onda, sin embargo, no necesita ser igual: puede cambiar de fase, porque la fase desaparece en el cuadrado.
+La respuesta usa solo simetría. El cristal se repite. Quien está en una celda ve exactamente lo que vería en la siguiente. Entonces podemos elegir estados en que la *probabilidad* de hallar el electrón también se repite. La onda, sin embargo, no necesita ser igual: puede cambiar de fase, porque la fase desaparece en el cuadrado.
 
 :::steps El teorema en cuatro pasos
 1. Desplaza la onda un vector de la red $\mathbf{R}$. El cristal queda igual, y por tanto la energía también.

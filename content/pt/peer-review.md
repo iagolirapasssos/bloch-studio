@@ -72,7 +72,7 @@ Um dia chega o convite. Aceite se entende o assunto, se não tem conflito e se c
 
 :::deep Uma resposta possível
 1. "Agradecemos. Para os sistemas deste trabalho, de até 10 mil átomos, a DFT não é viável. Acrescentamos a Tabela 2, em que o modelo é comparado com DFT nas três menores larguras: a diferença máxima é de 0,07 eV. O texto da página 3 agora diz os limites."
-2. Só (a), se também revisar e aprovar o texto.
+2. Só (a), se também revisar e aprovar o texto, e aceitar responder pelo trabalho.
 :::
 
 ## Teste o que ficou

@@ -48,7 +48,7 @@ O método da potência usa só o último deles e joga o resto fora. Cornelius La
 
 :::sim krylov
 
-Repare que os extremos do espectro convergem primeiro, e que um nível isolado converge muito mais depressa que níveis amontoados. O átomo diferente da simulação põe um nível fora da banda, em $-\sqrt{13} = -3{,}6056$, e 20 passos dão mais de seis algarismos. Ponha a energia dele em zero: na cadeia perfeita, 40 passos dão $-1{,}9987$ contra $-1{,}9998$. O miolo é o mais difícil, e quem quer estados no meio de um gap usa a iteração com deslocamento.
+Repare que os extremos do espectro convergem primeiro, e que um nível isolado converge muito mais depressa que níveis amontoados. O átomo diferente da simulação põe um nível fora da banda, em $-\sqrt{13} = -3{,}6056$, e 20 passos dão mais de seis algarismos. Ponha a energia dele em zero: na cadeia perfeita, 40 passos dão $-1{,}9964$ contra $-1{,}9998$. O miolo é o mais difícil, e quem quer estados no meio de um gap usa a iteração com deslocamento.
 
 :::deep O defeito do Lanczos e como se conserta
 Em aritmética exata, os vetores seriam ortogonais para sempre. Com arredondamento, assim que um autovalor converge, a direção dele volta a aparecer, e surgem cópias falsas do mesmo autovalor, os "fantasmas". Conserta-se reortogonalizando os vetores novos contra os antigos, ou recomeçando de tempos em tempos com os melhores vetores achados. É o que faz a biblioteca ARPACK, por trás do `eigsh` do SciPy.

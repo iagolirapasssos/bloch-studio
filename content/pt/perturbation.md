@@ -27,7 +27,7 @@ Em ordem $\lambda^2$, feche com $\langle n|$: $E^{(2)} = \langle n|\hat V|1\rang
 2. Segunda ordem: $E_1 \approx 1 + \dfrac{0{,}04}{1 - 3} = 0{,}980$.
 ? O outro nível, por simetria, sobe para 3,020.
 3. Exato: $2 - \sqrt{1 + 0{,}04} = 0{,}9802$.
-? Certo até a quarta casa. A regra vale quando $|V| \ll |E_n - E_m|$: aqui, 0,2 contra 2.
+? Certo até a terceira casa. A regra vale quando $|V| \ll |E_n - E_m|$: aqui, 0,2 contra 2.
 :::
 
 ## Quando os níveis coincidem
@@ -92,7 +92,7 @@ Muitas vezes só interessam poucos estados perto de uma energia. Os outros, long
 ## Teste o que ficou
 
 :::quiz
-? A segunda ordem deu uma correção maior que a primeira. O que fazer?
+? A primeira ordem não é zero, e a segunda deu uma correção maior que ela. O que fazer?
 - Somar mais ordens até convergir | Pode nunca convergir.
 + Desconfiar da expansão e procurar níveis próximos | Certo. Diagonalize os estados próximos juntos.
 - Aceitar, porque a segunda ordem é mais precisa | Só se os termos estiverem encolhendo.

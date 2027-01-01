@@ -41,7 +41,7 @@ Só as médias podem ser comparadas com o laboratório, e $\langle\psi(t)|\hat A
 
 :::eq heisenberg-eq
 
-Ela tem a cara da mecânica clássica, e revela duas coisas. **Quem comuta com $\hat H$ se conserva.** E, para uma partícula em um potencial, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ e $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: as médias seguem a lei de Newton. É o teorema de Ehrenfest, e explica por que uma bola não precisa de mecânica quântica.
+Ela tem a cara da mecânica clássica, e revela duas coisas. **Quem comuta com $\hat H$ se conserva.** E, para uma partícula em um potencial, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ e $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: o momento médio muda com a média da força. É o teorema de Ehrenfest. Se o pacote é estreito diante da distância em que a força varia, as médias seguem a lei de Newton, e por isso uma bola não precisa de mecânica quântica.
 
 ## A esfera de Bloch
 

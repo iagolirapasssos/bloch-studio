@@ -24,7 +24,7 @@ Aplica un campo constante. $k$ crece sin parar, llega al borde de la zona y reap
 Con "nunca", el vaivén es perfecto. Elige choques cada 0,3 ps, menos de un período, y el electrón vuelve al fondo de la banda antes de completar la vuelta. Surge una deriva. **Son los choques los que permiten una corriente continua.**
 
 :::steps Por qué esto no ocurre en un cable de cobre
-1. En un cable común, el campo es del orden de $1\ \mathrm{V/m}$. Con $a = 0{,}3\ \mathrm{nm}$, el período es $T_B = 13{,}8\ \mathrm{\mu s}$.
+1. En un cable común, el campo es mucho menor que $1\ \mathrm{V/m}$. Incluso con $1\ \mathrm{V/m}$ y $a = 0{,}3\ \mathrm{nm}$, el período sería $T_B = 13{,}8\ \mathrm{\mu s}$.
 ? $h/e = 4{,}14\times10^{-15}\ \mathrm{V\,s}$, dividido entre $3\times10^{-10}\ \mathrm{V}$.
 2. El tiempo entre choques es $2{,}5\times10^{-14}\ \mathrm{s}$.
 ? El electrón recorre un trozo de $2\times10^{-9}$ de la zona antes de volver a empezar.
@@ -52,7 +52,7 @@ Para electrones libres, $g(E_F) = 3n/2E_F$ y $E_F = \tfrac12mv_F^2$. Entonces $\
 
 Las fuentes de choque suman sus tasas: $1/\tau = 1/\tau_{\text{defectos}} + 1/\tau_{\text{vibraciones}}$. Es la regla de Matthiessen, una buena aproximación. Los defectos no dependen de la temperatura. Las vibraciones, sí: por encima de la temperatura ambiente su número es proporcional a $T$, y la resistividad de los metales crece en línea recta. En frío desaparecen, y queda un piso que mide la pureza de la muestra.
 
-En los semiconductores la historia se invierte. El tiempo entre choques también cae con el calor, pero el número de portadores crece como una exponencial y gana la disputa.
+En los semiconductores puros la historia se invierte. El tiempo entre choques también cae con el calor, pero el número de portadores crece como una exponencial y gana la disputa.
 
 ## Calcular de verdad
 
@@ -62,7 +62,7 @@ Las bandas salen de tight binding o DFT. De ellas salen $v$ y $g(E)$ sin ningún
 Con $\tau$ constante, un programa entrega $\sigma/\tau$. Publicar $\sigma$ en siemens por metro exige decir de dónde vino $\tau$. Un artículo que no lo dice no se puede reproducir.
 :::
 
-En un campo magnético, la segunda ecuación hace que $\mathbf{k}$ dé vueltas sobre la [[fermi-surface]], sin cambiar de energía. Contar esas órbitas en campos fuertes es la manera clásica de medir su forma. Y hay un término que falta en la primera ecuación, ligado a la geometría de las ondas $u_{\mathbf{k}}$. Queda para el capítulo {ch:topology}.
+En un campo magnético, la segunda ecuación hace que $\mathbf{k}$ dé vueltas sobre la [[fermi-surface]], en un plano perpendicular al campo, sin cambiar de energía. Contar esas órbitas en campos fuertes es la manera clásica de medir su forma. Y hay un término que falta en la primera ecuación, ligado a la geometría de las ondas $u_{\mathbf{k}}$. Queda para el capítulo {ch:topology}.
 
 ## Comprueba lo que quedó
 

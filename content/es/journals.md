@@ -11,7 +11,7 @@ Los físicos publican dos veces. La primera es en **arXiv**, gratis, antes de la
 
 - **Aval.** Quien envía por primera vez a un área necesita un aval. A veces es automático, con correo de institución y un artículo con un coautor de la casa; si no, pídelo a un autor activo del área que conozca tu trabajo [@arxivendorse].
 - **No se borra.** Se pueden poner versiones nuevas o marcarlo como retirado, pero las antiguas siguen ahí [@arxivwithdraw].
-- **La licencia es para siempre.** Elige con calma: la más abierta permite reutilizar con crédito, y la estándar de arXiv solo permite distribuir. Mira antes qué acepta la revista [@arxivlic].
+- **La licencia es para siempre.** Elige con calma: la CC BY permite reutilizar con crédito, la CC0 renuncia hasta al crédito, y la estándar de arXiv solo permite distribuir. Mira antes qué acepta la revista [@arxivlic].
 
 ## Quién paga la cuenta
 
@@ -25,7 +25,7 @@ Los físicos publican dos veces. La primera es en **arXiv**, gratis, antes de la
 
 Los números asustan. En 2026, dejar un artículo abierto en *Physical Review B* cuesta 2910 dólares, y en *Physical Review Letters*, 4140 [@apsapc]. Publicar en esas dos **por suscripción**, con el preprint en arXiv, es gratuito y sigue siendo el camino de buena parte de la física de sólidos.
 
-Para quien está en Brasil, la agencia CAPES firmó acuerdos con Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley y Royal Society. Autores de 452 instituciones publican en acceso abierto en las revistas cubiertas sin pagar la tasa; la colección *Nature* quedó fuera, y la filiación se comprueba en la Plataforma Sucupira [@capes2026]. En otros países, pregunta en tu biblioteca: muchos tienen acuerdos parecidos.
+Para quien está en Brasil, la agencia CAPES firmó acuerdos con Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley y Royal Society. Autores de hasta 452 instituciones, según la editorial, publican en acceso abierto en las revistas cubiertas sin pagar la tasa; la colección *Nature* quedó fuera, y la filiación se comprueba en la Plataforma Sucupira [@capes2026]. En otros países, pregunta en tu biblioteca: muchos tienen acuerdos parecidos.
 
 ¿Vale la pena abrirlo? En una muestra grande de 2018, al menos el 28% de la literatura estaba abierta, y los artículos abiertos se citaban un 18% más que la media [@piwowar2018]. Parte de eso puede ser elección: la gente abre sus mejores trabajos.
 

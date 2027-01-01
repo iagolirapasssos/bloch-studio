@@ -66,7 +66,7 @@ A solução de $A\mathbf{x} = \mathbf{b}$ pode ser escrita só com determinantes
 
 :::eq cramer
 
-A inversa também: $A^{-1} = C^T/\det A$, em que $C$ é a matriz dos cofatores. São fórmulas excelentes para **demonstrar** e péssimas para calcular: para $n = 10$, a eliminação é milhares de vezes mais rápida. Use Cramer em 2 × 2, em 3 × 3 e quando houver letras em vez de números.
+A inversa também: $A^{-1} = C^T/\det A$, em que $C$ é a matriz dos cofatores. São fórmulas excelentes para **demonstrar** e péssimas para calcular: para $n = 10$, a eliminação é mais de cem mil vezes mais rápida que Cramer por cofatores. Use Cramer em 2 × 2, em 3 × 3 e quando houver letras em vez de números.
 
 :::deep Por que a regra de Cramer funciona
 Escreva $\mathbf{b} = x_1\mathbf{a}_1 + x_2\mathbf{a}_2 + \dots$, em que $\mathbf{a}_j$ são as colunas de $A$. Ponha $\mathbf{b}$ no lugar da coluna 1 e use a linearidade:
@@ -78,7 +78,7 @@ Todas as parcelas, menos a primeira, têm duas colunas iguais e se anulam.
 
 ## O determinante e os elétrons
 
-Aqui a matemática encontra a química. Trocar dois elétrons tem que inverter o sinal da função de onda, e isso é o [[pauli-principle]]. O determinante faz isso de graça. Em 1929, John Slater propôs montar a função de onda de vários elétrons assim [@slater1929]:
+Aqui a matemática encontra a química. Trocar dois elétrons tem que inverter o sinal da função de onda, e isso é o [[pauli-principle]]. O determinante faz isso de graça. Heisenberg e Dirac já tinham escrito isso em 1926. Em 1929, John Slater fez do determinante a ferramenta para vários elétrons, e ele ficou com o seu nome [@slater1929]:
 
 :::eq slater2
 
@@ -94,7 +94,7 @@ O volume da célula de um cristal também é um determinante, com os três vetor
 
 :::deep Respostas
 1. $2^3\cdot5 = 40$, porque cada uma das três colunas dobra. O da inversa é $1/5$.
-2. De $M^TM = I$ sai $(\det M)^2 = 1$. O sinal $+$ é de uma rotação, e o $-$, de uma reflexão.
+2. De $M^TM = I$ sai $(\det M)^2 = 1$. O sinal $+$ é de uma rotação, e o $-$, de uma reflexão, sozinha ou combinada com uma rotação, como a inversão.
 3. O determinante dos inteiros vale 2, e o fator é $(a/2)^3$. Logo $V = a^3/4$: um quarto do cubo, como se espera de quatro pontos por cubo.
 :::
 

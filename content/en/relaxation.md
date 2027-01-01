@@ -82,7 +82,7 @@ Near the bottom every valley is a parabola, and a parabola is a spring. Displace
 :::eq frozen-phonon
 
 :::steps The optical phonon of silicon, by hand
-1. We moved one atom relative to the other by $u = \pm0.01871\ \mathrm{\AA}$ along the bond. The energy rose by 2.384 and 2.296 meV.
+1. We changed the distance between the atoms by $u = \pm0.01871\ \mathrm{\AA}$ along the bond. The energy rose by 2.296 meV on stretching and 2.384 meV on compressing.
 ? Stretching and compressing do not cost the same. Adding both sides removes the cubic term.
 2. $K = (2.384 + 2.296)\times10^{-3}/0.01871^2 = 13.37\ \mathrm{eV/\AA^2} = 214\ \mathrm{N/m}$.
 ? Each side is worth $\tfrac12Ku^2$, and both together, $Ku^2$.

@@ -16,7 +16,7 @@ La raíz de la varianza, $\sigma$, se llama desviación estándar y tiene la mis
 Ahora suma muchos sorteos. Si son [[independent]], es decir, si uno no cambia las probabilidades del otro, vale una regla simple: las medias se suman, y las varianzas también. Las desviaciones estándar, no. Esa diferencia es lo que hace funcionar la física estadística.
 
 :::idea La raíz que lo salva todo
-Con $N$ sorteos iguales, la suma crece como $N$ y el ancho como $\sqrt{N}$. La incertidumbre relativa cae como $1/\sqrt{N}$. Con $N = 100$, es del orden del 10%. Con los $10^{22}$ átomos de un grano de sal, es de una parte en cien mil millones. Por eso una mesa no tiembla, aunque sus átomos tiemblen sin parar.
+Con $N$ sorteos iguales, la suma crece como $N$ y el ancho como $\sqrt{N}$. La incertidumbre relativa cae como $1/\sqrt{N}$. Con $N = 100$, es del orden del 10%. Con los $10^{18}$ átomos de un grano de sal, es de una parte en mil millones. Por eso una mesa no tiembla, aunque sus átomos tiemblen sin parar.
 :::
 
 ## El paseo aleatorio

@@ -29,7 +29,7 @@ The separation fails when two electronic levels almost touch, as in many reactio
 
 ## Hartree: each in the average of the others
 
-In 1928, Douglas Hartree proposed replacing the exact repulsion with an average. Each electron feels the cloud of charge $n(\mathbf{r})$ of all of them, as if it were still:
+In 1928, Douglas Hartree proposed replacing the exact repulsion with an average. Each electron feels the cloud of the others, as if it were still. DFT uses the simplest version, with the cloud $n(\mathbf{r})$ of all of them, the electron itself included:
 
 :::eq hartree-pot
 
@@ -53,7 +53,7 @@ $E_c = E_{\text{exact}} - E_{HF}$. In the helium atom: Hartree-Fock gives $-2.86
 2. The reference values are 4.75, 9.91, 5.22 and 1.66 eV [@mgae109].
 ? Hartree-Fock loses half of the nitrogen bond and says that fluorine does not exist.
 3. The lesson: correlation is small in the total and enormous in the differences, and only the differences matter.
-? Total energies run to tens of thousands of eV. A bond is a few.
+? The total energies of N₂, O₂ and F₂ run to thousands of eV. A bond is a few.
 :::
 
 :::sim h2curve

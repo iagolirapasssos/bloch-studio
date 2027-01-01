@@ -88,7 +88,7 @@ Para fazer um pulso estreito é preciso somar muitas ondas diferentes. Para usar
 
 :::eq width-product
 
-O produto das larguras é um número de ordem um, e isso vem da matemática de Fourier, e não da mecânica quântica [@zwiebach7]. A mecânica quântica só acrescenta que o momento de uma partícula é $\hbar k$. Com isso a relação vira o princípio da incerteza de Heisenberg.
+O produto das larguras nunca fica abaixo de 1/2, e isso vem da matemática de Fourier, e não da mecânica quântica [@zwiebach7]. A mecânica quântica só acrescenta que o momento de uma partícula é $\hbar k$. Com isso a relação vira o princípio da incerteza de Heisenberg.
 
 ## Quando só existem pontos
 

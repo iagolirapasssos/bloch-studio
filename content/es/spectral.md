@@ -62,7 +62,7 @@ Toma un vector cualquiera, bueno o malo, y calcula el [[rayleigh-quotient]]:
 
 El resultado **nunca** queda por debajo del menor autovalor. La prueba cabe en una línea: escribe $v = \sum_n c_nu_n$ en la base de autovectores, y el cociente es la media de los autovalores con pesos $|c_n|^2$. Una media no puede ser menor que el menor de los números.
 
-Esto convierte el problema de hallar la energía del estado fundamental en uno de minimizar: supón una forma con algunos parámetros y baja. El error en la energía es cuadrático en el error del vector. Un vector con un 10% de error da una energía con cerca del 1% de error. Por eso los orbitales aproximados dan buenas energías.
+Esto convierte el problema de hallar la energía del estado fundamental en uno de minimizar: supón una forma con algunos parámetros y baja. El error en la energía es cuadrático en el error del vector. Un vector con un 10% de error falla en la energía cerca del 1% de la distancia hasta los niveles de arriba. Por eso los orbitales aproximados dan buenas energías.
 
 :::check
 Para las tres masas del capítulo {ch:eigenvalues}, supón $v = (1, 1, 1)$. Entonces $Mv = (1, 0, 1)$ y $R = 2/3 = 0{,}667$. El valor exacto es $0{,}586$. Con $v = (2, 3, 2)$, $Mv = (1, 2, 1)$ y $R = (2 + 6 + 2)/17 = 0{,}588$. Una suposición con números enteros falló solo un 0,4%.
@@ -88,7 +88,7 @@ La matriz $S$ es [[positive-definite]], porque $\mathbf{c}^\dagger S\mathbf{c}$ 
 2. $(\varepsilon - E)^2 = (t - Es)^2$, y por tanto $\varepsilon - E = \pm(t - Es)$.
 ? Saca la raíz de los dos lados.
 3. $E_\pm = \dfrac{\varepsilon \pm t}{1 \pm s}$.
-? Con $t < 0$, el nivel de arriba sube más de lo que baja el de abajo, por el $1 - s$. Por eso no se forma el He₂.
+? Con $t < 0$, el nivel de arriba sube más de lo que baja el de abajo, por el $1 - s$. Por eso dos átomos de helio no forman un enlace químico.
 :::
 
 ## Ejercicios

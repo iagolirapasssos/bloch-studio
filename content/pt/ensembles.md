@@ -30,7 +30,7 @@ O exemplo mais limpo é o sólido de Einstein: um conjunto de osciladores que gu
 
 :::sim contact
 
-Aumente os osciladores e os pacotes juntos e veja o pico se estreitar. Depois deixe A bem menor que B. O pico se move, mas a última leitura quase não muda: cada oscilador, em A ou em B, fica com a mesma energia média. Temperatura igual quer dizer isso.
+Aumente os osciladores e os pacotes juntos e veja o pico se estreitar. Depois deixe A bem menor que B. O pico se move, mas os dois números da última leitura continuam iguais entre si: cada oscilador, em A ou em B, fica com a mesma energia média. Temperatura igual quer dizer isso.
 
 :::idea A segunda lei é estatística
 O calor vai do quente para o frio porque há muitíssimas mais maneiras de a energia estar repartida do que concentrada. Nenhuma força obriga. É a mesma razão pela qual um baralho embaralhado não volta à ordem de fábrica.

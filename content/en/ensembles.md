@@ -30,7 +30,7 @@ The cleanest example is the Einstein solid: a set of oscillators that store ener
 
 :::sim contact
 
-Raise the oscillators and the packets together and watch the peak become narrower. Then make A much smaller than B. The peak moves, but the last readout hardly changes: each oscillator, in A or in B, keeps the same mean energy. That is what equal temperature means.
+Raise the oscillators and the packets together and watch the peak become narrower. Then make A much smaller than B. The peak moves, but the two numbers of the last readout stay equal to each other: each oscillator, in A or in B, keeps the same mean energy. That is what equal temperature means.
 
 :::idea The second law is statistical
 Heat goes from hot to cold because there are vastly more ways for energy to be shared than to be concentrated. No force compels it. It is the same reason why a shuffled deck does not return to its factory order.

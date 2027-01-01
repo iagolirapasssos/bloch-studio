@@ -13,7 +13,7 @@ Em primeira ordem, a amplitude de chegar a $|f\rangle$ é
 
 :::eq first-amplitude
 
-Leia como uma transformada de Fourier: **a perturbação só provoca um salto de energia $\hbar\omega_{fi}$ se tiver essa frequência dentro dela**. Uma luz vermelha de 1,9 eV não arranca elétrons de um gap de 3 eV, por mais forte que seja o foco.
+Leia como uma transformada de Fourier: **a perturbação só provoca um salto de energia $\hbar\omega_{fi}$ se tiver essa frequência dentro dela**. Um fóton de luz vermelha, de 1,9 eV, não arranca um elétron de um gap de 3 eV, e mais luz não muda isso. Só um laser muito intenso consegue, somando dois fótons, e isso já é segunda ordem.
 
 ## De uma chance a um ritmo
 
@@ -33,10 +33,10 @@ A fórmula tem três ingredientes, e cada um responde a uma pergunta. **$|V_{fi}
 
 :::sim golden
 
-Aqui a conta exata é possível: um nível ligado a 121 outros é uma matriz $122 \times 122$. A chance de ainda estar no nível cai como $e^{-\Gamma t}$, e a regra de ouro acerta $\Gamma$. Repare nos três regimes. No comecinho, a queda é quadrática, e não exponencial. Depois vem a exponencial. Bem mais tarde, em $t = 2\pi\hbar/\delta$, **o estado volta**, porque os níveis são igualmente espaçados e as fases se reencontram. Com um contínuo de verdade, $\delta \to 0$ e a volta nunca chega. É assim que uma equação que não distingue passado de futuro produz algo que parece irreversível.
+Aqui a conta exata é possível: um nível ligado a 121 outros é uma matriz $122 \times 122$. A chance de ainda estar no nível cai como $e^{-\Gamma t}$, e a regra de ouro acerta $\Gamma$. Repare nos três regimes. No comecinho, a queda é quadrática, e não exponencial. Depois vem a exponencial. Bem mais tarde, a partir de $t = 2\pi\hbar/\delta$, **o estado volta em parte**, porque os níveis são igualmente espaçados e as fases quase se reencontram. Com um contínuo de verdade, $\delta \to 0$ e a volta nunca chega. É assim que uma equação que não distingue passado de futuro produz algo que parece irreversível.
 
 :::check
-Com $v = 0{,}07$ e $\delta = 0{,}1$ (e $\hbar = 1$), $\Gamma = 2\pi \times 0{,}0049/0{,}1 = 0{,}308$, a vida é $3{,}25$ e a volta acontece em $62{,}8$.
+Com $v = 0{,}07$ e $\delta = 0{,}1$ (e $\hbar = 1$), $\Gamma = 2\pi \times 0{,}0049/0{,}1 = 0{,}308$, a vida é $3{,}25$ e a volta começa em $62{,}8$.
 :::
 
 Um estado que vive $\tau = 1/\Gamma$ não tem energia exata: a linha dele tem largura $\hbar\Gamma$. É por isso que as bandas medidas por fotoemissão são borradas, e a largura do borrão diz quanto tempo o elétron vive naquele estado.

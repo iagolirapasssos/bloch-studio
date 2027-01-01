@@ -56,7 +56,7 @@ Perto do fundo, qualquer banda parece uma parábola. Compare com $\hbar^2k^2/2m$
 
 Tire um elétron do topo de uma banda cheia. Em vez de acompanhar os bilhões que ficaram, acompanhe a vaga. Uma banda cheia não leva corrente. Sem um elétron de carga $-e$ e velocidade $v$, ela leva $+ev$: a mesma corrente de **uma partícula positiva com velocidade $v$**. E como a massa negativa e a carga negativa trocam de sinal juntas, a vaga responde aos campos como uma partícula de carga positiva e massa positiva. É o [[hole]].
 
-Aqui se resolve o mistério do efeito Hall. No berílio e no alumínio, partes da [[fermi-surface]] envolvem regiões vazias em vez de cheias. Nelas a corrente é de buracos, e o sinal se inverte. Não é preciso nenhuma carga positiva de verdade andando pelo metal.
+Aqui se resolve o mistério do efeito Hall. No berílio e no alumínio, partes da [[fermi-surface]] envolvem regiões vazias em vez de cheias. Nelas a corrente é de buracos, e o sinal pode se inverter. No alumínio, isso só aparece em campo magnético forte. Não é preciso nenhuma carga positiva de verdade andando pelo metal.
 
 ## Quantos portadores o calor cria
 

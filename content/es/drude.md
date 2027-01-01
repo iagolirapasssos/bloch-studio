@@ -61,9 +61,9 @@ Pon el cable en un campo magnético. Empuja los electrones hacia un lado, y las 
 
 :::eq hall
 
-El tiempo $\tau$ desapareció. Solo queda la cuenta, y con ella la prueba más dura del modelo. La tabla trae cuántos electrones por átomo indica la medida, junto a la valencia [@ritchie2021]:
+El tiempo $\tau$ desapareció. Solo queda la cuenta, y con ella la prueba más dura del modelo. La tabla divide el número de portadores que indica la medida entre el número de electrones de valencia. Si el modelo fuera correcto, daría 1 en todos [@ritchie2021]:
 
-| Metal | Valencia | Medido por el efecto Hall |
+| Metal | Valencia | Medido dividido entre lo esperado |
 |---|---|---|
 | Sodio | 1 | 1,2 |
 | Cobre | 1 | 1,5 |
@@ -71,12 +71,12 @@ El tiempo $\tau$ desapareció. Solo queda la cuenta, y con ella la prueba más d
 | Berilio | 2 | −0,2 |
 | Aluminio | 3 | −0,3 |
 
-Sodio, cobre y plata aprueban. En el berilio y el aluminio **el signo está cambiado**: la corriente se comporta como si estuviera hecha de cargas positivas. Ninguna bolita negativa hace eso. La explicación tiene nombre, [[hole|hueco]], y te espera en el capítulo {ch:bands}.
+Sodio, cobre y plata aprueban. En el berilio, y en el aluminio en campo magnético fuerte, **el signo está cambiado**: la corriente se comporta como si estuviera hecha de cargas positivas. Ninguna bolita negativa hace eso. La explicación tiene nombre, [[hole|hueco]], y te espera en el capítulo {ch:bands}.
 
-La segunda fórmula es otra cuenta, con luz. Desplaza todos los electrones a la vez: los iones tiran de ellos, y el conjunto oscila a la frecuencia de plasma. En el aluminio, con tres electrones por átomo, la cuenta da $\hbar\omega_p = 15{,}8\ \mathrm{eV}$, igual a lo medido [@ritchie2021]. Los tres electrones están ahí. El problema está en cómo responden al campo magnético.
+La segunda fórmula es otra cuenta, con luz. Desplaza todos los electrones a la vez: los iones tiran de ellos, y el conjunto oscila a la frecuencia de plasma. En el aluminio, con tres electrones por átomo, la cuenta da $\hbar\omega_p = 15{,}8\ \mathrm{eV}$, y lo medido está cerca de 15,3 [@ritchie2021]. Los tres electrones están ahí. El problema está en cómo responden al campo magnético.
 
 :::idea Lo que queda del modelo de Drude
-La fórmula $\sigma = ne^2\tau/m$ sobrevive en toda la física del estado sólido, con tres correcciones. El $\tau$ es el tiempo entre choques con **defectos y vibraciones**, no con átomos. La masa se vuelve la [[effective-mass]]. Y solo cuentan los electrones del nivel de Fermi.
+La fórmula $\sigma = ne^2\tau/m$ sobrevive en toda la física del estado sólido, con dos correcciones. El $\tau$ es el tiempo entre choques con **defectos y vibraciones**, no con átomos. La masa se vuelve la [[effective-mass]]. El $n$ sigue siendo el total, aunque quienes llevan la corriente son los electrones del nivel de Fermi: el capítulo {ch:transport} muestra por qué.
 :::
 
 :::check
@@ -90,11 +90,11 @@ Un cable de cobre muy puro, a 4 K, tiene una resistividad mil veces menor que a 
 - El tiempo entre choques | Depende del material y de la temperatura, no del campo.
 + La velocidad de deriva | Eso es. Y con ella, la corriente.
 - La conductividad | No depende del campo. Es la ley de Ohm.
-? ¿Por qué la lámpara se enciende al instante, si la deriva es de décimas de milímetro por segundo?
+? ¿Por qué la lámpara se enciende al instante, si la deriva es de centésimas de milímetro por segundo?
 + Porque el campo se establece casi a la velocidad de la luz y mueve todos los electrones juntos | Sí. Los electrones del filamento ya estaban ahí.
 - Porque algunos electrones son muy rápidos y llegan antes | Ningún electrón necesita hacer el camino.
 - Porque el cable es corto | Con un cable de un kilómetro sería igual.
-? El efecto Hall del aluminio tiene el signo cambiado. ¿Qué quiere decir?
+? En campo fuerte, el efecto Hall del aluminio tiene el signo cambiado. ¿Qué quiere decir?
 - Que el aluminio conduce con protones | Los protones están fijos en los núcleos.
 - Que la medida está mal | El resultado se repite en muchos laboratorios y en otros metales.
 + Que los electrones libres no bastan para describir el metal | Correcto. El cristal cambia la respuesta del electrón.

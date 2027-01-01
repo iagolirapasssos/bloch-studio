@@ -13,7 +13,7 @@ For years, measurements on semiconductors did not repeat from one laboratory to 
 
 ## One extra electron, almost free
 
-Phosphorus is to the right of silicon in the periodic table. Four of its five electrons make the bonds. The fifth is left over, held only by the $+e$ charge of the nucleus. It is a hydrogen atom inside the crystal, with two differences: the mass is the effective one, and the attraction is weakened by the permittivity of silicon. The atom that gives is called a [[donor]].
+Phosphorus is to the right of silicon in the periodic table. Four of its five electrons make the bonds. The fifth is left over, held only by the extra $+e$ charge of the ion. It is a hydrogen atom inside the crystal, with two differences: the mass is the effective one, and the attraction is weakened by the permittivity of silicon. The atom that gives is called a [[donor]].
 
 :::eq shallow-donor
 

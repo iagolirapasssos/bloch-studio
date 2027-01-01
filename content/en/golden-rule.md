@@ -13,7 +13,7 @@ To first order, the amplitude for reaching $|f\rangle$ is
 
 :::eq first-amplitude
 
-Read it as a Fourier transform: **the perturbation only causes a jump of energy $\hbar\omega_{fi}$ if it has that frequency inside it**. Red light of 1.9 eV does not lift electrons across a 3 eV gap, however bright the lamp.
+Read it as a Fourier transform: **the perturbation only causes a jump of energy $\hbar\omega_{fi}$ if it has that frequency inside it**. A photon of red light, of 1.9 eV, does not lift an electron across a 3 eV gap, and more light does not change that. Only a very intense laser manages it, adding two photons, and that is already second order.
 
 ## From a chance to a rate
 
@@ -33,10 +33,10 @@ The formula has three ingredients, and each answers a question. **$|V_{fi}|^2$**
 
 :::sim golden
 
-Here the exact calculation is possible: a level linked to 121 others is a $122 \times 122$ matrix. The chance of still being in the level falls as $e^{-\Gamma t}$, and the golden rule gets $\Gamma$ right. Notice the three regimes. At the very start, the fall is quadratic, not exponential. Then comes the exponential. Much later, at $t = 2\pi\hbar/\delta$, **the state comes back**, because the levels are equally spaced and the phases meet again. With a true continuum, $\delta \to 0$ and the return never comes. This is how an equation that does not tell past from future produces something that looks irreversible.
+Here the exact calculation is possible: a level linked to 121 others is a $122 \times 122$ matrix. The chance of still being in the level falls as $e^{-\Gamma t}$, and the golden rule gets $\Gamma$ right. Notice the three regimes. At the very start, the fall is quadratic, not exponential. Then comes the exponential. Much later, from $t = 2\pi\hbar/\delta$ on, **the state partly comes back**, because the levels are equally spaced and the phases almost meet again. With a true continuum, $\delta \to 0$ and the return never comes. This is how an equation that does not tell past from future produces something that looks irreversible.
 
 :::check
-With $v = 0.07$ and $\delta = 0.1$ (and $\hbar = 1$), $\Gamma = 2\pi \times 0.0049/0.1 = 0.308$, the lifetime is $3.25$ and the return happens at $62.8$.
+With $v = 0.07$ and $\delta = 0.1$ (and $\hbar = 1$), $\Gamma = 2\pi \times 0.0049/0.1 = 0.308$, the lifetime is $3.25$ and the return starts at $62.8$.
 :::
 
 A state that lives for $\tau = 1/\Gamma$ has no exact energy: its line has width $\hbar\Gamma$. That is why bands measured by photoemission are blurred, and the width of the blur says how long the electron lives in that state.

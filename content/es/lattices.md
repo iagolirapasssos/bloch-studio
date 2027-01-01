@@ -25,7 +25,7 @@ El paralelepípedo formado por los tres vectores es una [[unit-cell|celda]]. Api
 
 :::eq cell-volume
 
-Cuando la celda contiene exactamente un punto de la red, es [[primitive-cell|primitiva]]: es la menor posible. Hay muchas formas de elegirla, todas con el mismo volumen [@delftcryst]. Una de ellas es especial. Toma un punto de la red y quédate con toda la región que está más cerca de él que de cualquier otro. Es la [[wigner-seitz]], la única que muestra toda la simetría de la red. En el espacio recíproco cambiará de nombre a zona de Brillouin.
+Cuando la celda contiene exactamente un punto de la red, es [[primitive-cell|primitiva]]: es la menor posible. Hay muchas formas de elegirla, todas con el mismo volumen [@delftcryst]. Una de ellas es especial. Toma un punto de la red y quédate con toda la región que está más cerca de él que de cualquier otro. Es la [[wigner-seitz]], que siempre muestra toda la simetría de la red. En el espacio recíproco cambiará de nombre a zona de Brillouin.
 
 Muchas veces la celda primitiva está torcida y esconde la simetría. Por eso se usa también la [[conventional-cell|celda convencional]], mayor y más bonita. La del cobre es un cubo con 4 puntos de la red, y la primitiva tiene un cuarto de ese volumen.
 
@@ -39,12 +39,12 @@ Usa la primitiva para calcular, porque menos átomos quiere decir una matriz men
 
 - **Cúbica centrada en las caras (fcc):** cobre, aluminio, plata, oro. Cada átomo tiene 12 vecinos. Es el apilamiento de naranjas.
 - **Cúbica centrada en el cuerpo (bcc):** hierro, wolframio, sodio. Son 8 vecinos, más 6 solo un 15% más lejos.
-- **Hexagonal compacta (hcp):** magnesio, zinc. También 12 vecinos. La diferencia con la fcc es el orden de las capas: ABAB en vez de ABCABC.
+- **Hexagonal compacta (hcp):** magnesio, zinc. También 12 vecinos, si las esferas son perfectas; en el zinc, 6 de ellos quedan un 9% más lejos. La diferencia con la fcc es el orden de las capas: ABAB en vez de ABCABC.
 - **Diamante:** carbono, silicio, germanio. Red fcc con base de dos átomos, en $(0,0,0)$ y $(\frac14,\frac14,\frac14)$. Solo 4 vecinos.
 - **Sal gema:** NaCl y muchos óxidos. Red fcc con base de dos iones.
 - **Cloruro de cesio:** red cúbica *simple* con base de dos iones. Parece bcc, pero no lo es, porque el centro y la esquina son átomos distintos.
 
-¿Cuántas redes distintas existen? En tres dimensiones, Auguste Bravais mostró que son solo 14, agrupadas en 7 sistemas [@iucrbravais; @itahist]. Todo cristal encontrado hasta hoy usa una de ellas. Lo que varía sin límite es la base.
+¿Cuántas redes distintas existen? En tres dimensiones, Auguste Bravais mostró que son solo 14, agrupadas en 7 sistemas [@iucrbravais; @itahist]. Todo cristal que se repite usa una de ellas. Lo que varía sin límite es la base.
 
 ## Cuánto del espacio ocupan los átomos
 

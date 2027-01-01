@@ -28,7 +28,7 @@ En un cristal cúbico, la dirección $[hkl]$ es perpendicular al plano $(hkl)$, 
 
 :::eq d-spacing
 
-Cuanto mayores los índices, más juntos los planos y menos átomos en cada uno. Un plano con muchos átomos queda lejos de sus vecinos y poco ligado a ellos. Por ahí se abren muchos cristales.
+En una red cúbica simple, cuanto mayores los índices, más juntos los planos y menos átomos en cada uno. En la fcc y la bcc hay planos de átomos también a mitad de camino: en el cobre, los $(100)$ están a $a/2$, y los más llenos y más separados son los $(111)$. Un plano con muchos átomos queda lejos de sus vecinos y poco ligado a ellos. Por ahí se abren muchos cristales.
 
 :::steps Cuántos átomos hay en cada cara del cobre
 1. En el plano $(111)$, los átomos forman triángulos de lado $d = 2{,}556\ \mathrm{\AA}$. Cada uno ocupa $\frac{\sqrt3}{2}d^2 = 5{,}66\ \mathrm{\AA^2}$: son $17{,}7$ átomos por $\mathrm{nm^2}$.
@@ -49,7 +49,7 @@ Una operación de simetría es un movimiento tras el cual el cristal parece inta
 - **Inversión**: cambiar $\mathbf{r}$ por $-\mathbf{r}$.
 - **Combinaciones**, como girar y deslizar medio paso (eje helicoidal) o reflejar y deslizar (plano de deslizamiento).
 
-Las operaciones que dejan un punto quieto forman el [[point-group]]. Hay 32 compatibles con una red, listados ya en el siglo XIX [@itahist]. Sumando las traslaciones se llega al [[space-group]], y son 230 tipos [@itspace]. Todo cristal conocido está en uno de ellos. El diamante es el número 227, $Fd\bar3m$. El cobre es el 225, $Fm\bar3m$.
+Las operaciones que dejan un punto quieto forman el [[point-group]]. Hay 32 compatibles con una red, listados ya en el siglo XIX [@itahist]. Sumando las traslaciones se llega al [[space-group]], y son 230 tipos [@itspace]. Todo cristal que se repite está en uno de ellos. El diamante es el número 227, $Fd\bar3m$. El cobre es el 225, $Fm\bar3m$.
 
 :::idea Por qué esto ahorra trabajo
 Si dos átomos están ligados por simetría, basta calcular uno. Si dos direcciones son equivalentes, basta medir una. En un cálculo de bandas del cobre, las 48 operaciones del cubo permiten resolver solo $\frac{1}{48}$ de la zona de Brillouin. La simetría es el único atajo que no cuesta precisión.

@@ -9,7 +9,7 @@ lead: Um elétron passa por cem átomos sem bater em nenhum. Em 1928, um estudan
 
 Felix Bloch chegou a Leipzig em 1927 e se tornou o primeiro doutorando de Werner Heisenberg. A tese, *Sobre a mecânica quântica dos elétrons em redes cristalinas*, ficou pronta em 1928 [@leipzig; @bloch1929]. A pergunta era a mesma que deixamos aberta: como um elétron atravessa uma floresta de íons sem ser espalhado?
 
-A resposta usa só simetria. O cristal repete. Quem está em uma célula vê exatamente o que veria na seguinte. Então a *probabilidade* de achar o elétron também tem de se repetir. A onda, porém, não precisa ser igual: pode mudar de fase, porque a fase some no quadrado.
+A resposta usa só simetria. O cristal repete. Quem está em uma célula vê exatamente o que veria na seguinte. Então podemos escolher estados em que a *probabilidade* de achar o elétron também se repete. A onda, porém, não precisa ser igual: pode mudar de fase, porque a fase some no quadrado.
 
 :::steps O teorema em quatro passos
 1. Desloque a onda por um vetor da rede $\mathbf{R}$. O cristal fica igual, e portanto a energia também.

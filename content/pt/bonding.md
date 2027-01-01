@@ -41,7 +41,7 @@ Para um cristal, some sobre todos os vizinhos. Na estrutura cúbica de face cent
 Mude a distância e ache o fundo. Para o argônio, com os parâmetros de Bernardes [@bernardes1958], ele fica em $3{,}71\ \mathrm{\AA}$, com energia de $-89{,}5\ \mathrm{meV}$ por átomo. O valor medido para arrancar um átomo é 80 meV [@brewer1977]. O modelo erra por 12%, e sempre para o mesmo lado.
 
 :::idea O que falta no modelo
-Os átomos do cálculo estão parados no fundo do poço. Pela mecânica quântica, uma partícula presa nunca fica parada: ela tem uma energia mínima de vibração, que desconta da ligação. Para o neônio, mais leve, o desconto é maior, e o modelo prevê 27 meV contra 20 medidos. A diferença entre modelo e medida, aqui, é a energia de ponto zero do cristal.
+Os átomos do cálculo estão parados no fundo do poço. Pela mecânica quântica, uma partícula presa nunca fica parada: ela tem uma energia mínima de vibração, que desconta da ligação. Para o neônio, mais leve, o desconto pesa mais em proporção: o modelo prevê 27 meV contra 20 medidos, um quarto a menos. A diferença entre modelo e medida, aqui, é a energia de ponto zero do cristal.
 :::
 
 ## Iônica: dar e receber
@@ -87,7 +87,7 @@ Como a cola não tem direção, os átomos podem se empacotar como laranjas em u
 
 Quando um hidrogênio está ligado a um átomo muito eletronegativo, como o oxigênio, ele fica quase descoberto, com carga positiva, e atrai o oxigênio da molécula ao lado. É a [[hydrogen-bond]], definida hoje pela IUPAC como uma interação atrativa com evidência de formação de ligação [@iupachb]. Na água líquida ela custa cerca de $23\ \mathrm{kJ/mol}$ ($0{,}24\ \mathrm{eV}$), um vigésimo da ligação O–H dentro da molécula [@lsbu]. É pouco, mas suficiente para o gelo ter seus hexágonos e para as fitas do DNA ficarem juntas.
 
-A maioria dos materiais mistura tipos. O grafite é o melhor exemplo. Dentro de cada folha, as ligações são covalentes, com vários elétron-volts por átomo. Entre uma folha e outra há só van der Waals: a energia medida para separá-las é de $0{,}27\ \mathrm{J/m^2}$, cerca de 44 meV por átomo [@liu2012]. É por essa diferença que um lápis escreve, e foi por ela que se conseguiu isolar uma única folha, o grafeno.
+A maioria dos materiais mistura tipos. O grafite é o melhor exemplo. Dentro de cada folha, as ligações são covalentes, com vários elétron-volts por átomo. Entre uma folha e outra há só van der Waals: a energia medida para separá-las é de $0{,}19\ \mathrm{J/m^2}$, cerca de 31 meV por átomo [@liu2012]. É por essa diferença que um lápis escreve, e foi por ela que se conseguiu isolar uma única folha, o grafeno.
 
 :::vello Que ligação o modelo enxerga
 Tight binding descreve bem as ligações em que elétrons são divididos: covalentes e metálicas. Ele não sabe nada, sozinho, sobre van der Waals. Se você montar duas folhas de grafeno no VelloTB, o programa calcula as bandas da distância que você der, mas não escolhe essa distância. Ela tem que vir da medida ou de um DFT com correção de dispersão, assunto do capítulo de funcionais.

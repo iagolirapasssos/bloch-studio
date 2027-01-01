@@ -11,7 +11,7 @@ Physicists publish twice. The first time is on **arXiv**, for free, before revie
 
 - **Endorsement.** Anyone submitting to an area for the first time needs to be endorsed. Sometimes it is automatic, with an institutional e-mail and a paper with an established coauthor; if not, ask an active author in the area who knows your work [@arxivendorse].
 - **It cannot be erased.** You can post new versions or mark it as withdrawn, but the old ones stay [@arxivwithdraw].
-- **The licence is forever.** Choose calmly: the most open one allows reuse with credit, and the arXiv default only allows distribution. Check first what the journal accepts [@arxivlic].
+- **The licence is forever.** Choose calmly: CC BY allows reuse with credit, CC0 gives up even the credit, and the arXiv default only allows distribution. Check first what the journal accepts [@arxivlic].
 
 ## Who pays the bill
 
@@ -25,7 +25,7 @@ Physicists publish twice. The first time is on **arXiv**, for free, before revie
 
 The numbers are frightening. In 2026, making a paper open in *Physical Review B* costs 2910 dollars, and in *Physical Review Letters*, 4140 [@apsapc]. Publishing in these two **by subscription**, with the preprint on arXiv, is free and is still the path of a good part of solid-state physics.
 
-For those in Brazil, the agency CAPES signed agreements with Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley and the Royal Society. Authors from 452 institutions publish open access in the covered journals without paying the fee; the *Nature* collection was left out, and the affiliation is checked in the Sucupira platform [@capes2026]. Elsewhere, ask your library: many countries have similar agreements.
+For those in Brazil, the agency CAPES signed agreements with Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley and the Royal Society. Authors from up to 452 institutions, depending on the publisher, publish open access in the covered journals without paying the fee; the *Nature* collection was left out, and the affiliation is checked in the Sucupira platform [@capes2026]. Elsewhere, ask your library: many countries have similar agreements.
 
 Is it worth making it open? In a large sample of 2018, at least 28% of the literature was open, and open papers were cited 18% more than average [@piwowar2018]. Part of this may be choice: people open their best work.
 

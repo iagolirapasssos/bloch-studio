@@ -16,7 +16,7 @@ En 1984, William Cleveland y Robert McGill probaron con qué precisión lee la g
 1. posición en una escala común
 2. longitud, dirección, ángulo
 3. área
-4. volumen y tono de color
+4. volumen, y por último la claridad y la fuerza del color
 
 Por eso lo importante va a la posición, y el color queda para separar grupos. Las tartas piden ángulos, y las barras en 3D piden volúmenes: el lector se equivoca, y la culpa es del gráfico.
 
@@ -68,10 +68,10 @@ La pantalla imita la visión sin el cono verde con el modelo de Machado, Oliveir
 ```
 import numpy as np, matplotlib.pyplot as plt
 e, gap = np.loadtxt("datos/limpios/agnr13.csv", delimiter=",", unpack=True)
-fig, ax = plt.subplots(figsize=(3.35, 2.4))          # 8.5 cm
+fig, ax = plt.subplots(figsize=(3.35, 2.4), layout="constrained")   # 8.5 cm
 ax.plot(e, gap, "o-", ms=4, lw=1)
 ax.set(xlabel="Deformación (%)", ylabel="Gap (eV)", ylim=(0, None))
-fig.savefig("figuras/gap.pdf", bbox_inches="tight")
+fig.savefig("figuras/gap.pdf")
 ```
 
 :::vello Figuras de la IDE

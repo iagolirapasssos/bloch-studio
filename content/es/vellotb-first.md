@@ -58,20 +58,20 @@ Ahora una pregunta de investigación en miniatura: ¿qué le hace una vacante al
 4. Activa **Bandas** y **Estados en los átomos**, desactiva **Luz** y **Conductancia**, y corre.
 ? Desactivar lo que no responde a la pregunta ahorra tiempo y evita distracciones.
 5. Busca la banda plana en cero y mira en qué átomos vive.
-? En una cuenta independiente, el estado queda en cero en todo $\mathbf{k}$, con el 100% del peso en B. El nivel siguiente empieza en 0,80 eV con $5\times5$ y en 0,54 eV con $7\times7$: ese intervalo depende del tamaño de la celda, y por tanto **no** es una propiedad de una vacante aislada.
+? En una cuenta independiente, el estado queda en cero en todo $\mathbf{k}$, con el 100% del peso en B. El nivel siguiente empieza en 0,67 eV con $5\times5$ y en 0,42 eV con $7\times7$, en el punto K de la zona menor: ese intervalo depende del tamaño de la celda, y por tanto **no** es una propiedad de una vacante aislada.
 :::
 
 El cálculo ignora que los átomos alrededor del hueco se desplazan, y que un estado a medio llenar en energía cero tiende a volverse magnético. Escríbelo junto al resultado. Un cálculo honesto viene con la lista de lo que quedó fuera.
 
 ## Repetir con un programa
 
-Pulsar botones diez veces da diez oportunidades de equivocarse. La pestaña **VelloScript** corre el mismo estudio dentro de un bucle. Este es el ejemplo de la guía del proyecto, que calcula el gap de trece nanotubos y dibuja el gráfico:
+Pulsar botones diez veces da diez oportunidades de equivocarse. La pestaña **VelloScript** corre el mismo estudio dentro de un bucle. Este programa, adaptado de la guía del proyecto, calcula el gap de trece nanotubos y dibuja el gráfico:
 
 ```
 let gaps = []
 for n in 4..=16 {
   let r = await study({
-    model: "graphene-pz",
+    model: {use: "graphene-pz", frames: "scalar"},
     structure: {build: {kind: "nanotube", n: n, m: 0, cells: 1}},
     study: {optics: false, transport: false, energy: false}
   })
@@ -80,14 +80,14 @@ for n in 4..=16 {
 plot("Gap of (n, 0) tubes", {"n": Array.from({length: 13}, (_, i) => i + 4), "Gap (eV)": gaps}, {dots: true})
 ```
 
-Ya sabes qué esperar: valores cercanos a cero en 6, 9, 12 y 15, y los demás cayendo con $1/n$. Si no es eso, la culpa es del programa, del modelo o de tu predicción, y descubrir cuál de las tres es el trabajo.
+Ya sabes qué esperar: valores cercanos a cero en 6, 9, 12 y 15, y los demás cayendo con $1/n$. Si no es eso, la culpa es del programa, del modelo o de tu predicción, y descubrir cuál de las tres es el trabajo. Después, quita la opción `frames`, que aquí apaga la curvatura, y mira qué cambia.
 
 ## Guardar
 
 Un resultado que no se puede rehacer no es un resultado. Guarda el archivo del proyecto, y no solo la figura: contiene la estructura, el modelo y todas las opciones. Anota la versión del programa. Los datos salen en CSV, JSON o HDF5, y la pestaña **Artículo** escribe un borrador con métodos, ecuaciones y referencias de lo calculado. Es un borrador: el texto final y la responsabilidad son tuyos.
 
 :::check
-Corre los casos $n = 9$ y $n = 10$ del bucle y compara con el capítulo {ch:ribbons-tubes}. Con $t = 2{,}7\ \mathrm{eV}$ y lámina plana, los valores son 0 y 0,95 eV. Las pequeñas diferencias vienen de la curvatura, que el programa tiene en cuenta cuando los ejes de los orbitales siguen la superficie. Busca esa opción en **Modelo**.
+Corre los casos $n = 9$ y $n = 10$ del bucle y compara con el capítulo {ch:ribbons-tubes}. Con $t = 2{,}7\ \mathrm{eV}$ y lámina plana, los valores son 0 y 0,95 eV. Sin programar, piden **Modelo > Ejes de los orbitales** en **sin ángulos**. En automático, los orbitales siguen la superficie, y este modelo, que no tiene la parte σ, exagera la curvatura: da cerca de 0,20 y 0,75 eV.
 :::
 
 ## Comprueba lo que quedó

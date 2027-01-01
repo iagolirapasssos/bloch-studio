@@ -1,5 +1,5 @@
 ---
-lead: A grain in a glass of water trembles without stopping, and never gets tired. The liquid slows it down and pushes it at the same time, and the two are one. Understanding this, in 1905, convinced the world that atoms exist. Today it is the basis for simulating almost everything that is soft, alive or small.
+lead: A grain in a glass of water trembles without stopping, and never gets tired. The liquid slows it down and pushes it at the same time, and the two are one. Understanding this, in 1905, opened the way to the measurements that convinced the world that atoms exist. Today it is the basis for simulating almost everything that is soft, alive or small.
 - write the Langevin equation and say what each term is
 - use Einstein's relation with real numbers
 - tell straight flight from diffusion
@@ -7,7 +7,7 @@ lead: A grain in a glass of water trembles without stopping, and never gets tire
 ---
 ## Friction and noise
 
-A sphere of one micron in water suffers trillions of collisions per second. Nobody is going to describe them one by one. In 1908 Paul Langevin split their effect into two: a brake, which is the average, and a noise, which is the rest.
+A sphere of one micron in water suffers about $10^{19}$ collisions per second. Nobody is going to describe them one by one. In 1908 Paul Langevin split their effect into two: a brake, which is the average, and a noise, which is the rest.
 
 :::eq langevin
 

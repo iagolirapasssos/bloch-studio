@@ -1,5 +1,5 @@
 ---
-lead: En 1925, un estudiante de doctorado resolvió el modelo de imán que le dio su director y llegó a un resultado decepcionante: no funciona como imán. El estudiante era Ernst Ising. La decepción se convirtió en el modelo más estudiado de la física estadística, y su solución cabe en una matriz de dos filas.
+lead: En 1924, un estudiante de doctorado resolvió el modelo de imán que le dio su director y llegó a un resultado decepcionante: no funciona como imán. El estudiante era Ernst Ising. La decepción se convirtió en el modelo más estudiado de la física estadística, y su solución cabe en una matriz de dos filas.
 - escribir la energía del modelo de Ising
 - calcular la función de partición con la matriz de transferencia
 - explicar, con energía y entropía, por qué la cadena no se ordena

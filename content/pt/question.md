@@ -76,7 +76,7 @@ Se não houver resposta em dez dias, escreva de novo, com a mesma educação. Ca
 :::quiz
 ? Qual destas é uma pergunta de pesquisa?
 - Estudo de propriedades eletrônicas de MoS₂ | É um tema.
-+ A camada dupla de MoS₂ ainda tem gap direto sob 2% de tração? | Certo. Há um sim, um não e um como saber.
++ A camada única de MoS₂ ainda tem gap direto sob 2% de tração? | Certo. Há um sim, um não e um como saber.
 - Por que o universo existe? | Falta o ataque razoável.
 ? Quando escrever o que refutaria a hipótese?
 + Antes de calcular | Isso.

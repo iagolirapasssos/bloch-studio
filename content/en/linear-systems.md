@@ -42,11 +42,11 @@ Solve $10^{-4}x + y = 1$ and $x + y = 2$ keeping only three digits. The right an
 
 ## One, none or infinitely many
 
-The number of pivots is the [[rank]] of the matrix, $r$. It counts how many equations say something new, and it decides everything:
+The number of pivots is the [[rank]] of the matrix, $r$. It counts how many equations say something new and, together with the right-hand side, decides everything:
 
 | Situation | Sign in the staircase | Solutions |
 | --- | --- | --- |
-| rank equal to the number of unknowns | a pivot in each column | one |
+| rank equal to the number of unknowns, with no contradiction | a pivot in each column | one |
 | row $0 = c$, with $c \neq 0$ | the right-hand side contradicts the rows | none |
 | columns without a pivot, no contradiction | $n - r$ free unknowns | infinitely many |
 

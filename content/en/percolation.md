@@ -1,5 +1,5 @@
 ---
-lead: Close the bonds of a network at random, one by one. For a long time nothing happens. Then, suddenly, there is a path from end to end. Percolation is the simplest phase transition there is, and its version with time describes epidemics, fires and the onset of turbulence.
+lead: Open the bonds of a network at random, one by one. For a long time nothing happens. Then, suddenly, there is a path from end to end. Percolation is the simplest phase transition there is, and its version with time describes epidemics, fires and the onset of turbulence.
 - define the percolation threshold and the order parameter
 - use the exact exponents of two dimensions
 - explain what an absorbing state is

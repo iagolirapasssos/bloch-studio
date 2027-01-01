@@ -23,7 +23,7 @@ En el espacio real, un vector dice *dónde*. En el espacio recíproco, un vector
 
 :::sim brillouin
 
-Estira $\mathbf{a}_1$ y mira cómo encoge el vector recíproco. Compara las áreas: el producto es siempre $(2\pi)^2$. En tres dimensiones, el volumen de la zona es $(2\pi)^3$ dividido entre el volumen de la celda. Celda grande, zona pequeña.
+Aumenta la longitud $a_1$, que estira toda la red, y mira cómo encogen los dos vectores recíprocos. Cambia solo la razón entre las longitudes, y solo $\mathbf{b}_2$ cambia de tamaño. Compara las áreas: el producto es siempre $(2\pi)^2$. En tres dimensiones, el volumen de la zona es $(2\pi)^3$ dividido entre el volumen de la celda. Celda grande, zona pequeña.
 
 ## Cada G es una familia de planos
 

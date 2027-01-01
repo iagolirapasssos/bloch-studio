@@ -20,7 +20,7 @@ Para obtener la matriz, elige una base y pregunta adónde va cada uno de sus vec
 ? Correcto: la derivada de $5 + 4x + 3x^2$ es $4 + 6x$. Y $D^3 = 0$, porque derivar tres veces lo borra todo.
 :::
 
-En mecánica cuántica, el momento es un operador que deriva, y la energía es un operador que deriva dos veces. Una vez elegida una base, los dos se vuelven matrices con esta misma receta.
+En mecánica cuántica, el momento es un operador que deriva, y la energía cinética es un operador que deriva dos veces. Una vez elegida una base, los dos se vuelven matrices con esta misma receta.
 
 ## Lo que se borra y lo que se alcanza
 
@@ -43,7 +43,7 @@ Los vectores $M\mathbf{w}_j$ generan la imagen, porque los $M\mathbf{u}_i$ son c
 
 ## Los cuatro subespacios
 
-Toda matriz $m \times n$ de rango $r$ organiza dos espacios, el de entrada y el de salida, en dos partes perpendiculares cada uno. Gilbert Strang lo llama el teorema fundamental del álgebra lineal [@strang1993]:
+Toda matriz real $m \times n$ de rango $r$ organiza dos espacios, el de entrada y el de salida, en dos partes perpendiculares cada uno. Con números complejos, cambia $M^T$ por $M^\dagger$. Gilbert Strang lo llama el teorema fundamental del álgebra lineal [@strang1993]:
 
 | Subespacio | Vive en | Dimensión | Perpendicular a |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Toda matriz $m \times n$ de rango $r$ organiza dos espacios, el de entrada y el 
 La primera perpendicularidad es inmediata: $M\mathbf{x} = \mathbf{0}$ dice que cada fila por $\mathbf{x}$ da cero. Y la tabla esconde una sorpresa: el número de filas independientes siempre es igual al de columnas independientes.
 
 :::idea Núcleo y átomos que sobran
-En una red con $N_A$ átomos de un tipo y $N_B$ del otro, en la que cada átomo solo salta al tipo opuesto, el hamiltoniano es un bloque $N_A \times N_B$. Por el teorema, sobran al menos $|N_A - N_B|$ estados de energía cero. Así ganó su estado la vacante del grafeno, del capítulo {ch:tb-beyond}: quitar un átomo desequilibra la cuenta en 1.
+En una red con $N_A$ átomos de un tipo y $N_B$ del otro, en la que cada átomo solo salta al tipo opuesto y todos tienen la misma energía, tomada como cero, el hamiltoniano se resume en un bloque $N_A \times N_B$ y su adjunta. Por el teorema, sobran al menos $|N_A - N_B|$ estados de energía cero. Así ganó su estado la vacante del grafeno, del capítulo {ch:tb-beyond}: quitar un átomo desequilibra la cuenta en 1.
 :::
 
 ## Cambiar de base

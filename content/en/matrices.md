@@ -101,7 +101,7 @@ Come back to this table whenever a name appears. The proofs of the properties ar
 | Projector | $P^2 = P = P^\dagger$ | eigenvalues 0 and 1 | measurement, occupied states |
 | Permutation | a single 1 per row and column | it is orthogonal | identical particles |
 | Nilpotent | $M^k = 0$ for some $k$ | all eigenvalues are 0 | operators that create and destroy electrons |
-| Positive definite | $\mathbf{v}^\dagger M\mathbf{v} > 0$ | positive eigenvalues | overlap $S$, stability |
+| Positive definite | $\mathbf{v}^\dagger M\mathbf{v} > 0$ for every $\mathbf{v} \neq \mathbf{0}$ | positive eigenvalues | overlap $S$, stability |
 | Tridiagonal | only three diagonals | eigenvalues quick to find | chain of atoms, well on a grid |
 | Circulant | each row is the previous one shifted | plane waves are the eigenvectors | ring of atoms, Bloch’s theorem |
 | Stochastic | elements $\ge 0$, columns add up to 1 | one eigenvalue is 1 | Markov chains |

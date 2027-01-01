@@ -13,7 +13,7 @@ Durante años, las medidas en semiconductores no se repetían de un laboratorio 
 
 ## Un electrón de más, casi suelto
 
-El fósforo está a la derecha del silicio en la tabla periódica. Cuatro de sus cinco electrones hacen los enlaces. El quinto sobra, sujeto solo por la carga $+e$ del núcleo. Es un átomo de hidrógeno dentro del cristal, con dos diferencias: la masa es la efectiva, y la atracción está debilitada por la permitividad del silicio. El átomo que dona se llama [[donor]].
+El fósforo está a la derecha del silicio en la tabla periódica. Cuatro de sus cinco electrones hacen los enlaces. El quinto sobra, sujeto solo por la carga $+e$ que el ion tiene de más. Es un átomo de hidrógeno dentro del cristal, con dos diferencias: la masa es la efectiva, y la atracción está debilitada por la permitividad del silicio. El átomo que dona se llama [[donor]].
 
 :::eq shallow-donor
 

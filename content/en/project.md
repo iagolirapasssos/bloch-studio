@@ -83,7 +83,7 @@ With it, the three gaps at rest lie at most 0.07 eV from DFT, and five of the si
 | 14, gap almost zero | +0.8% | +1.3% |
 | 14, largest gap | +8.1% | +9.5% |
 
-The order is right in all six. In size, almost all of them turn too early, by about one percentage point. That is a **systematic** error, and the text must say so. The next repair, if someone makes it, should explain it.
+The order is right in all six. Five of the six lie too close to rest, by about one percentage point. That is a **systematic** error, and the text must say so. The next repair, if someone makes it, should explain it.
 
 :::care Two things that careful reading showed
 The DFT paper gives two different positions for the same maximum of the 12-row ribbon: 5.0% in one passage, 9.5% in another. The other ribbons and the spacing of the zigzag point to 5.0%, and that is what we used. And PBE and its relatives get gaps wrong ({ch:gap-problem}): "close to DFT" is not "close to experiment". Write doubts like these in the notebook, and put them in the text.
@@ -101,7 +101,7 @@ This explanation makes a prediction: wider ribbons have lines closer together, a
 1. Keep program, data and version in a repository, and the frozen copy on Zenodo.
 ? {ch:reproducible}. The two programs of this chapter are in [calculos](https://github.com/iagolirapasssos/bloch-studio/tree/main/calculos).
 2. Give an error bar: repeat with exponent 3.0 and 3.7, Poisson 0 and 0.3, and edge 10% and 14%.
-? We already did it for one point: the 13 ribbon closes between 5.2% and 6.7% strain. DFT says 7.3%, outside the range: the difference is not only a matter of parameters ({ch:uncertainty}).
+? We already did it for one point: changing one number at a time, the 13 ribbon closes between 5.2% and 6.7% strain. Changing the three together, between 4.6% and 7.7%. DFT says 7.3%, inside the larger range, but only with Poisson near zero: this test does not decide whether the difference is one of parameters or of physics ({ch:uncertainty}).
 3. Three figures: the structure, the zigzags against DFT, and the lines with the Dirac point.
 ? {ch:figures}.
 4. Five sentences of abstract, and then the text.

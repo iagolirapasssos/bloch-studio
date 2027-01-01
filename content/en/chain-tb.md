@@ -58,7 +58,7 @@ The protection requires that hoppings link only A to B. Add a hopping between at
 
 ## In the laboratory
 
-The SSH chain is no longer only a model. In 2018, two groups assembled graphene ribbons atom by atom, with stretches of different widths. Each junction holds a state, and neighbouring states couple through alternating hoppings. It is an SSH built on purpose [@rizzo2018; @groning2018]. Polyacetylene, for its part, opened the field of conducting polymers, reviewed by the authors themselves in [@heeger1988].
+The SSH chain is no longer only a model. In 2018, two groups assembled, from molecules, graphene ribbons with atomic precision, with stretches of different widths. Each junction holds a state, and neighbouring states couple through alternating hoppings. It is an SSH built on purpose [@rizzo2018; @groning2018]. Polyacetylene, for its part, opened the field of conducting polymers, reviewed by the authors themselves in [@heeger1988].
 
 :::vello Redo the calculation in the IDE
 In VelloTB, under **Structure**, choose the lattice **Chain with two bonds (SSH)**. Under **Model**, use one orbital per atom and the **Exponential** law, so that the short bond has a larger hopping than the long one. Turn on **Bands** and **States on the atoms**, and compare the gap with $2|v-w|$. Then sweep the distance between the two atoms with **Sweep of the gap**: it closes when the bonds become equal.

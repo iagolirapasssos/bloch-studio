@@ -70,7 +70,7 @@ La simulación hace esta cuenta átomo por átomo. Compara con las intensidades 
 | (422) | 88,03° | 19 | 17 |
 | (511) | 94,95° | 11 | 9 |
 
-El acuerdo es bueno, con un patrón: el cálculo queda un poco por encima en ángulos grandes. El motivo se conoce y quedó fuera del modelo. Los átomos vibran, la posición media queda borrosa, y eso debilita más los picos lejanos. Es el factor de Debye-Waller, que aparecerá en la parte sobre vibraciones.
+El acuerdo es bueno, con un patrón: el cálculo queda un poco por encima en ángulos grandes. Los átomos vibran, la posición media queda borrosa, y eso debilita más los picos lejanos. Es el factor de Debye-Waller, que aparecerá en la parte sobre vibraciones. La cuenta ya lo incluye, con un valor medio; sin él, el $(511)$ subiría de 11 a 14. El pequeño exceso puede venir de ese valor medio o de la propia medida, de 1953.
 
 ## Hacer el camino inverso
 

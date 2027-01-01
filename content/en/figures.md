@@ -16,7 +16,7 @@ In 1984, William Cleveland and Robert McGill tested how accurately people read g
 1. position along a common scale
 2. length, direction, angle
 3. area
-4. volume and shade of colour
+4. volume, and last the lightness and strength of colour
 
 So what matters goes to position, and colour is left to separate groups. Pies ask for angles, and 3D bars ask for volumes: the reader gets it wrong, and the graph is to blame.
 
@@ -68,10 +68,10 @@ The screen imitates vision without the green cone with the model of Machado, Oli
 ```
 import numpy as np, matplotlib.pyplot as plt
 e, gap = np.loadtxt("data/clean/agnr13.csv", delimiter=",", unpack=True)
-fig, ax = plt.subplots(figsize=(3.35, 2.4))          # 8.5 cm
+fig, ax = plt.subplots(figsize=(3.35, 2.4), layout="constrained")   # 8.5 cm
 ax.plot(e, gap, "o-", ms=4, lw=1)
 ax.set(xlabel="Strain (%)", ylabel="Gap (eV)", ylim=(0, None))
-fig.savefig("figures/gap.pdf", bbox_inches="tight")
+fig.savefig("figures/gap.pdf")
 ```
 
 :::vello Figures from the IDE

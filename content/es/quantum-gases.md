@@ -38,7 +38,7 @@ Los **bosones** hacen lo contrario. La probabilidad de que un bosón entre en un
 
 Toma un gas de bosones sin ninguna interacción y ve enfriándolo. Los estados excitados solo admiten un número limitado de átomos: la suma de las ocupaciones tiene un techo, porque el potencial químico no puede superar la energía del nivel más bajo. El techo baja con la temperatura. Cuando es menor que el número de átomos, el sobrante no tiene adónde ir. Va entero al nivel más bajo. Es el [[condensate]].
 
-No es que los átomos queden todos casi quietos por falta de energía. A 100 nK, en una trampa común, $k_BT$ aún vale decenas de veces la separación entre los niveles. Aun así, una fracción enorme se concentra en uno solo de ellos.
+No es que los átomos queden todos casi quietos por falta de energía. A 100 nK, en una trampa común, $k_BT$ aún vale más de diez veces la separación entre los niveles. Aun así, una fracción enorme se concentra en uno solo de ellos.
 
 En los experimentos, el gas queda sujeto en una trampa que se comporta como un muelle. Para muchos átomos, la cuenta da [@dalfovo1999]:
 

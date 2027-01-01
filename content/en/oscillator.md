@@ -52,7 +52,7 @@ Change the potential in the `H` line and you can solve any imperfect oscillator,
 
 ## And the wave function?
 
-The condition $\hat a|0\rangle = 0$, in the position basis, is $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. The solution is a bell. The others come from applying $\hat a^\dagger$, which is a derivative, as many times as needed:
+The condition $\hat a|0\rangle = 0$, in the position basis, is $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. The solution is a bell. The others come from applying $\hat a^\dagger$, which multiplies by $x$ and subtracts a derivative, as many times as needed:
 
 :::eq ho-wave
 
@@ -69,7 +69,7 @@ The bell goes back and forth without changing shape, with $\Delta x\,\Delta p = 
 :::deep Why a coherent state stays coherent
 Expand in rungs: $\hat a|\alpha\rangle = \alpha|\alpha\rangle$ requires $c_{n+1}\sqrt{n+1} = \alpha c_n$, and so $c_n = e^{-|\alpha|^2/2}\alpha^n/\sqrt{n!}$.
 
-With time, each term gains $e^{-i(n + 1/2)\omega t}$. The factor $e^{-in\omega t}$ joins $\alpha^n$, and the state is the same with $\alpha$ replaced by $\alpha e^{-i\omega t}$. The complex number $\alpha$ turns, and its real part is the average position.
+With time, each term gains $e^{-i(n + 1/2)\omega t}$. The factor $e^{-in\omega t}$ joins $\alpha^n$, and the state is the same with $\alpha$ replaced by $\alpha e^{-i\omega t}$. The complex number $\alpha$ turns, and its real part gives the average position, $\langle x\rangle = \sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$.
 :::
 
 ## From the oscillator to the phonon

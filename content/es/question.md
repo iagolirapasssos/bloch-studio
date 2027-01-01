@@ -76,7 +76,7 @@ Si no hay respuesta en diez días, escribe de nuevo, con la misma cortesía. Las
 :::quiz
 ? ¿Cuál de estas es una pregunta de investigación?
 - Estudio de propiedades electrónicas de MoS₂ | Es un tema.
-+ ¿La bicapa de MoS₂ sigue teniendo gap directo con 2% de tracción? | Correcto. Hay un sí, un no y un cómo saberlo.
++ ¿La monocapa de MoS₂ sigue teniendo gap directo con 2% de tracción? | Correcto. Hay un sí, un no y un cómo saberlo.
 - ¿Por qué existe el universo? | Falta el ataque razonable.
 ? ¿Cuándo escribir qué refutaría la hipótesis?
 + Antes de calcular | Eso es.

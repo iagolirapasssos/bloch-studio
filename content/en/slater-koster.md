@@ -18,7 +18,7 @@ A p orbital behaves like a vector. It can be split into a part along the bond an
 At 0° the coupling is $V_{pp\sigma}$, at 90° it is $V_{pp\pi}$, and at some angle in between it is **zero**. With s and p, it vanishes at 90°: what the positive lobe gives, the negative one takes away.
 
 :::idea Four numbers in place of infinitely many
-Without this rule, each direction would ask for a new parameter. With it, a material with s and p orbitals needs four integrals per distance: $V_{ss\sigma}$, $V_{sp\sigma}$, $V_{pp\sigma}$ and $V_{pp\pi}$. Geometry does the rest. This is what made tight binding a practical method.
+Without this rule, each direction would ask for a new parameter. With it, a crystal of a single element with s and p orbitals needs four integrals per distance: $V_{ss\sigma}$, $V_{sp\sigma}$, $V_{pp\sigma}$ and $V_{pp\pi}$. With two elements, there are five. Geometry does the rest. This is what made tight binding a practical method.
 :::
 
 ## Building silicon

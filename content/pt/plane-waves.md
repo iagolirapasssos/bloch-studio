@@ -62,12 +62,12 @@ A energia cinética é diagonal no espaço de $\mathbf{G}$, e o potencial, no es
 
 1. Uma célula de grafeno tem área de $18{,}7\ a_0^2$ e altura de 12 Å. Quantas ondas há com 30 Ry?
 2. Um pseudopotencial ultrasuave pede 30 Ry para as ondas. Por que a densidade pede, no mínimo, 120?
-3. Na simulação, qual é o menor corte em que o gap direto fica a menos de 0,05 eV do valor com 12 Ry?
+3. Na simulação, a partir de qual corte o gap direto fica sempre a menos de 0,05 eV do valor com 12 Ry?
 
 :::deep Respostas
 1. $V_c = 18{,}7 \times 22{,}7 = 424\ a_0^3$, $N \approx 424 \times 164/59{,}2 \approx 1180$.
 2. A densidade é o quadrado da onda: o vetor máximo dobra, e a energia quadruplica. Nos ultrasuaves, a carga reposta perto do núcleo pede ainda mais, de 8 a 12 vezes [@qeinput].
-3. Confira na tela: já em 5 Ry a diferença é de uns 0,02 eV. Este potencial é muito macio.
+3. Em 3 Ry a diferença já é de 0,04 eV, mas é sorte: em 6 Ry ela volta a 0,07. Só a partir de 7,5 Ry ela fica sempre abaixo de 0,01 eV. Convergir é não sair mais da tolerância.
 :::
 
 ## Teste o que ficou

@@ -31,8 +31,8 @@ For a spring that becomes 5 times stiffer, $\Delta F = \tfrac12\ln5 = 0{,}805\,k
 2. The dissipated work is $2 - 0{,}805 = 1{,}2\,k_BT$.
 ? It is what was lost by being in a hurry.
 3. Reduce the repetitions to 100 and draw several times. The Jarzynski estimate dances about.
-? It depends on the few repetitions with $W$ close to zero. With 100 attempts, sometimes they do not show up.
-4. Rule of thumb: the number of repetitions needed grows as $e^{W_{dis}/k_BT}$. With $20\,k_BT$ of dissipation, that would be $5\times10^8$.
+? With 100 attempts, the estimate is still off by some $0.08\,k_BT$. Here the repetitions that decide, with $W$ close to zero, are common. When they are rare, the error becomes much larger.
+4. Rule of thumb: the number of repetitions needed grows as $e^{W_{dis}/k_BT}$. Here $W_{dis}$ is that of the process run backwards. If it is $20\,k_BT$, that makes $5\times10^8$.
 ? The 1997 paper itself warns: the method is practical only when the fluctuation of the work is not much larger than $k_BT$ [@jarzynski1997]. An exact equality can be useless in practice.
 :::
 

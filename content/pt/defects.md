@@ -21,7 +21,7 @@ Para números grandes, $\ln n! \approx n\ln n - n$ (Stirling), e a derivada de $
 Igualando $dF/dn$ a zero: $E_v - TS_v = k_BT\ln(N/n)$, ou $n/N = e^{S_v/k_B}e^{-E_v/k_BT}$.
 :::
 
-Como se mede uma coisa dessas? Ralph Simmons e Robert Balluffi tiveram uma ideia limpa nos anos 1960. Aqueceram um metal e mediram duas dilatações ao mesmo tempo: a do comprimento da barra e a da célula, por raios X. Se todos os lugares continuassem ocupados, as duas seriam iguais. A barra cresceu um pouco mais que a célula. A diferença são lugares novos, vazios.
+Como se mede uma coisa dessas? A ideia é limpa, e Ralph Simmons e Robert Balluffi a levaram à precisão nos anos 1960. Aqueceram um metal e mediram duas dilatações ao mesmo tempo: a do comprimento da barra e a da célula, por raios X. Se todos os lugares continuassem ocupados, as duas seriam iguais. A barra cresceu um pouco mais que a célula. A diferença são lugares novos, vazios.
 
 :::sim vacancy
 
@@ -31,7 +31,7 @@ Como se mede uma coisa dessas? Ralph Simmons e Robert Balluffi tiveram uma ideia
 | Ouro | 0,94 | $7{,}2\times10^{-4}$ |
 | Cobre | 1,17 | $1{,}9\times10^{-4}$ (a 1075 °C) |
 
-Os valores são medidos: alumínio [@simmons1960], ouro [@simmons1962] e cobre [@simmons1963]. Repare no resultado comum. No ponto de fusão, faltam alguns átomos em cada dez mil, quase o mesmo número para metais muito diferentes.
+Os valores são medidos: alumínio [@simmons1960], ouro [@simmons1962] e cobre [@simmons1963]. Repare no resultado comum. No ponto de fusão, faltam alguns átomos em cada dez mil, a mesma ordem de grandeza para metais muito diferentes.
 
 :::steps Esfriar um grão de cobre
 1. A 1075 °C, $n/N = e^{1{,}5}\,e^{-1{,}17/(k_B\cdot1348)} = 1{,}9\times10^{-4}$. Em $1\ \mathrm{mm^3}$, com $8{,}5\times10^{19}$ átomos, são $1{,}6\times10^{16}$ vacâncias.

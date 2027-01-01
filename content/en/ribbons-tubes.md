@@ -77,7 +77,7 @@ What is the gap of a $(17,0)$ tube? $17 - 0$ is not a multiple of 3: a semicondu
 + half | Yes. $E_g$ varies as $1/d$.
 - double | It is the opposite: wider means closer to graphene.
 ? In the model with a single hopping, the armchair ribbon of 8 lines has no gap. DFT finds one. What is the model missing?
-- More distant neighbours | On their own, they do not explain it.
+- Second neighbours | They shift the bands, but hardly open a gap. Third neighbours do help too.
 + Different bonds at the edge | Yes. A larger hopping at the edge already opens the gap.
 - d orbitals of carbon | They play no part near the Fermi level.
 :::

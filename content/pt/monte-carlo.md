@@ -57,9 +57,9 @@ Antes de confiar em um programa, teste-o onde a resposta é conhecida. Aqui, uma
 
 :::sim mcmc
 
-Com salto de 0,05 quase tudo é aceito, mas a partícula rasteja e leva muito tempo para conhecer os dois vales. Com salto de 4, quase nada é aceito. No meio há um valor bom, e uma taxa de aceitação entre um quarto e a metade costuma ser um ponto de partida razoável. Olhe a leitura do tempo de autocorrelação enquanto muda o salto.
+Com salto de 0,05 quase tudo é aceito, mas a partícula rasteja e leva muito tempo para conhecer os dois vales. Com salto de 4, a maior parte é recusada: menos de uma proposta em cada cinco passa. No meio há um valor bom, e uma taxa de aceitação entre um quarto e a metade costuma ser um ponto de partida razoável. Olhe a leitura do tempo de autocorrelação enquanto muda o salto.
 
-Agora abaixe a temperatura para 0,08. A partícula fica em um vale só. O histograma parece bonito, liso, convergido. E está errado pela metade.
+Agora ponha o salto em 0,5 e abaixe a temperatura para 0,08. A partícula fica em um vale só. O histograma parece bonito, liso, convergido. E está errado pela metade.
 
 :::care O erro que não aparece no gráfico
 Uma simulação presa parece perfeitamente estável. Nenhuma barra de erro calculada a partir dela acusa o problema, porque ela não sabe o que não visitou. Defenda-se: parta de pontos bem diferentes (tudo alinhado e tudo embaralhado) e só aceite o resultado se os dois chegarem ao mesmo lugar.
@@ -81,7 +81,7 @@ Uma média sem erro não é um resultado. O começo da simulação ainda lembra 
 :::
 
 :::try Faça você mesmo
-Escreva o algoritmo de Ising em sua linguagem preferida, para $L = 16$. Compare a energia por spin em $T = 2{,}5$ com o valor da rede infinita, $-1{,}106$. Depois meça com blocos de 1, 10, 100 e 1000 varreduras e veja o erro crescer. Se ele nunca parar de crescer, a sua simulação é curta demais.
+Escreva o algoritmo de Ising em sua linguagem preferida, para $L = 16$. Compare a energia por spin em $T = 2{,}5$ com $-1{,}133$, o valor para este tamanho com bordas coladas. Na rede infinita ele é $-1{,}106$: a diferença vem do tamanho, e não de um erro seu. Depois meça com blocos de 1, 10, 100 e 1000 varreduras e veja o erro crescer. Se ele nunca parar de crescer, a sua simulação é curta demais.
 :::
 
 ## O que veio depois

@@ -48,7 +48,7 @@ Em 2005, Charles Kane e Eugene Mele mostraram que, no grafeno, um spin-órbita m
 
 ## Um campo magnético, sem parâmetro nenhum
 
-O campo não muda o tamanho dos saltos. Muda a **fase**: ao dar uma volta fechada, o elétron ganha uma fase igual ao fluxo dentro dela, medido em unidades de $h/e$, o [[flux-quantum]].
+O campo não muda o tamanho dos saltos. Muda a **fase**: ao dar uma volta fechada, o elétron ganha uma fase de $2\pi$ vezes o fluxo dentro dela, medido em unidades de $h/e$, o [[flux-quantum]].
 
 :::eq peierls
 
@@ -61,7 +61,7 @@ Destaque 1/5: cinco sub-bandas, com o fundo em −2,966. Aumente o denominador, 
 :::steps Dá para ver isso no laboratório?
 1. Um quantum de fluxo é $h/e = 4136\ \mathrm{T\,nm^2}$. Em um cristal com $a = 0{,}25\ \mathrm{nm}$, a célula tem $0{,}0625\ \mathrm{nm^2}$.
 ? A conta pede 66 mil tesla.
-2. O maior campo contínuo disponível para usuários é de 45 T [@maglab].
+2. Os maiores campos contínuos disponíveis para usuários são de cerca de 45 T [@maglab].
 ? Falta um fator de mil. Não é questão de esperar ímãs melhores.
 3. Então aumente a célula. Grafeno sobre nitreto de boro forma um [[moire]] com período de até uns 13 nm.
 ? As duas redes são quase iguais, e a diferença se repete de longe em longe.

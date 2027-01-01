@@ -57,9 +57,9 @@ Before trusting a program, test it where the answer is known. Here, a single par
 
 :::sim mcmc
 
-With a jump of 0.05 almost everything is accepted, but the particle crawls and takes very long to get to know both valleys. With a jump of 4 almost nothing is accepted. In between lies a good value, and an acceptance rate between a quarter and a half is usually a reasonable starting point. Watch the autocorrelation time while you change the jump.
+With a jump of 0.05 almost everything is accepted, but the particle crawls and takes very long to get to know both valleys. With a jump of 4 most are refused: fewer than one proposal in five gets through. In between lies a good value, and an acceptance rate between a quarter and a half is usually a reasonable starting point. Watch the autocorrelation time while you change the jump.
 
-Now lower the temperature to 0.08. The particle stays in a single valley. The histogram looks lovely, smooth, converged. And it is wrong by half.
+Now set the jump to 0.5 and lower the temperature to 0.08. The particle stays in a single valley. The histogram looks lovely, smooth, converged. And it is wrong by half.
 
 :::care The error that does not show in the plot
 A trapped simulation looks perfectly stable. No error bar calculated from it gives the problem away, because it does not know what it has not visited. Protect yourself: start from very different points (everything aligned and everything shuffled) and accept the result only if both reach the same place.
@@ -81,7 +81,7 @@ A mean without an error is not a result. The start of the simulation still remem
 :::
 
 :::try Do it yourself
-Write the Ising algorithm in your favourite language, for $L = 16$. Compare the energy per spin at $T = 2{,}5$ with the value for the infinite lattice, $-1{,}106$. Then measure with blocks of 1, 10, 100 and 1000 sweeps and watch the error grow. If it never stops growing, your simulation is too short.
+Write the Ising algorithm in your favourite language, for $L = 16$. Compare the energy per spin at $T = 2{,}5$ with $-1.133$, the value for this size with glued edges. On the infinite lattice it is $-1.106$: the difference comes from the size, not from a mistake of yours. Then measure with blocks of 1, 10, 100 and 1000 sweeps and watch the error grow. If it never stops growing, your simulation is too short.
 :::
 
 ## What came afterwards

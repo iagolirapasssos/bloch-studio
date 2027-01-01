@@ -62,7 +62,7 @@ Pegue um vetor qualquer, bom ou ruim, e calcule o [[rayleigh-quotient]]:
 
 O resultado **nunca** fica abaixo do menor autovalor. A prova cabe em uma linha: escreva $v = \sum_n c_nu_n$ na base de autovetores, e o quociente é a média dos autovalores com pesos $|c_n|^2$. Uma média não pode ser menor que o menor dos números.
 
-Isso transforma o problema de achar a energia do estado fundamental em um problema de minimizar: chute uma forma com alguns parâmetros e desça. O erro na energia é quadrático no erro do vetor. Um vetor 10% errado dá uma energia cerca de 1% errada. É por isso que orbitais aproximados dão energias boas.
+Isso transforma o problema de achar a energia do estado fundamental em um problema de minimizar: chute uma forma com alguns parâmetros e desça. O erro na energia é quadrático no erro do vetor. Um vetor 10% errado erra a energia em cerca de 1% da distância até os níveis de cima. É por isso que orbitais aproximados dão energias boas.
 
 :::check
 Para as três massas do capítulo {ch:eigenvalues}, chute $v = (1, 1, 1)$. Então $Mv = (1, 0, 1)$ e $R = 2/3 = 0{,}667$. O valor exato é $0{,}586$. Com $v = (2, 3, 2)$, $Mv = (1, 2, 1)$ e $R = (2 + 6 + 2)/17 = 0{,}588$. Um chute de números inteiros errou só 0,4%.
@@ -88,7 +88,7 @@ A matriz $S$ é [[positive-definite]], porque $\mathbf{c}^\dagger S\mathbf{c}$ �
 2. $(\varepsilon - E)^2 = (t - Es)^2$, e portanto $\varepsilon - E = \pm(t - Es)$.
 ? Tire a raiz dos dois lados.
 3. $E_\pm = \dfrac{\varepsilon \pm t}{1 \pm s}$.
-? Com $t < 0$, o nível de cima sobe mais do que o de baixo desce, por causa do $1 - s$. É por isso que o He₂ não se forma.
+? Com $t < 0$, o nível de cima sobe mais do que o de baixo desce, por causa do $1 - s$. É por isso que dois átomos de hélio não fazem uma ligação química.
 :::
 
 ## Exercícios

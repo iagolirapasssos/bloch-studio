@@ -23,7 +23,7 @@ No espaço real, um vetor diz *onde*. No espaço recíproco, um vetor diz *com q
 
 :::sim brillouin
 
-Estique $\mathbf{a}_1$ e veja o vetor recíproco encolher. Compare as áreas: o produto é sempre $(2\pi)^2$. Em três dimensões, o volume da zona é $(2\pi)^3$ dividido pelo volume da célula. Célula grande, zona pequena.
+Aumente o comprimento $a_1$, que estica a rede inteira, e veja os dois vetores recíprocos encolherem. Mude só a razão entre os comprimentos, e só $\mathbf{b}_2$ muda de tamanho. Compare as áreas: o produto é sempre $(2\pi)^2$. Em três dimensões, o volume da zona é $(2\pi)^3$ dividido pelo volume da célula. Célula grande, zona pequena.
 
 ## Cada G é uma família de planos
 

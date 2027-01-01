@@ -48,7 +48,7 @@ Rehicimos esa cuenta para el libro, con los parámetros de Mikito Koshino y cole
 
 :::sim magic
 
-En una banda tan estrecha los electrones casi no tienen energía cinética, y la repulsión manda. En 2018, el grupo de Pablo Jarillo-Herrero midió dispositivos a 1,1° y halló un aislante donde la teoría de bandas daría un metal [@cao2018b], y, al lado, superconductividad hasta 1,7 K, con solo $10^{11}$ electrones por cm² [@cao2018].
+En una banda tan estrecha los electrones casi no tienen energía cinética, y la repulsión manda. En 2018, el grupo de Pablo Jarillo-Herrero midió dispositivos a 1,1° y halló un aislante donde la teoría de bandas daría un metal [@cao2018b], y, al lado, superconductividad hasta 1,7 K, con solo unos $10^{11}$ portadores por cm², contados desde el aislante [@cao2018].
 
 :::care Lo que no tiene esta cuenta
 El modelo continuo ignora la repulsión, que en el ángulo mágico es mayor que la anchura de la banda. Ignora también que las láminas se deforman y que el ángulo varía dentro de la misma muestra. Dice **dónde** buscar. Lo que se encuentra ahí pide otra teoría.
@@ -58,7 +58,7 @@ En láminas de WSe₂ sobre WS₂, el moiré existe incluso sin giro, porque las
 
 ## Cuántos existen
 
-En 2018, Nicolas Mounet y colegas pasaron por DFT más de cien mil cristales conocidos y hallaron 1036 que se exfolian con facilidad [@mounet2018]. La base abierta C2DB trae estructura, estabilidad, bandas y respuestas de miles de láminas, existentes o imaginadas [@haastrup2018].
+En 2018, Nicolas Mounet y colegas partieron de más de cien mil cristales conocidos, separaron por la geometría unos 5600 hechos de capas, pasaron esos por DFT y hallaron 1036 que se exfolian con facilidad [@mounet2018]. La base abierta C2DB trae estructura, estabilidad, bandas y respuestas de miles de láminas, existentes o imaginadas [@haastrup2018].
 
 Antes de elegir un material de una base, revisa tres columnas: la energía por encima de la fase más estable, la ausencia de fonones con frecuencia imaginaria (capítulo {ch:phonons}) y el funcional usado para el gap (capítulo {ch:gap-problem}).
 

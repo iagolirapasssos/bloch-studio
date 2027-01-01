@@ -38,7 +38,7 @@ Quando as manchas se encostam, a natureza da partícula passa a mandar. As duas 
 
 Pegue um gás de bósons sem nenhuma interação e vá esfriando. Os estados excitados só comportam um número limitado de átomos: a soma das ocupações tem um teto, porque o potencial químico não pode passar da energia do nível mais baixo. O teto diminui com a temperatura. Quando ele fica menor que o número de átomos, o excedente não tem para onde ir. Vai todo para o nível mais baixo. É o [[condensate]].
 
-Não é que os átomos fiquem todos quase parados por falta de energia. A 100 nK, em uma armadilha comum, $k_BT$ ainda vale dezenas de vezes o espaçamento entre os níveis. Mesmo assim, uma fração enorme se concentra em um só deles.
+Não é que os átomos fiquem todos quase parados por falta de energia. A 100 nK, em uma armadilha comum, $k_BT$ ainda vale mais de dez vezes o espaçamento entre os níveis. Mesmo assim, uma fração enorme se concentra em um só deles.
 
 Nos experimentos, o gás fica preso em uma armadilha que se comporta como uma mola. Para muitos átomos, a conta dá [@dalfovo1999]:
 

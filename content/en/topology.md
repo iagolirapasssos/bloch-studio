@@ -51,7 +51,7 @@ These lines are the [[bulk-boundary]]. The vacuum has number zero. To go from 1 
 The model left the paper twice: in 2013, in a film of topological insulator with chromium, with the resistance at the value $h/e^2$ with no field [@chang2013], and in 2014, with cold atoms in a lattice of light [@jotzu2014].
 
 :::deep Calculating the number without choosing phases
-The computer returns each eigenvector with an arbitrary phase, and differentiating that makes no sense. Takahiro Fukui, Yasuhiro Hatsugai and Hiroshi Suzuki gave the way out in 2005 [@fukui2005]: on each small square of the mesh, multiply the four products $\langle u_1|u_2\rangle\langle u_2|u_3\rangle\langle u_3|u_4\rangle\langle u_4|u_1\rangle$ and take the angle. The loose phases cancel, and the sum gives an exact integer, even on coarse meshes. This is what the simulation does.
+The computer returns each eigenvector with an arbitrary phase, and differentiating that makes no sense. Takahiro Fukui, Yasuhiro Hatsugai and Hiroshi Suzuki gave the way out in 2005 [@fukui2005]: on each small square of the mesh, multiply the four products $\langle u_1|u_2\rangle\langle u_2|u_3\rangle\langle u_3|u_4\rangle\langle u_4|u_1\rangle$ and take the angle. The loose phases cancel, and the sum, divided by $2\pi$, gives an exact integer, even on coarse meshes. This is what the simulation does.
 :::
 
 ## With time reversal

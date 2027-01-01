@@ -52,7 +52,7 @@ You asked a model of independent electrons, made to get the density right, for t
 
 **The scissors.** Raise all the empty bands by the measured difference. It serves for drawing spectra. It predicts nothing: you already need to know the answer.
 
-**Hybrids.** Mixing exact exchange straightens the $E(N)$ curve. With HSE, our silicon went to 1.16 eV. The price is tens of times more time.
+**Hybrids.** Mixing exact exchange straightens the $E(N)$ curve. With HSE, we estimate 1.16 eV for our silicon (the calculated distance from $\Gamma$ to X, minus the drop to the bottom of the conduction band, taken from PBE). The price is tens of times more time.
 
 :::care The trap that almost caught us
 In the first attempt with HSE, the distance from $\Gamma$ to X was 1.73 eV. Exact exchange has its own sum over $\mathbf q$ points, and we were using $2\times2\times2$. With $4\times4\times4$ it fell to 1.30. The error was larger than the effect sought, and the program gave no warning.
@@ -124,5 +124,5 @@ VelloTB offers LDA and PBE [@vellotb]. The gaps it shows in that mode are Kohn-S
 ? Which statement does a PBE calculation support best?
 + "The gap decreases when the ribbon widens" | Yes. The error is similar in both and the trend survives.
 - "The gap is 0.64 eV" | As an absolute number, it is underestimated.
-- "The material absorbs from 0.64 eV" | That is the optical gap, further away still.
+- "The material absorbs from 0.64 eV" | Absorption is the optical gap, another quantity, and this calculation does not give it.
 :::

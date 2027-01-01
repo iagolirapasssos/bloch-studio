@@ -11,8 +11,10 @@ lead: This is the chapter to read with the terminal open. Two text files, two co
 
 ```bash
 sudo apt install quantum-espresso     # Debian, Ubuntu, Mint
-python3 -m pip install pyscf
+python3 -m venv dft && . dft/bin/activate && pip install pyscf
 ```
+
+On Ubuntu 24.04, package 6.7 has a defect and stops with `buffer overflow detected`. Your input is not to blame: use a newer version of the program. If `venv` is missing, install the package `python3-venv`.
 
 One file is missing: the pseudopotential. Download `Si.pz-vbc.UPF` from the [legacy table of Quantum ESPRESSO](https://pseudopotentials.quantum-espresso.org/legacy_tables/original-qe-pp-library/si) and put it in a folder `pseudo` [@qepseudo]. It is old and simple, great for learning. For research, use the tested libraries of the chapter {ch:plane-waves}.
 

@@ -38,7 +38,7 @@ Together they define an [[orbital]]. The electron also has [[spin]], with two va
 
 :::sim orbital
 
-Use the simulation to check the rule of nodes. The orbital with number $n$ and momentum $\ell$ has $n - \ell - 1$ spheres where the wave vanishes, and $\ell$ planes or cones [@zwiebachh]. The 2s has one sphere, the 2p has one plane, the 3d has two planes. The total is always $n - 1$, as in the well of the previous chapter.
+Use the simulation to check the rule of nodes. The orbital with number $n$ and momentum $\ell$ has $n - \ell - 1$ spheres where the wave vanishes, and $\ell$ planes or cones [@zwiebachh]. The 2s has one sphere, the 2p has one plane, the 3d xz has two planes, and the 3d z², two cones. The total is always $n - 1$, as in the well of {ch:quantum}.
 
 Look at the graph on the right as well. In the 1s of hydrogen, the most likely distance is $53\ \mathrm{pm}$, exactly $a_0$. Raise the charge to $Z = 6$: the orbital shrinks six times. That is what happens to the inner electrons of a carbon atom, which stay glued to the nucleus and take part in nothing.
 

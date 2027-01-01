@@ -28,7 +28,7 @@ In a cubic crystal, the direction $[hkl]$ is perpendicular to the plane $(hkl)$,
 
 :::eq d-spacing
 
-The larger the indices, the closer the planes and the fewer atoms in each. A plane with many atoms is far from its neighbours and weakly bound to them. That is where many crystals open.
+In a simple cubic lattice, the larger the indices, the closer the planes and the fewer atoms in each. In fcc and bcc there are also planes of atoms halfway: in copper, the $(100)$ ones are $a/2$ apart, and the fullest and most widely spaced are the $(111)$. A plane with many atoms is far from its neighbours and weakly bound to them. That is where many crystals open.
 
 :::steps How many atoms are on each face of copper
 1. In the $(111)$ plane, the atoms form triangles of side $d = 2.556\ \mathrm{\AA}$. Each takes up $\frac{\sqrt3}{2}d^2 = 5.66\ \mathrm{\AA^2}$: that is $17.7$ atoms per $\mathrm{nm^2}$.
@@ -49,7 +49,7 @@ A symmetry operation is a movement after which the crystal looks untouched. Ther
 - **Inversion**: replacing $\mathbf{r}$ with $-\mathbf{r}$.
 - **Combinations**, such as turning and sliding half a step (screw axis) or reflecting and sliding (glide plane).
 
-The operations that leave one point fixed form the [[point-group]]. There are 32 of them compatible with a lattice, already listed in the nineteenth century [@itahist]. Adding the translations gives the [[space-group]], and there are 230 types [@itspace]. Every known crystal is in one of them. Diamond is number 227, $Fd\bar3m$. Copper is 225, $Fm\bar3m$.
+The operations that leave one point fixed form the [[point-group]]. There are 32 of them compatible with a lattice, already listed in the nineteenth century [@itahist]. Adding the translations gives the [[space-group]], and there are 230 types [@itspace]. Every crystal that repeats is in one of them. Diamond is number 227, $Fd\bar3m$. Copper is 225, $Fm\bar3m$.
 
 :::idea Why this saves work
 If two atoms are related by symmetry, calculating one is enough. If two directions are equivalent, measuring one is enough. In a band calculation of copper, the 48 operations of the cube let us solve only $\frac{1}{48}$ of the Brillouin zone. Symmetry is the only shortcut that costs no accuracy.

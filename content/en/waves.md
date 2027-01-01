@@ -88,7 +88,7 @@ To make a narrow pulse, many different waves must be added. If few are used, the
 
 :::eq width-product
 
-The product of the widths is a number of order one, and that comes from the mathematics of Fourier, not from quantum mechanics [@zwiebach7]. Quantum mechanics only adds that the momentum of a particle is $\hbar k$. With that, the relation becomes Heisenberg's uncertainty principle.
+The product of the widths never falls below 1/2, and that comes from the mathematics of Fourier, not from quantum mechanics [@zwiebach7]. Quantum mechanics only adds that the momentum of a particle is $\hbar k$. With that, the relation becomes Heisenberg's uncertainty principle.
 
 ## When only points exist
 

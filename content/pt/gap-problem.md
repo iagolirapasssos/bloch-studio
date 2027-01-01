@@ -52,7 +52,7 @@ Você pediu a um modelo de elétrons independentes, feito para acertar a densida
 
 **A tesoura.** Suba todas as bandas vazias pela diferença medida. Serve para desenhar espectros. Não prevê nada: você já precisa saber a resposta.
 
-**Híbridos.** Misturar troca exata endireita a curva de $E(N)$. Com a HSE, o nosso silício foi a 1,16 eV. O preço é de dezenas de vezes mais tempo.
+**Híbridos.** Misturar troca exata endireita a curva de $E(N)$. Com a HSE, estimamos 1,16 eV para o nosso silício (a distância de $\Gamma$ a X calculada, menos a descida até o fundo da condução, tirada da PBE). O preço é de dezenas de vezes mais tempo.
 
 :::care A armadilha que quase nos pegou
 Na primeira tentativa com HSE, a distância de $\Gamma$ a X deu 1,73 eV. A troca exata tem uma soma própria sobre pontos $\mathbf q$, e usávamos $2\times2\times2$. Com $4\times4\times4$ ela caiu para 1,30. O erro era maior que o efeito procurado, e o programa não avisou.
@@ -124,5 +124,5 @@ O VelloTB oferece LDA e PBE [@vellotb]. Os gaps que ele mostrar nesse modo são 
 ? Qual afirmação um cálculo em PBE sustenta melhor?
 + "O gap diminui quando a fita alarga" | Sim. O erro é parecido nas duas e a tendência sobrevive.
 - "O gap é 0,64 eV" | Como número absoluto, ele está subestimado.
-- "O material absorve a partir de 0,64 eV" | Isso é o gap óptico, ainda mais distante.
+- "O material absorve a partir de 0,64 eV" | A absorção é o gap óptico, outra grandeza, e este cálculo não a dá.
 :::

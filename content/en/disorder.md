@@ -32,7 +32,7 @@ The idea of Edwards and Anderson was to compare the system with itself. Take two
 
 :::sim glass
 
-Compare 1 sweep with 10 000. Sudden cooling stops at a high energy: each spin is satisfied with its neighbours, but the whole is far from the best. Slow cooling, called *annealing*, goes lower. Then look at the overlap between the two replicas. They reach almost equal energies through different arrangements. Set the share of opposite bonds to zero, and the two come to agree, except when one gets stuck in two stripes.
+Compare 1 sweep with 10 000. Sudden cooling stops at a high energy: each spin is satisfied with its neighbours, but the whole is far from the best. Slow cooling, called *annealing*, goes lower. Then look at the overlap between the two replicas. They reach almost equal energies through different arrangements. Leave it at 10 000 sweeps and set the share of opposite bonds to zero: the two come to agree. With few sweeps, one of them may get stuck in two stripes.
 
 :::care Finding the minimum is truly hard
 In two dimensions there are fast algorithms for the state of lowest energy. In three the problem is NP-hard: no efficient method is known, and many practical problems, from routes to timetables, can be translated into it. Annealing gives a good answer, with no guarantee that it is the best. Whoever reports "the ground state" of such a system must say how they know.

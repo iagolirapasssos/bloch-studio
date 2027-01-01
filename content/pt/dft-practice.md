@@ -11,8 +11,10 @@ O **Quantum ESPRESSO** é um conjunto de programas livres de ondas planas, manti
 
 ```bash
 sudo apt install quantum-espresso     # Debian, Ubuntu, Mint
-python3 -m pip install pyscf
+python3 -m venv dft && . dft/bin/activate && pip install pyscf
 ```
+
+No Ubuntu 24.04, o pacote 6.7 tem um defeito e para com `buffer overflow detected`. A culpa não é da sua entrada: use uma versão mais nova do programa. Se o `venv` faltar, instale o pacote `python3-venv`.
 
 Falta um arquivo: o pseudopotencial. Baixe `Si.pz-vbc.UPF` na [tabela antiga do Quantum ESPRESSO](https://pseudopotentials.quantum-espresso.org/legacy_tables/original-qe-pp-library/si) e ponha-o em uma pasta `pseudo` [@qepseudo]. Ele é velho e simples, ótimo para aprender. Para pesquisa, use as bibliotecas testadas do capítulo {ch:plane-waves}.
 

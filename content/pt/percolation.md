@@ -1,5 +1,5 @@
 ---
-lead: Feche ligações de uma rede ao acaso, uma por uma. Por muito tempo, nada acontece. Então, de repente, há um caminho de ponta a ponta. A percolação é a transição de fase mais simples que existe, e a sua versão com tempo descreve epidemias, incêndios e a chegada da turbulência.
+lead: Abra ligações de uma rede ao acaso, uma por uma. Por muito tempo, nada acontece. Então, de repente, há um caminho de ponta a ponta. A percolação é a transição de fase mais simples que existe, e a sua versão com tempo descreve epidemias, incêndios e a chegada da turbulência.
 - definir o limiar de percolação e o parâmetro de ordem
 - usar expoentes exatos de duas dimensões
 - explicar o que é um estado absorvente

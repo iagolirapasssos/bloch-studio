@@ -42,6 +42,8 @@ git add scripts LEEME.md              # lo que entra en la foto
 git commit -m "malla 12 convergida"   # toma la foto
 git log --oneline                     # lista las fotos
 git push                              # manda una copia a GitHub
+# solo la primera vez, antes del push: une la carpeta al repositorio creado en el sitio
+git remote add origin URL && git push -u origin HEAD
 ```
 
 Una foto por idea, con un recado que diga **por qué**. Los archivos enormes quedan fuera, en un repositorio de datos. Contraseñas y claves nunca entran: lo que fue a GitHub una vez debe tratarse como público.

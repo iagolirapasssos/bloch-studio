@@ -83,7 +83,7 @@ Con él, los tres gaps en reposo quedan a 0,07 eV de la DFT como máximo, y cinc
 | 14, gap casi cero | +0,8% | +1,3% |
 | 14, gap máximo | +8,1% | +9,5% |
 
-El orden está bien en los seis. En tamaño, casi todos giran demasiado pronto, por cerca de un punto porcentual. Es un error **sistemático**, y el texto tiene que decirlo. El arreglo siguiente, si alguien lo hace, debe explicarlo.
+El orden está bien en los seis. Cinco de los seis quedan demasiado cerca del reposo, por cerca de un punto porcentual. Es un error **sistemático**, y el texto tiene que decirlo. El arreglo siguiente, si alguien lo hace, debe explicarlo.
 
 :::care Dos cosas que mostró la lectura atenta
 El artículo de DFT da dos posiciones distintas para el mismo máximo de la cinta de 12 filas: 5,0% en un fragmento, 9,5% en otro. Las otras cintas y el paso del zigzag apuntan a 5,0%, y es lo que usamos. Y la PBE y sus parientes fallan los gaps ({ch:gap-problem}): "cerca de la DFT" no es "cerca del experimento". Anota dudas así en el cuaderno, y ponlas en el texto.
@@ -101,7 +101,7 @@ Esta explicación hace una predicción: las cintas más anchas tienen rectas má
 1. Guarda programa, datos y versión en un repositorio, y la copia congelada en Zenodo.
 ? {ch:reproducible}. Los dos programas de este capítulo están en [calculos](https://github.com/iagolirapasssos/bloch-studio/tree/main/calculos).
 2. Da barra de error: repite con exponente 3,0 y 3,7, Poisson 0 y 0,3, y borde 10% y 14%.
-? Ya lo hicimos para un punto: la cinta de 13 se cierra entre 5,2% y 6,7% de deformación. La DFT dice 7,3%, fuera del rango: la diferencia no es solo de parámetro ({ch:uncertainty}).
+? Ya lo hicimos para un punto: cambiando un número cada vez, la cinta de 13 se cierra entre 5,2% y 6,7% de deformación. Cambiando los tres juntos, entre 4,6% y 7,7%. La DFT dice 7,3%, dentro del rango mayor, pero solo con Poisson cerca de cero: esta prueba no decide si la diferencia es de parámetro o de física ({ch:uncertainty}).
 3. Tres figuras: la estructura, los zigzags contra la DFT, y las rectas con el punto de Dirac.
 ? {ch:figures}.
 4. Cinco frases de resumen, y después el texto.

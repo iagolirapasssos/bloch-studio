@@ -36,7 +36,7 @@ A [[vector-space]] is any set in which adding and multiplying by a scalar never 
 
 The list looks like red tape, but it pays well: whatever is proved from it alone holds for **all** spaces at once. Here are four of them:
 
-- **Lists of $n$ real numbers, $\mathbb{R}^n$, or complex ones, $\mathbb{C}^n$.** Quantum mechanics uses the complex ones, and not on a whim: there are network experiments in which a theory with real numbers only predicts different results [@renou2021].
+- **Lists of $n$ real numbers, $\mathbb{R}^n$, or complex ones, $\mathbb{C}^n$.** Quantum mechanics uses the complex ones, and not on a whim: there are network experiments in which a theory with real numbers only, joining systems by the same rule, predicts different results [@renou2021].
 - **Polynomials of degree up to 2.** Add $1 + x$ to $3x^2$ and the result is still a polynomial of degree up to 2.
 - **2 × 2 matrices.** They add element by element.
 - **Wave functions.** If $\psi_1$ and $\psi_2$ are possible states, so is $\alpha\psi_1 + \beta\psi_2$. Physicists call this [[superposition]].

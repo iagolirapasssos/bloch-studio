@@ -25,7 +25,7 @@ O próprio Materials Project avisa: a PBE subestima os gaps de modo sistemático
 Um arquivo CIF traz a célula, o grupo espacial, as posições e, se for medido, como foi medido. Antes de usar, confira:
 
 1. **Temperatura e pressão** da medida. O material pode ter outra fase no seu caso.
-2. **Ocupação parcial.** Um sítio com 0,5 Fe e 0,5 Co é uma média, e nenhum programa de DFT aceita meio átomo.
+2. **Ocupação parcial.** Um sítio com 0,5 Fe e 0,5 Co é uma média, e um cálculo comum de DFT pede átomos inteiros. Monte uma célula maior com os dois, ou use um método próprio para misturas, como o do cristal virtual.
 3. **Hidrogênios.** Os raios X quase não os veem, e às vezes eles faltam no arquivo ({ch:diffraction}).
 4. **Distâncias.** Dois átomos a 0,8 Å são um erro de leitura do arquivo.
 
@@ -63,7 +63,7 @@ O **ASE** cria e converte estruturas [@ase2017]. O **pymatgen** acha simetrias, 
 
 :::steps Do banco ao seu cálculo
 1. Ache o material nos dois tipos de banco, medido e calculado.
-? Se as redes diferirem mais de 3%, não são a mesma fase, ou há um erro.
+? Se as redes diferirem mais de 3%, desconfie: outra fase, ou um erro. A exceção é a distância entre camadas de um material lamelar, que a PBE erra muito.
 2. Anote o identificador, a data e a versão do banco.
 ? Os bancos são recalculados. O número de hoje pode mudar.
 3. Relaxe com o **seu** funcional antes de qualquer outra conta.

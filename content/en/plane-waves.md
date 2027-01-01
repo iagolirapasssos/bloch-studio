@@ -62,12 +62,12 @@ The kinetic energy is diagonal in $\mathbf{G}$ space, and the potential in real 
 
 1. A graphene cell has an area of $18.7\ a_0^2$ and a height of 12 Å. How many waves are there with 30 Ry?
 2. An ultrasoft pseudopotential asks for 30 Ry for the waves. Why does the density ask for at least 120?
-3. In the simulation, what is the smallest cutoff at which the direct gap is within 0.05 eV of its value at 12 Ry?
+3. In the simulation, from which cutoff on is the direct gap always within 0.05 eV of its value at 12 Ry?
 
 :::deep Answers
 1. $V_c = 18.7 \times 22.7 = 424\ a_0^3$, $N \approx 424 \times 164/59.2 \approx 1180$.
 2. The density is the square of the wave: the largest wavevector doubles, and the energy quadruples. In ultrasoft ones, the charge put back near the nucleus needs even more, 8 to 12 times [@qeinput].
-3. Check on the screen: already at 5 Ry the difference is some 0.02 eV. This potential is very soft.
+3. At 3 Ry the difference is already 0.04 eV, but that is luck: at 6 Ry it goes back to 0.07. Only from 7.5 Ry on does it stay below 0.01 eV. To converge is never to leave the tolerance again.
 :::
 
 ## Test what stayed

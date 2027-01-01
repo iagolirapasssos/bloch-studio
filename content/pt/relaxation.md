@@ -82,7 +82,7 @@ Perto do fundo, todo vale é uma parábola, e uma parábola é uma mola. Desloqu
 :::eq frozen-phonon
 
 :::steps O fônon óptico do silício, à mão
-1. Afastamos um átomo do outro em $u = \pm0{,}01871\ \mathrm{\AA}$ na direção da ligação. A energia subiu 2,384 e 2,296 meV.
+1. Mudamos a distância entre os átomos em $u = \pm0{,}01871\ \mathrm{\AA}$ na direção da ligação. A energia subiu 2,296 meV ao esticar e 2,384 meV ao comprimir.
 ? Esticar e comprimir não custam o mesmo. Somar os dois lados elimina o termo cúbico.
 2. $K = (2{,}384 + 2{,}296)\times10^{-3}/0{,}01871^2 = 13{,}37\ \mathrm{eV/\AA^2} = 214\ \mathrm{N/m}$.
 ? Cada lado vale $\tfrac12Ku^2$, e os dois juntos, $Ku^2$.

@@ -7,7 +7,7 @@ lead: Hasta aquí los átomos casi siempre estuvieron quietos. Suéltalos. La di
 ---
 ## Newton, paso a paso
 
-En 1964, Aneesur Rahman puso 864 átomos de argón en una computadora y vio a un líquido comportarse como líquido [@rahman1964]. Tres años después, Loup Verlet publicó la forma de avanzar en el tiempo que usamos hasta hoy [@verlet1967]:
+En 1964, Aneesur Rahman puso 864 átomos de argón en una computadora y vio a un líquido comportarse como líquido [@rahman1964]. Tres años después, Loup Verlet publicó la forma de avanzar en el tiempo que usamos hasta hoy [@verlet1967]. Esta es la forma más común, escrita después, que guarda también las velocidades:
 
 :::eq verlet
 
@@ -17,11 +17,11 @@ Parece demasiado simple. Su virtud aparece después de un millón de pasos: el e
 
 :::steps Tres experimentos de un minuto
 1. Deja correr el sólido, y lee el error de la energía. Duplica el paso.
-? El error crece unas cuatro veces: el método es de segundo orden. En una cuenta nuestra de 20 unidades de tiempo, pasó de 0,0003 a 0,0010 por átomo, del paso 0,005 al 0,01.
+? El error crece unas cuatro veces: el método es de segundo orden. En una cuenta nuestra de 20 unidades de tiempo, el mayor error pasó de 0,0005 a 0,0019 por átomo, del paso 0,005 al 0,01.
 2. Sube el paso hasta 0,045.
 ? Los átomos avanzan tanto que se meten unos en otros. La fuerza se vuelve enorme y todo sale volando.
 3. Vuelve a 0,005, elige el sólido y pon el baño en **Calentar**.
-? El orden hexagonal cae de golpe: se fundió. Enfríalo, y vuelve poco a poco, con defectos.
+? El orden cae de 0,95 a cerca de 0,77 y ahí se queda: los átomos tiemblan mucho, pero no cambian de lugar. En esta caja pequeña y llena, el cristal no se funde. Ahora elige el líquido, cerca de 0,5, y pon **Enfriar**: el orden sube hasta unos 0,8 y se atasca, con defectos.
 :::
 
 La regla del paso: de diez a veinte pasos por la vibración más rápida. Un sólido de carbono vibra en 20 fs, y pide 1 fs. Con hidrógeno, que vibra en 10 fs, 0,5 fs.
@@ -33,7 +33,7 @@ La regla del paso: de diez a veinte pasos por la vibración más rápida. Un só
 El potencial de Lennard-Jones de la pantalla describe bien el argón, y nada más con la misma calidad. Cada clase de material tuvo el suyo:
 
 - **Silicio:** Stillinger y Weber, en 1985, sumaron un término que penaliza ángulos lejos de 109,5° [@stillinger1985].
-- **Metales:** Daw y Baskes, en 1984, hicieron que la energía dependiera de la densidad de electrones en que está inmerso cada átomo [@daw1984].
+- **Metales:** Daw y Baskes, en 1983 y 1984, hicieron que la energía dependiera de la densidad de electrones en que está inmerso cada átomo [@daw1984].
 - **Todo, despacio:** calcular la fuerza con DFT en cada paso. Es la dinámica *ab initio*, para cientos de átomos y decenas de picosegundos.
 
 ## Potenciales aprendidos

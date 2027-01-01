@@ -24,7 +24,7 @@ Apply a constant field. $k$ grows without stopping, reaches the edge of the zone
 With “never”, the back and forth is perfect. Choose collisions every 0.3 ps, less than one period, and the electron is returned to the bottom of the band before completing the lap. A drift appears. **It is the collisions that allow a steady current.**
 
 :::steps Why this does not happen in a copper wire
-1. In an ordinary wire, the field is about $1\ \mathrm{V/m}$. With $a = 0{,}3\ \mathrm{nm}$, the period is $T_B = 13{,}8\ \mathrm{\mu s}$.
+1. In an ordinary wire, the field is well below $1\ \mathrm{V/m}$. Even with $1\ \mathrm{V/m}$ and $a = 0.3\ \mathrm{nm}$, the period would be $T_B = 13{,}8\ \mathrm{\mu s}$.
 ? $h/e = 4{,}14\times10^{-15}\ \mathrm{V\,s}$, divided by $3\times10^{-10}\ \mathrm{V}$.
 2. The time between collisions is $2{,}5\times10^{-14}\ \mathrm{s}$.
 ? The electron covers a piece of $2\times10^{-9}$ of the zone before starting over.
@@ -52,7 +52,7 @@ For free electrons, $g(E_F) = 3n/2E_F$ and $E_F = \tfrac12mv_F^2$. So $\tfrac13e
 
 The sources of collision add up their rates: $1/\tau = 1/\tau_{\text{defects}} + 1/\tau_{\text{vibrations}}$. This is Matthiessen’s rule, a good approximation. The defects do not depend on temperature. The vibrations do: above room temperature their number is proportional to $T$, and the resistivity of metals grows in a straight line. In the cold they vanish, and a floor is left that measures the purity of the sample.
 
-In semiconductors the story is reversed. The time between collisions also falls with heat, but the number of carriers grows as an exponential and wins.
+In pure semiconductors the story is reversed. The time between collisions also falls with heat, but the number of carriers grows as an exponential and wins.
 
 ## Calculating for real
 
@@ -62,7 +62,7 @@ The bands come from tight binding or DFT. From them come $v$ and $g(E)$ without 
 With a constant $\tau$, a program delivers $\sigma/\tau$. Publishing $\sigma$ in siemens per metre requires saying where $\tau$ came from. A paper that does not say so cannot be reproduced.
 :::
 
-In a magnetic field, the second equation makes $\mathbf{k}$ move in circles on the [[fermi-surface]], without changing energy. Counting those orbits in strong fields is the classic way of measuring its shape. And there is a term missing in the first equation, tied to the geometry of the waves $u_{\mathbf{k}}$. It is left for the chapter {ch:topology}.
+In a magnetic field, the second equation makes $\mathbf{k}$ go around on the [[fermi-surface]], in a plane perpendicular to the field, without changing energy. Counting those orbits in strong fields is the classic way of measuring its shape. And there is a term missing in the first equation, tied to the geometry of the waves $u_{\mathbf{k}}$. It is left for the chapter {ch:topology}.
 
 ## Test what stayed
 

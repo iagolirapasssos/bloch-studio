@@ -39,7 +39,7 @@ Ande um pouco para fora de K. A soma deixa de ser zero e cresce em linha reta co
 A descrição ficou famosa em 2005, quando dois grupos mediram o efeito Hall quântico na folha e encontraram a sequência própria dessas partículas [@novoselov2005]. A folha tinha sido isolada um ano antes [@novoselov2004]. A revisão de Castro Neto e colaboradores [@castroneto2009] reúne o que se deduz do cone.
 
 :::idea Por que o contato não se desfaz
-Uma perturbação pequena desloca o cone, mas não abre gap, se ela tratar A e B do mesmo jeito. O contato é protegido por duas simetrias juntas: a de inversão, que troca A com B, e a de reversão temporal. Quebre a primeira, e o gap abre. É o que faz o segundo controle da simulação, e o que acontece no nitreto de boro, em que A é boro e B é nitrogênio.
+Uma perturbação pequena, que não muda a célula nem mexe com o spin, desloca o cone, mas não abre gap, se ela tratar A e B do mesmo jeito. Sem contar o spin, o contato é protegido por duas simetrias juntas: a de inversão, que troca A com B, e a de reversão temporal. Quebre a primeira, e o gap abre. É o que faz o segundo controle da simulação, e o que acontece no nitreto de boro, em que A é boro e B é nitrogênio.
 :::
 
 ## O que o modelo acerta e o que não

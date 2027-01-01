@@ -77,7 +77,7 @@ Qual o gap de um tubo $(17,0)$? $17 - 0$ não é múltiplo de 3: semicondutor. O
 + a metade | Isso. $E_g$ varia com $1/d$.
 - o dobro | É o contrário: mais largo, mais perto do grafeno.
 ? No modelo de um só salto, a fita armchair de 8 linhas não tem gap. A DFT encontra um. O que falta ao modelo?
-- Mais vizinhos distantes | Sozinhos, eles não explicam.
+- Segundos vizinhos | Eles deslocam as bandas, mas quase não abrem gap. Os terceiros, sim, também ajudam.
 + Ligações diferentes na borda | Sim. Um salto maior na borda já abre o gap.
 - Orbitais d do carbono | Eles não entram perto do nível de Fermi.
 :::

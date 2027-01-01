@@ -48,7 +48,7 @@ En 2005, Charles Kane y Eugene Mele mostraron que, en el grafeno, un espín-órb
 
 ## Un campo magnético, sin ningún parámetro
 
-El campo no cambia el tamaño de los saltos. Cambia la **fase**: al dar una vuelta cerrada, el electrón gana una fase igual al flujo dentro de ella, medido en unidades de $h/e$, el [[flux-quantum]].
+El campo no cambia el tamaño de los saltos. Cambia la **fase**: al dar una vuelta cerrada, el electrón gana una fase de $2\pi$ veces el flujo dentro de ella, medido en unidades de $h/e$, el [[flux-quantum]].
 
 :::eq peierls
 
@@ -61,7 +61,7 @@ Destaca 1/5: cinco subbandas, con el fondo en −2,966. Aumenta el denominador, 
 :::steps ¿Se puede ver esto en el laboratorio?
 1. Un cuanto de flujo es $h/e = 4136\ \mathrm{T\,nm^2}$. En un cristal con $a = 0{,}25\ \mathrm{nm}$, la celda tiene $0{,}0625\ \mathrm{nm^2}$.
 ? La cuenta pide 66 mil teslas.
-2. El mayor campo continuo disponible para usuarios es de 45 T [@maglab].
+2. Los mayores campos continuos disponibles para usuarios son de unos 45 T [@maglab].
 ? Falta un factor de mil. No es cuestión de esperar imanes mejores.
 3. Entonces agranda la celda. El grafeno sobre nitruro de boro forma un [[moire]] con período de hasta unos 13 nm.
 ? Las dos redes son casi iguales, y la diferencia se repite de tarde en tarde.

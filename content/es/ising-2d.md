@@ -46,7 +46,8 @@ El exponente $1/8$ es pequeño, y hace algo sorprendente. En $T = 2{,}2$, a solo
 | 2,0 | 0,911 |
 | 2,2 | 0,785 |
 | 2,26 | 0,613 |
-| 2,269 | 0 |
+| 2,269 | 0,377 |
+| $T_c = 2{,}26919$ | 0 |
 
 ## En tu pantalla
 
@@ -55,7 +56,7 @@ El exponente $1/8$ es pequeño, y hace algo sorprendente. En $T = 2{,}2$, a solo
 Sigue este guion, con calma:
 
 1. En $T = 1{,}5$, pulsa "Mezclar". Aparecen manchas, crecen y se engullen. A veces el sistema se detiene en dos franjas, y queda así mucho tiempo. Eso no es equilibrio, es el camino hacia él.
-2. Sube a $T = 3{,}5$. La figura se vuelve una llovizna. Los valores medidos coinciden con los exactos entre paréntesis en pocos segundos.
+2. Sube a $T = 3{,}5$. La figura se vuelve una llovizna. La energía medida coincide con la exacta, entre paréntesis, en pocos segundos. La magnetización queda un poco por encima de cero, porque la red es finita.
 3. Pon $T = 2{,}27$ y espera. Hay manchas de todos los tamaños, dentro de otras manchas. La magnetización pasea sin decidirse, y la media medida no coincide con la exacta. No es un defecto: la red es finita, y la simulación se volvió lenta.
 4. Allí mismo, cambia Metropolis por Wolff. La figura cambia entera en cada cuadro. La diferencia entre los dos algoritmos es tema de {ch:criticality}.
 5. En $T = 1{,}8$, con todo alineado hacia arriba, lleva el campo a $-0{,}1$. El sistema resiste. De repente una mancha hacia abajo pasa de cierto tamaño y lo toma todo. Así se forma una gota en un vapor, y así pierde un bit un disco magnético.
@@ -70,7 +71,7 @@ En una red finita, la magnetización media con signo es cero a cualquier tempera
 
 ## El modelo salió del papel
 
-Durante décadas, un imán de una sola capa fue solo un ejercicio. En un plano, los espines libres para girar en cualquier dirección no pueden ordenarse por encima del cero absoluto, resultado conocido como teorema de Mermin y Wagner [@tongsft]. Solo hay salida si el cristal sujeta los espines a un eje, y eso es exactamente el modelo de Ising.
+Durante décadas, los imanes de una sola capa solo existieron en el papel o pegados a la superficie de otro cristal. En un plano, los espines libres para girar en cualquier dirección no pueden ordenarse por encima del cero absoluto, resultado conocido como teorema de Mermin y Wagner [@tongsft]. Con interacciones de corto alcance, la salida es que el cristal prefiera un eje. Quedan entonces dos sentidos, y la transición pasa a ser del tipo del modelo de Ising.
 
 En 2016, un grupo coreano mostró que el FePS₃ mantiene el orden magnético hasta una capa, con temperatura de unos 118 K, casi igual que la del cristal grueso, y comparó los datos con la solución de Onsager [@lee2016]. En 2017 llegó el CrI₃: una sola capa es un imán de Ising hasta 45 K, frente a 61 K en el cristal [@huang2017]. Hoy esos materiales son candidatos para memorias y para dispositivos en que un voltaje controla el magnetismo, tema de {ch:two-d}.
 

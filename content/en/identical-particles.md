@@ -47,7 +47,7 @@ $J_{ab}$, the **direct** integral, is the repulsion between two clouds of charge
 1. The complete state, space times spin, is antisymmetric. So a symmetric spatial part goes with the antisymmetric spin, the [[singlet]], and an antisymmetric one with the [[triplet]].
 ? Spin decides the shape of the spatial part, with no force acting on it at all.
 2. $E_{\text{singlet}} = E_0 + J_{ab} + K_{ab}$ and $E_{\text{triplet}} = E_0 + J_{ab} - K_{ab}$, with $K_{ab} > 0$.
-? In the triplet the electrons avoid each other, and repel less.
+? With the same orbitals, the electrons of the triplet avoid each other and repel less. In the real atom the orbitals readjust, and the gain shows up as more attraction from the nucleus.
 3. The difference $2K_{ab}$ can be written as an energy between spins: $-2K_{ab}\,\mathbf{S}_1\cdot\mathbf{S}_2/\hbar^2$, plus a constant.
 ? $\mathbf{S}_1\cdot\mathbf{S}_2$ equals $\hbar^2/4$ and $-3\hbar^2/4$: the distance is 1.
 4. In excited helium, $1s2s$, the triplet lies 0.80 eV below the singlet [@nisthe].
@@ -81,7 +81,7 @@ There is no fifth force in nature. There is the usual electric repulsion, calcul
 - Anything | Symmetry leaves no choice.
 ? Why does the triplet of excited helium have a lower energy?
 - Because the spins attract magnetically | That effect is ten thousand times smaller.
-+ Because in it the electrons stay farther apart | Exactly. The average electric repulsion falls.
++ Because exchange changes the shape of the clouds and, in it, the electrons are held more tightly by the nucleus | Exactly. With fixed orbitals it seems that only the repulsion falls; in the real atom, what counts most is the attraction of the nucleus.
 - Because it has fewer electrons | There are two in both cases.
 ? What does a single Slater determinant leave out?
 - The Pauli principle | It is built into the determinant.

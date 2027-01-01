@@ -40,7 +40,7 @@ Em 1952, Warren Henry mediu sais de crômio, ferro e gadolínio perto do hélio 
 
 :::eq heisenberg-h
 
-Com $J > 0$ os vizinhos ficam paralelos. Com $J < 0$, opostos: é o [[antiferromagnet]], cuja magnetização total é zero. Em óxidos, o sinal costuma ser esse, porque os elétrons ganham energia saltando por cima do oxigênio, e só saltam para onde há lugar para o seu spin. Philip Anderson chamou isso de **supertroca** [@anderson1950]. A ordem alternada foi vista em 1949, com nêutrons, no óxido de manganês: apareceram picos de Bragg novos, de uma célula duas vezes maior [@shull1949].
+Com $J > 0$ os vizinhos ficam paralelos. Com $J < 0$, opostos: é o [[antiferromagnet]], cuja magnetização total é zero. Em óxidos, o sinal costuma ser esse, porque os elétrons ganham energia saltando por cima do oxigênio, e só saltam para onde há lugar para o seu spin. É a **supertroca**, proposta por Hendrik Kramers em 1934 e desenvolvida por Philip Anderson em 1950 [@anderson1950]. A ordem alternada foi vista em 1949, com nêutrons, no óxido de manganês: apareceram picos de Bragg novos, de uma célula duas vezes maior [@shull1949].
 
 No ferro os elétrons magnéticos também conduzem, e a conta se faz com bandas. Virar spins custa energia cinética, porque é preciso ocupar estados mais altos, e poupa repulsão. Vale a pena quando há muitos estados no nível de Fermi. É o critério de Stoner, $I\,g(E_F) > 1$, e explica por que são ímãs justo os metais com um pico estreito de elétrons $3d$ ali.
 

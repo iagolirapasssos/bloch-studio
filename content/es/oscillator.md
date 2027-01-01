@@ -52,7 +52,7 @@ Cambia el potencial en la línea de `H` y resuelves cualquier oscilador con defe
 
 ## ¿Y la función de onda?
 
-La condición $\hat a|0\rangle = 0$, en la base de las posiciones, es $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. La solución es una campana. Las otras salen aplicando $\hat a^\dagger$, que es una derivada, tantas veces como haga falta:
+La condición $\hat a|0\rangle = 0$, en la base de las posiciones, es $\psi_0' = -(m\omega/\hbar)\,x\,\psi_0$. La solución es una campana. Las otras salen aplicando $\hat a^\dagger$, que multiplica por $x$ y resta una derivada, tantas veces como haga falta:
 
 :::eq ho-wave
 
@@ -69,7 +69,7 @@ La campana va y viene sin deformarse, con $\Delta x\,\Delta p = \hbar/2$ todo el
 :::deep Por qué un coherente sigue siendo coherente
 Desarrolla en peldaños: $\hat a|\alpha\rangle = \alpha|\alpha\rangle$ pide $c_{n+1}\sqrt{n+1} = \alpha c_n$, y de ahí $c_n = e^{-|\alpha|^2/2}\alpha^n/\sqrt{n!}$.
 
-Con el tiempo, cada término gana $e^{-i(n + 1/2)\omega t}$. El factor $e^{-in\omega t}$ se junta con $\alpha^n$, y el estado es el mismo con $\alpha$ cambiado por $\alpha e^{-i\omega t}$. El número complejo $\alpha$ gira, y su parte real es la posición media.
+Con el tiempo, cada término gana $e^{-i(n + 1/2)\omega t}$. El factor $e^{-in\omega t}$ se junta con $\alpha^n$, y el estado es el mismo con $\alpha$ cambiado por $\alpha e^{-i\omega t}$. El número complejo $\alpha$ gira, y su parte real da la posición media, $\langle x\rangle = \sqrt{2\hbar/m\omega}\,\mathrm{Re}\,\alpha$.
 :::
 
 ## Del oscilador al fonón

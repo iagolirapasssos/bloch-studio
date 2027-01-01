@@ -41,7 +41,7 @@ Para un cristal, suma sobre todos los vecinos. En la estructura cúbica centrada
 Cambia la distancia y encuentra el fondo. Para el argón, con los parámetros de Bernardes [@bernardes1958], queda en $3{,}71\ \mathrm{\AA}$, con una energía de $-89{,}5\ \mathrm{meV}$ por átomo. El valor medido para arrancar un átomo es 80 meV [@brewer1977]. El modelo falla en un 12%, y siempre hacia el mismo lado.
 
 :::idea Lo que le falta al modelo
-Los átomos del cálculo están quietos en el fondo del pozo. Según la mecánica cuántica, una partícula encerrada nunca está quieta: tiene una energía mínima de vibración, que se descuenta del enlace. Para el neón, más ligero, el descuento es mayor, y el modelo predice 27 meV frente a 20 medidos. La diferencia entre modelo y medida, aquí, es la energía de punto cero del cristal.
+Los átomos del cálculo están quietos en el fondo del pozo. Según la mecánica cuántica, una partícula encerrada nunca está quieta: tiene una energía mínima de vibración, que se descuenta del enlace. Para el neón, más ligero, el descuento pesa más en proporción: el modelo predice 27 meV frente a 20 medidos, un cuarto menos. La diferencia entre modelo y medida, aquí, es la energía de punto cero del cristal.
 :::
 
 ## Iónico: dar y recibir
@@ -87,7 +87,7 @@ Como la cola no tiene dirección, los átomos pueden empaquetarse como naranjas 
 
 Cuando un hidrógeno está unido a un átomo muy electronegativo, como el oxígeno, queda casi desnudo, con carga positiva, y atrae al oxígeno de la molécula de al lado. Es el [[hydrogen-bond]], definido hoy por la IUPAC como una interacción atractiva con evidencia de formación de enlace [@iupachb]. En el agua líquida cuesta cerca de $23\ \mathrm{kJ/mol}$ ($0{,}24\ \mathrm{eV}$), una vigésima parte del enlace O–H dentro de la molécula [@lsbu]. Es poco, pero suficiente para que el hielo tenga sus hexágonos y para que las hebras del ADN sigan juntas.
 
-La mayoría de los materiales mezcla tipos. El grafito es el mejor ejemplo. Dentro de cada lámina, los enlaces son covalentes, con varios electronvoltios por átomo. Entre una lámina y otra solo hay van der Waals: la energía medida para separarlas es de $0{,}27\ \mathrm{J/m^2}$, unos 44 meV por átomo [@liu2012]. Por esa diferencia escribe un lápiz, y gracias a ella se pudo aislar una sola lámina, el grafeno.
+La mayoría de los materiales mezcla tipos. El grafito es el mejor ejemplo. Dentro de cada lámina, los enlaces son covalentes, con varios electronvoltios por átomo. Entre una lámina y otra solo hay van der Waals: la energía medida para separarlas es de $0{,}19\ \mathrm{J/m^2}$, unos 31 meV por átomo [@liu2012]. Por esa diferencia escribe un lápiz, y gracias a ella se pudo aislar una sola lámina, el grafeno.
 
 :::vello Qué enlace ve el modelo
 Tight binding describe bien los enlaces en que se comparten electrones: covalentes y metálicos. Por sí solo no sabe nada de van der Waals. Si montas dos láminas de grafeno en VelloTB, el programa calcula las bandas para la distancia que des, pero no elige esa distancia. Tiene que venir de la medida o de un cálculo DFT con corrección de dispersión, tema del capítulo de funcionales.

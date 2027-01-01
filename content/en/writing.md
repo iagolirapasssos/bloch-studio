@@ -31,7 +31,7 @@ Brett Mensh and Konrad Kording sum up the structure of anything well written in 
 The introduction has four possible paragraphs: why the subject matters; what is already known, with citations; **what is missing**; what this work does and what it found. Do not save the result for the end. It is not a detective novel.
 
 :::check A five-sentence abstract
-With the project of {ch:project}: **(1)** Narrow graphene ribbons have a gap that depends on the width. **(2)** It is not clear how much of their response to stretching requires a first-principles calculation. **(3)** We calculate the gap of armchair ribbons of 12, 13 and 14 rows between −8% and +10% strain with a one-orbital tight binding. **(4)** The gap rises and falls in a zigzag, and, with edge bonds 12% stronger, the extremes fall within 1.6% strain of the values published with DFT. **(5)** The model serves to choose widths before an expensive calculation.
+With the project of {ch:project}: **(1)** Narrow graphene ribbons have a gap that depends on the width. **(2)** It is known that the hoppings between neighbours explain the shape of the response to stretching; what is missing is to measure the error of the simplest model and find the smallest repair. **(3)** We calculate the gap of armchair ribbons of 12, 13 and 14 rows between −8% and +10% strain with a one-orbital tight binding. **(4)** The gap rises and falls in a zigzag, and, with edge bonds 12% stronger, the extremes fall within 1.6% strain of the values published with DFT. **(5)** The model serves to choose widths before an expensive calculation.
 :::
 
 ## Sentences that bear weight
@@ -59,8 +59,8 @@ In physics, **LaTeX** is used. You write text with commands, and the program tak
 \affiliation{Your University, City, Country}
 \begin{abstract} Five sentences. \end{abstract}
 \maketitle
-The gap closes near $\varepsilon = 6\%$ (Fig.~\ref{fig:gap}), as found
-with density functional theory~\cite{sun2008}.
+The gap closes near $\varepsilon = 6\%$ (Fig.~\ref{fig:gap}), against
+7.3\% in density functional theory~\cite{sun2008}.
 \begin{figure} \includegraphics[width=\columnwidth]{gap.pdf}
 \caption{\label{fig:gap} Gap against strain.} \end{figure}
 \bibliography{refs}

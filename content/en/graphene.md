@@ -39,7 +39,7 @@ It is a [[dirac-cone]]. An ordinary electron has energy $\hbar^2k^2/2m$. Here th
 The description became famous in 2005, when two groups measured the quantum Hall effect in the sheet and found the sequence that belongs to these particles [@novoselov2005]. The sheet had been isolated a year earlier [@novoselov2004]. The review by Castro Neto and collaborators [@castroneto2009] gathers what follows from the cone.
 
 :::idea Why the contact does not come undone
-A small perturbation shifts the cone, but opens no gap, if it treats A and B in the same way. The contact is protected by two symmetries together: inversion, which swaps A and B, and time reversal. Break the first, and the gap opens. That is what the second control of the simulation does, and what happens in boron nitride, where A is boron and B is nitrogen.
+A small perturbation that neither changes the cell nor involves the spin shifts the cone, but opens no gap, if it treats A and B in the same way. Leaving the spin aside, the contact is protected by two symmetries together: inversion, which swaps A and B, and time reversal. Break the first, and the gap opens. That is what the second control of the simulation does, and what happens in boron nitride, where A is boron and B is nitrogen.
 :::
 
 ## What the model gets right and what it does not

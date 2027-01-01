@@ -25,7 +25,7 @@ With $N$ atoms in a row and hopping only between neighbours, the matrix has $\va
 
 Go from 1 to 60 atoms and watch three things. The levels multiply. Their range does **not** grow without end: it approaches $4|t|$ and stays there. And they crowd at the edges, where the band is flat. In the limit, the levels form a [[band]], and the histogram becomes the [[density-of-states]].
 
-Why is the limit $4|t|$? Each atom has two neighbours, and each can lower or raise the energy by at most $|t|$. On a square lattice, with four neighbours, the width would be $8|t|$. **The width of the band is the number of neighbours times twice the hopping.**
+Why is the limit $4|t|$? Each atom has two neighbours, and each can lower or raise the energy by at most $|t|$. On a square lattice, with four neighbours, the width would be $8|t|$. **In these lattices, the width of the band is the number of neighbours times twice the hopping.** In lattices with triangles of neighbours, it is smaller.
 
 :::steps Spreading electrons pays off
 1. Butadiene has four carbons in a row, with one $\pi$ electron each. The levels are $\pm1{,}618|t|$ and $\pm0{,}618|t|$.

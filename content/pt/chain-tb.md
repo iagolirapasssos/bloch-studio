@@ -58,7 +58,7 @@ A proteção exige que saltos liguem apenas A com B. Some um salto entre átomos
 
 ## No laboratório
 
-A cadeia SSH deixou de ser só um modelo. Em 2018, dois grupos montaram fitas de grafeno átomo a átomo, com trechos de larguras diferentes. Cada emenda guarda um estado, e os estados vizinhos se acoplam por saltos alternados. É um SSH construído de propósito [@rizzo2018; @groning2018]. O poliacetileno, por sua vez, abriu o campo dos polímeros condutores, revisto pelos próprios autores em [@heeger1988].
+A cadeia SSH deixou de ser só um modelo. Em 2018, dois grupos montaram, a partir de moléculas, fitas de grafeno com precisão atômica, com trechos de larguras diferentes. Cada emenda guarda um estado, e os estados vizinhos se acoplam por saltos alternados. É um SSH construído de propósito [@rizzo2018; @groning2018]. O poliacetileno, por sua vez, abriu o campo dos polímeros condutores, revisto pelos próprios autores em [@heeger1988].
 
 :::vello Refazer a conta na IDE
 No VelloTB, em **Estrutura**, escolha a rede **Cadeia com duas ligações (SSH)**. Em **Modelo**, use um orbital por átomo e a lei **Exponencial**, para que a ligação curta tenha um salto maior que a longa. Ligue **Bandas** e **Estados nos átomos**, e compare o gap com $2|v-w|$. Depois varra a distância entre os dois átomos com **Varredura do gap**: ele fecha quando as ligações ficam iguais.

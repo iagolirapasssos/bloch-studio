@@ -74,12 +74,12 @@ Open **New > Graphene**, press **Run**, and compare with the twenty lines: $\pm8
 
 1. Run the twenty lines at M, which is at $(\pi/a)(1, 1/\sqrt3)$. What comes out?
 2. Add energy $+\Delta$ on the first atom and $-\Delta$ on the second. How large is the gap? Which material does this imitate?
-3. You want the conductance of a nanotube with a vacancy. Which two programs in the table will do?
+3. You want the conductance of a nanotube with a vacancy. Name two programs in the table that will do.
 
 :::deep Answers
 1. $\pm2.7$ eV: at M, $|f| = 1$.
 2. $2\Delta$, at K. It imitates boron nitride.
-3. Kwant and VelloTB, which calculate the Landauer conductance.
+3. Kwant and VelloTB, which calculate the Landauer conductance. DFTB+ also does transport.
 :::
 
 ## Test what stayed

@@ -1,5 +1,5 @@
 ---
-lead: Cambia una sola pieza del modelo de Drude, la estadística, y casi todo encaja. Los electrones son fermiones y llenan los estados de abajo arriba. El último de ellos se mueve a más de mil kilómetros por segundo, incluso en el cero absoluto, y solo participan los del borde.
+lead: Cambia una sola pieza del modelo de Drude, la estadística, y casi todo encaja. Los electrones son fermiones y llenan los estados de abajo arriba. El último de ellos se mueve a unos mil kilómetros por segundo, incluso en el cero absoluto, y solo participan los del borde.
 - calcular la energía, la temperatura y la velocidad de Fermi de un metal
 - explicar por qué los electrones casi no guardan calor
 - separar electrones y vibraciones en una medida de calor específico
@@ -68,7 +68,7 @@ Con la velocidad y el calor correctos, la razón de Wiedemann-Franz pasa a $2{,}
 El gas de Sommerfeld arregla el calor, la velocidad y la razón de Lorenz. Aun así, quedan en pie cuatro preguntas simples:
 
 - ¿Por qué el diamante no conduce, si tiene más electrones por volumen que el cobre?
-- ¿Por qué se invierte el signo del efecto Hall en el berilio y el aluminio?
+- ¿Por qué se invierte el signo del efecto Hall en el berilio y, en campo fuerte, en el aluminio?
 - ¿Por qué el electrón recorre 39 nm sin tropezar con los átomos?
 - ¿Por qué el berilio guarda solo un tercio del calor previsto?
 

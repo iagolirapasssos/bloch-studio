@@ -16,7 +16,7 @@ The square root of the variance, $\sigma$, is called the standard deviation and 
 Now add many draws. If they are [[independent]], that is, if one does not change the chances of another, a simple rule holds: means add up, and so do variances. Standard deviations do not. That difference is what makes statistical physics work.
 
 :::idea The square root that saves the day
-With $N$ equal draws, the sum grows as $N$ and the width as $\sqrt{N}$. The relative uncertainty falls as $1/\sqrt{N}$. With $N = 100$ it is around 10%. With the $10^{22}$ atoms of a grain of salt, it is one part in a hundred billion. That is why a table does not shake, although its atoms never stop shaking.
+With $N$ equal draws, the sum grows as $N$ and the width as $\sqrt{N}$. The relative uncertainty falls as $1/\sqrt{N}$. With $N = 100$ it is around 10%. With the $10^{18}$ atoms of a grain of salt, it is one part in a billion. That is why a table does not shake, although its atoms never stop shaking.
 :::
 
 ## The random walk

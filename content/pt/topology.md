@@ -51,7 +51,7 @@ Essas linhas são a [[bulk-boundary]]. O vácuo tem número zero. Para ir de 1 a
 O modelo saiu do papel duas vezes: em 2013, em um filme de isolante topológico com crômio, com a resistência no valor $h/e^2$ sem campo [@chang2013], e em 2014, com átomos frios em uma rede de luz [@jotzu2014].
 
 :::deep Calcular o número sem escolher fases
-O computador devolve cada autovetor com uma fase qualquer, e derivar isso não faz sentido. Takahiro Fukui, Yasuhiro Hatsugai e Hiroshi Suzuki deram a saída em 2005 [@fukui2005]: em cada quadradinho da malha, multiplique os quatro produtos $\langle u_1|u_2\rangle\langle u_2|u_3\rangle\langle u_3|u_4\rangle\langle u_4|u_1\rangle$ e tome o ângulo. As fases soltas se cancelam, e a soma dá um inteiro exato, mesmo em malhas grosseiras. É o que a simulação faz.
+O computador devolve cada autovetor com uma fase qualquer, e derivar isso não faz sentido. Takahiro Fukui, Yasuhiro Hatsugai e Hiroshi Suzuki deram a saída em 2005 [@fukui2005]: em cada quadradinho da malha, multiplique os quatro produtos $\langle u_1|u_2\rangle\langle u_2|u_3\rangle\langle u_3|u_4\rangle\langle u_4|u_1\rangle$ e tome o ângulo. As fases soltas se cancelam, e a soma, dividida por $2\pi$, dá um inteiro exato, mesmo em malhas grosseiras. É o que a simulação faz.
 :::
 
 ## Com reversão no tempo

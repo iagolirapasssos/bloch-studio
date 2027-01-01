@@ -64,7 +64,7 @@ A real model has many parameters besides $K$: couplings between second neighbour
 At the Ising critical point only two directions are relevant: temperature and field. All the others are irrelevant. A material and a toy model start in very distant places, and the flow takes both to the same point [@tongsft]. **That is the explanation of [[universality]].** The chemistry is written in the directions that vanish.
 
 :::idea The central limit theorem was this
-Add variables in pairs and rescale by $\sqrt2$. Repeat. Almost every distribution of finite variance flows to the same fixed point: the bell curve. The details of the original draw are irrelevant, in the technical sense of the word. The chapter {ch:probability} already had a renormalization group hidden in it [@sethna].
+Take variables of zero mean, add them in pairs and rescale by $\sqrt2$. Repeat. Almost every distribution of finite variance flows to the same fixed point: the bell curve. The details of the original draw are irrelevant, in the technical sense of the word. The chapter {ch:probability} already had a renormalization group hidden in it [@sethna].
 :::
 
 ## Four minus epsilon

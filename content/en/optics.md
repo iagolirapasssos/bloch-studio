@@ -11,7 +11,7 @@ Part of the light returns at the surface. Part is absorbed on the way. The rest 
 
 :::eq beer-lambert
 
-Silicon reflects about a third of red light, because it has $n = 3.94$ at 600 nm [@pvsi]. That is where the metallic grey comes from, and why every solar cell carries an antireflection layer. What enters is absorbed over very different distances:
+Silicon reflects about a third of orange light, because it has $n = 3.94$ at 600 nm [@pvsi]. That is where the metallic grey comes from, and why every solar cell carries an antireflection layer. What enters is absorbed over very different distances:
 
 | light | $\alpha$ (cm⁻¹) | $1/\alpha$ |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ This creates states **below** the gap, and narrow lines in the spectrum. Roger E
 | crystal | binding | at 300 K |
 | --- | --- | --- |
 | GaAs | 4 meV | undone by heat |
-| Cu₂O | about 100 meV | survives |
+| Cu₂O | about 150 meV | survives |
 | WS₂ sheet | 320 meV [@chernikov2014] | rules the spectrum |
 
 :::story A two-micrometre atom
-In 2014, Tomasz Kazimierczuk and colleagues saw excitons in copper oxide with quantum numbers up to $n = 25$. The largest of them exceeds 2 micrometres from end to end: an "atom" the size of a bacterium, with billions of real atoms inside [@kazimierczuk2014].
+In 2014, Tomasz Kazimierczuk and colleagues saw excitons in copper oxide with quantum numbers up to $n = 25$. The largest of them exceeds 2 micrometres from end to end: an "atom" the size of a bacterium, with hundreds of billions of real atoms inside [@kazimierczuk2014].
 :::
 
 In sheets one atom thick the binding grows a lot, because the pair is confined to a plane and there is less material to screen it. It is no longer the hydrogen series: the screening depends on the distance [@chernikov2014].
@@ -78,7 +78,7 @@ And there is the cleanest case of all: a sheet of graphene absorbs $\pi e^2/(4\p
 The most common method is the Tauc plot: draw $(\alpha\hbar\omega)^2$ against the energy, extend the straight part and read the gap on the axis. For an indirect gap, use $(\alpha\hbar\omega)^{1/2}$.
 
 :::care Three gaps with the same name
-The **optical gap** already has the exciton binding taken off. The **fundamental gap** is that of freeing electron and hole, measured by photoemission. The **Kohn-Sham gap** is that of an ordinary DFT calculation, and is usually the smallest (chapter {ch:gap-problem}). In a WS₂ sheet the first two differ by 0.3 eV. Always say which one is in your table.
+The **optical gap** already has the exciton binding taken off. The **fundamental gap** is that of freeing electron and hole, measured by direct and inverse photoemission, or by tunnelling. The **Kohn-Sham gap** is that of an ordinary DFT calculation, and is usually the smallest (chapter {ch:gap-problem}). In a WS₂ sheet the first two differ by 0.3 eV. Always say which one is in your table.
 :::
 
 To calculate a spectrum with excitons, the recipe has three storeys: DFT, then GW to correct the gap, then the Bethe-Salpeter equation, which lets electron and hole attract each other [@rohlfing2000]. It is expensive, and it is what can be compared with the laboratory.

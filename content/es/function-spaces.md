@@ -30,7 +30,7 @@ En un intervalo de longitud $L$, con los extremos fijos, las funciones $u_n(x) =
 
 $$\frac{2}{L}\int_0^L \sin\frac{m\pi x}{L}\,\sin\frac{n\pi x}{L}\,dx = \delta_{mn}$$
 
-Y toda función razonable es una suma de ellas, con coeficientes que salen del producto interno, como la sombra de un vector en un eje:
+Y toda función razonable es una suma de ellas, con coeficientes que salen del producto interno, $c_n = \int u_n^*(x)\,f(x)\,dx$, como la sombra de un vector en un eje. Para una función de período $a$ se usan las ondas $e^{i2\pi nx/a}$, y es costumbre poner el $1/a$ en el coeficiente:
 
 :::eq fourier-coef
 
@@ -97,7 +97,7 @@ No todo pasa sin cuidado. Un operador hermítico puede no tener ningún autovect
 :::deep Respuestas
 1. $\int_{-1}^1 x\,dx = 0$, e $\int_0^1 x\,dx = 1/2$. La ortogonalidad depende del intervalo.
 2. $9$ y $0$. En general, $\delta(2x) = \tfrac12\delta(x)$.
-3. $1$, $x$ y $x^2 - \tfrac13$: los polinomios de Legendre, salvo un factor. Son la parte angular de los orbitales del hidrógeno.
+3. $1$, $x$ y $x^2 - \tfrac13$: los polinomios de Legendre, salvo un factor. Con $x = \cos\theta$, son la parte angular de los orbitales del hidrógeno con simetría en torno al eje $z$.
 :::
 
 ## Prueba lo que quedó

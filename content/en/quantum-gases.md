@@ -38,7 +38,7 @@ When the blurs touch, the nature of the particle takes over. The two occupation 
 
 Take a gas of bosons with no interaction at all and cool it. The excited states can only hold a limited number of atoms: the sum of the occupations has a ceiling, because the chemical potential cannot exceed the energy of the lowest level. The ceiling comes down with temperature. When it falls below the number of atoms, the surplus has nowhere to go. All of it goes to the lowest level. This is the [[condensate]].
 
-It is not that the atoms all sit nearly still for lack of energy. At 100 nK, in an ordinary trap, $k_BT$ is still tens of times the spacing between levels. Even so, a huge fraction gathers in just one of them.
+It is not that the atoms all sit nearly still for lack of energy. At 100 nK, in an ordinary trap, $k_BT$ is still more than ten times the spacing between levels. Even so, a huge fraction gathers in just one of them.
 
 In experiments, the gas is held in a trap that behaves like a spring. For many atoms the calculation gives [@dalfovo1999]:
 

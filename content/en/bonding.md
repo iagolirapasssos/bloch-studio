@@ -41,7 +41,7 @@ For a crystal, add over all the neighbours. In the face-centred cubic structure,
 Change the distance and find the bottom. For argon, with the parameters of Bernardes [@bernardes1958], it lies at $3.71\ \mathrm{\AA}$, with an energy of $-89.5\ \mathrm{meV}$ per atom. The measured value for pulling out an atom is 80 meV [@brewer1977]. The model is off by 12%, and always on the same side.
 
 :::idea What the model is missing
-The atoms in the calculation are at rest at the bottom of the well. According to quantum mechanics, a confined particle is never at rest: it has a minimum energy of vibration, which is taken off the bond. For neon, which is lighter, the discount is larger, and the model predicts 27 meV against 20 measured. The difference between model and measurement, here, is the zero-point energy of the crystal.
+The atoms in the calculation are at rest at the bottom of the well. According to quantum mechanics, a confined particle is never at rest: it has a minimum energy of vibration, which is taken off the bond. For neon, which is lighter, the discount weighs more in proportion: the model predicts 27 meV against 20 measured, a quarter less. The difference between model and measurement, here, is the zero-point energy of the crystal.
 :::
 
 ## Ionic: give and take
@@ -87,7 +87,7 @@ Since the glue has no direction, the atoms can pack like oranges on a market sta
 
 When a hydrogen atom is bonded to a very electronegative atom, such as oxygen, it is left almost bare, with a positive charge, and it attracts the oxygen of the molecule next door. This is the [[hydrogen-bond]], defined today by IUPAC as an attractive interaction with evidence of bond formation [@iupachb]. In liquid water it costs about $23\ \mathrm{kJ/mol}$ ($0.24\ \mathrm{eV}$), a twentieth of the O–H bond inside the molecule [@lsbu]. It is little, but enough for ice to have its hexagons and for the strands of DNA to stay together.
 
-Most materials mix types. Graphite is the best example. Within each sheet, the bonds are covalent, with several electron-volts per atom. Between one sheet and the next there is only van der Waals: the measured energy to separate them is $0.27\ \mathrm{J/m^2}$, about 44 meV per atom [@liu2012]. That difference is why a pencil writes, and it is what made it possible to isolate a single sheet, graphene.
+Most materials mix types. Graphite is the best example. Within each sheet, the bonds are covalent, with several electron-volts per atom. Between one sheet and the next there is only van der Waals: the measured energy to separate them is $0.19\ \mathrm{J/m^2}$, about 31 meV per atom [@liu2012]. That difference is why a pencil writes, and it is what made it possible to isolate a single sheet, graphene.
 
 :::vello Which bond the model sees
 Tight binding describes well the bonds in which electrons are shared: covalent and metallic. On its own it knows nothing about van der Waals. If you build two sheets of graphene in VelloTB, the program calculates the bands for the distance you give, but it does not choose that distance. It has to come from measurement or from a DFT calculation with a dispersion correction, the subject of the chapter on functionals.

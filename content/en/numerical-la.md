@@ -48,7 +48,7 @@ The power method uses only the last of them and throws the rest away. Cornelius 
 
 :::sim krylov
 
-Notice that the ends of the spectrum converge first, and that an isolated level converges much faster than crowded ones. The odd atom of the simulation puts a level outside the band, at $-\sqrt{13} = -3.6056$, and 20 steps give more than six digits. Set its energy to zero: in the perfect chain, 40 steps give $-1.9987$ against $-1.9998$. The middle is the hardest, and those who want states inside a gap use shifted iteration.
+Notice that the ends of the spectrum converge first, and that an isolated level converges much faster than crowded ones. The odd atom of the simulation puts a level outside the band, at $-\sqrt{13} = -3.6056$, and 20 steps give more than six digits. Set its energy to zero: in the perfect chain, 40 steps give $-1.9964$ against $-1.9998$. The middle is the hardest, and those who want states inside a gap use shifted iteration.
 
 :::deep The defect of Lanczos and how it is mended
 In exact arithmetic, the vectors would stay orthogonal forever. With rounding, as soon as an eigenvalue converges its direction reappears, and false copies of the same eigenvalue turn up, the "ghosts". The cure is to reorthogonalize the new vectors against the old ones, or to restart now and then with the best vectors found. That is what the ARPACK library does, behind SciPy’s `eigsh`.

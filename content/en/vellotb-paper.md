@@ -33,7 +33,7 @@ Fill in this card for any paper. If a line stays empty, look in the supplementar
 3. Under **Study**, turn on **Bands** and **States on the atoms**. Turn off **Sweep of the gap**.
 ? They are the two things that the figure of the paper shows.
 4. **Run**.
-? Here it took 2.4 seconds: a gap of 1.247 eV, direct, at $\Gamma$. Fermi level at $-0{,}261\ \mathrm{eV}$.
+? Here it took 2.4 seconds: a gap of 1.247 eV, direct, at $\Gamma$. The tight binding of the paper gives 1.27 eV, and the cause of the 0.02 eV was not found: write it down. Fermi level at $-0{,}261\ \mathrm{eV}$.
 :::
 
 :::steps The gap against the width
@@ -57,12 +57,14 @@ Gaps in electronvolts. The upper line of each pair is the tight binding redone h
 | l-AB, DFT | 1.30 | 0.48 | 0.17 | 0.05 |
 | o-AA, tight binding | 0.68 | 0.23 | 0.07 | 0.003 |
 | o-AA, DFT | 0.74 | 0.18 | 0.01 | |
-| t-AB, tight binding | 1.12 | 0.99 | 0.93 | 0.89 |
-| t-AB, DFT | 1.23 | 1.05 | 0.96 | 0.91 |
+| t-AB (α-β), tight binding | 1.12 | 0.87 | 0.76 | 0.71 |
+| t-AB (α-β), DFT | 1.23 | 1.05 | 0.96 | 0.91 |
+| t-AB (β-β), tight binding | 1.12 | 0.99 | 0.93 | 0.89 |
+| t-AB (β-β), DFT | 1.23 | 0.99 | 0.90 | 0.85 |
 
 All the values, bands and states are on the [results page](https://iagolirapasssos.github.io/vello-tb/results/) of the project [@vellotb]. Read the table at three levels:
 
-- **Trend:** the l and o families close the gap with the width, and the t family hardly does. The one-parameter model gets this right on its own.
+- **Trend:** the l and o families close the gap with the width, and the t family does not. The one-parameter model gets this right, but for t-AB (α-β) it lies up to 0.20 eV below DFT. The Greek letters say how neighbouring naphthalene units are linked: α-β closes a pentagon, β-β a hexagon.
 - **Number:** for l-AB the typical difference is 0.06 eV. It is smaller than the uncertainty of DFT itself, which often misses gaps by much more.
 - **Relative error:** at width 4, 0.13 against 0.05 is a factor of almost three. Near zero, a small absolute error hides a poor prediction.
 

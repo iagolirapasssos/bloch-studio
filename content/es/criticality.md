@@ -83,7 +83,7 @@ La salida fue dejar de pelear con las manchas e invertirlas de una vez. Robert S
 
 ## El estado del arte
 
-El Ising 3D no tiene solución exacta conocida, y se volvió el campo de pruebas de métodos rivales. En 2018, Ferrenberg, Xu y Landau usaron redes de hasta $1024^3$ y obtuvieron $K_c = 0{,}221\,654\,626(5)$ y $\nu = 0{,}629\,912(86)$ [@ferrenberg2018]. El otro camino no usa ninguna red: el *bootstrap* conforme parte de la simetría en el punto crítico y exige consistencia. En 2016 ya superaba a la simulación en los exponentes [@kos2016]. En 2025, un nuevo cálculo llegó a $\Delta_\sigma = 0{,}518\,148\,806(24)$ y $\Delta_\varepsilon = 1{,}412\,625\,28(29)$ [@chang2025].
+El Ising 3D no tiene solución exacta conocida, y se volvió el campo de pruebas de métodos muy distintos. En 2018, Ferrenberg, Xu y Landau usaron redes de hasta $1024^3$ y obtuvieron $K_c = 0{,}221\,654\,626(5)$ y $\nu = 0{,}629\,912(86)$ [@ferrenberg2018]. El otro camino no usa ninguna red: el *bootstrap* conforme parte de la simetría en el punto crítico y exige consistencia. En 2016 ya superaba a la simulación en los exponentes [@kos2016]. En 2025, un nuevo cálculo llegó a $\Delta_\sigma = 0{,}518\,148\,806(24)$ y $\Delta_\varepsilon = 1{,}412\,625\,28(29)$ [@chang2025].
 
 :::steps Traducir el resultado de 2025
 1. La relación entre los lenguajes es $\nu = 1/(3 - \Delta_\varepsilon)$ y $\eta = 2\Delta_\sigma - 1$, en tres dimensiones.

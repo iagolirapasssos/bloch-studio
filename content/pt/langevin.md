@@ -1,5 +1,5 @@
 ---
-lead: Um grão em um copo de água treme sem parar, e nunca se cansa. O líquido o freia e o empurra ao mesmo tempo, e as duas coisas são uma só. Entender isso, em 1905, convenceu o mundo de que átomos existem. Hoje, é a base das simulações de quase tudo que é mole, vivo ou pequeno.
+lead: Um grão em um copo de água treme sem parar, e nunca se cansa. O líquido o freia e o empurra ao mesmo tempo, e as duas coisas são uma só. Entender isso, em 1905, abriu caminho para as medidas que convenceram o mundo de que átomos existem. Hoje, é a base das simulações de quase tudo que é mole, vivo ou pequeno.
 - escrever a equação de Langevin e dizer o que é cada termo
 - usar a relação de Einstein com números reais
 - distinguir voo reto de difusão
@@ -7,7 +7,7 @@ lead: Um grão em um copo de água treme sem parar, e nunca se cansa. O líquido
 ---
 ## Atrito e ruído
 
-Uma esfera de um mícron em água sofre trilhões de choques por segundo. Ninguém vai descrevê-los um a um. Paul Langevin, em 1908, separou o efeito deles em dois: um freio, que é a média, e um ruído, que é o resto.
+Uma esfera de um mícron em água sofre cerca de $10^{19}$ choques por segundo. Ninguém vai descrevê-los um a um. Paul Langevin, em 1908, separou o efeito deles em dois: um freio, que é a média, e um ruído, que é o resto.
 
 :::eq langevin
 

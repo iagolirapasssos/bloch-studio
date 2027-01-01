@@ -1,5 +1,5 @@
 ---
-lead: Change a single part of Drude’s model, the statistics, and almost everything falls into place. Electrons are fermions and fill the states from the bottom up. The last of them moves at more than a thousand kilometres per second, even at absolute zero, and only those at the edge join in.
+lead: Change a single part of Drude’s model, the statistics, and almost everything falls into place. Electrons are fermions and fill the states from the bottom up. The last of them moves at about a thousand kilometres per second, even at absolute zero, and only those at the edge join in.
 - calculate the Fermi energy, temperature and velocity of a metal
 - explain why electrons store almost no heat
 - separate electrons from vibrations in a heat capacity measurement
@@ -68,7 +68,7 @@ How much heat do the electrons of copper store at 300 K? $\gamma T = 0{,}695\tim
 Sommerfeld’s gas fixes the heat, the speed and the Lorenz ratio. Even so, four simple questions remain:
 
 - Why does diamond not conduct, if it has more electrons per volume than copper?
-- Why does the sign of the Hall effect reverse in beryllium and aluminium?
+- Why does the sign of the Hall effect reverse in beryllium and, in a strong field, in aluminium?
 - Why does the electron travel 39 nm without bumping into the atoms?
 - Why does beryllium store only a third of the predicted heat?
 

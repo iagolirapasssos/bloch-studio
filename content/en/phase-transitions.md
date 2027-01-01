@@ -1,5 +1,5 @@
 ---
-lead: A heated fridge magnet loses its pull all at once, at an exact temperature. Nothing changed in the atoms. What changed was the agreement between them. This chapter shows how billions of parts take a joint decision, with a theory that fits on half a page and works from magnets to superconductors.
+lead: A heated fridge magnet loses its pull faster and faster, until it vanishes at an exact temperature. Nothing changed in the atoms. What changed was the agreement between them. This chapter shows how billions of parts take a joint decision, with a theory that fits on half a page and works from magnets to superconductors.
 - tell continuous from first-order transitions
 - choose an order parameter and say which symmetry is broken
 - derive the mean-field critical temperature
@@ -67,7 +67,7 @@ Replacing the neighbours by the average ignores fluctuations, that is, the patch
 | Square, $z = 4$ | 4 | 2.269 (exact) [@onsager1944] | 0.57 |
 | Cubic, $z = 6$ | 6 | 4.5115 (simulation) [@ferrenberg2018] | 0.75 |
 
-In one dimension, mean field gets even the kind of answer wrong: it predicts a transition that does not exist. In three, it misses the temperature by 25% and the exponents too. The real magnetization is not born as a square root, with exponent $1/2$, but with exponent $0{,}326$ in three dimensions and $1/8$ in two [@tongsft]. Only from four dimensions up are the mean-field exponents correct.
+In one dimension, mean field gets even the kind of answer wrong: it predicts a transition that does not exist. In three, it gives a temperature 33% too high and misses the exponents too. The real magnetization is not born as a square root, with exponent $1/2$, but with exponent $0{,}326$ in three dimensions and $1/8$ in two [@tongsft]. Only from four dimensions up are the mean-field exponents correct.
 
 :::care So what is it good for
 Mean field is the first calculation to do, always. It shows which phases exist, gives a temperature of the right order and tells you where to look. What it does not do is give final numbers in low-dimensional systems. In materials one layer thick, distrust any $T_c$ calculated this way: it tends to be too high.

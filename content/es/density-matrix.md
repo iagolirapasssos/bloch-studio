@@ -44,7 +44,7 @@ La mezcla también aparece sin ninguna ignorancia. Toma dos espines en el single
 
 ## La prueba de Bell
 
-Quizá los espines ya salen con las respuestas acordadas, como un par de guantes en cajas separadas. John Bell mostró en 1964 que esa idea tiene una consecuencia medible. Alice elige entre dos ángulos, $a$ o $a'$. Bob, lejos, entre $b$ y $b'$. Cada respuesta es $\pm1$.
+Quizá los espines ya salen con las respuestas acordadas, como un par de guantes en cajas separadas. John Bell mostró en 1964 que esa idea tiene una consecuencia medible. La versión usada en los laboratorios, de Clauser, Horne, Shimony y Holt, es de 1969. Alice elige entre dos ángulos, $a$ o $a'$. Bob, lejos, entre $b$ y $b'$. Cada respuesta es $\pm1$.
 
 :::eq chsh
 
@@ -68,7 +68,7 @@ Lo que hace Bob no cambia $\rho_A$. Alice ve caras y cruces al azar, pase lo que
 
 Ningún sistema está aislado. Si el aire de alrededor choca con un objeto y queda distinto según esté a la izquierda o a la derecha, objeto y aire se entrelazan. Suma sobre el aire, y las coherencias del objeto desaparecen. Es la [[decoherence]] [@zurek2003]. No elige un resultado: solo convierte la superposición en algo que se comporta como mezcla. Por qué vemos **un** resultado es una pregunta de interpretación todavía abierta.
 
-En un [[qubit]], el daño se resume en dos tiempos. $T_1$: cuánto tarda en caer el nivel de arriba. $T_2$: cuánto dura la coherencia. Perder la energía también borra la fase, y por eso $T_2 \le 2T_1$. La ecuación más general de ese tipo, sin memoria del pasado, la halló Göran Lindblad [@lindblad1976]:
+En un [[qubit]], el daño se resume en dos tiempos. $T_1$: cuánto tarda en caer el nivel de arriba. $T_2$: cuánto dura la coherencia. Perder la energía también borra la fase, y por eso $T_2 \le 2T_1$. La ecuación más general de ese tipo, sin memoria del pasado, la hallaron en 1976 Göran Lindblad y, de forma independiente, Gorini, Kossakowski y Sudarshan [@lindblad1976]:
 
 :::eq lindblad-eq
 

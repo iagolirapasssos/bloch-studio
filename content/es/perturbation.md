@@ -27,7 +27,7 @@ En orden $\lambda^2$, cierra con $\langle n|$: $E^{(2)} = \langle n|\hat V|1\ran
 2. Segundo orden: $E_1 \approx 1 + \dfrac{0{,}04}{1 - 3} = 0{,}980$.
 ? El otro nivel, por simetría, sube a 3,020.
 3. Exacto: $2 - \sqrt{1 + 0{,}04} = 0{,}9802$.
-? Correcto hasta la cuarta cifra. La regla vale cuando $|V| \ll |E_n - E_m|$: aquí, 0,2 frente a 2.
+? Correcto hasta la tercera cifra. La regla vale cuando $|V| \ll |E_n - E_m|$: aquí, 0,2 frente a 2.
 :::
 
 ## Cuando los niveles coinciden
@@ -92,7 +92,7 @@ Es el segundo orden en forma de matriz, y aparece en todas partes: el intercambi
 ## Prueba lo que quedó
 
 :::quiz
-? El segundo orden dio una corrección mayor que el primero. ¿Qué hacer?
+? El primer orden no es cero, y el segundo dio una corrección mayor que él. ¿Qué hacer?
 - Sumar más órdenes hasta que converja | Puede que nunca converja.
 + Desconfiar de la expansión y buscar niveles cercanos | Correcto. Diagonaliza juntos los estados cercanos.
 - Aceptar, porque el segundo orden es más preciso | Solo si los términos se van encogiendo.

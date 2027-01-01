@@ -21,7 +21,7 @@ For large numbers, $\ln n! \approx n\ln n - n$ (Stirling), and the derivative of
 Setting $dF/dn$ to zero: $E_v - TS_v = k_BT\ln(N/n)$, or $n/N = e^{S_v/k_B}e^{-E_v/k_BT}$.
 :::
 
-How does one measure such a thing? Ralph Simmons and Robert Balluffi had a clean idea in the 1960s. They heated a metal and measured two expansions at the same time: that of the length of the bar and that of the cell, with X-rays. If all the sites stayed occupied, the two would be equal. The bar grew slightly more than the cell. The difference is new sites, empty ones.
+How does one measure such a thing? The idea is clean, and Ralph Simmons and Robert Balluffi made it precise in the 1960s. They heated a metal and measured two expansions at the same time: that of the length of the bar and that of the cell, with X-rays. If all the sites stayed occupied, the two would be equal. The bar grew slightly more than the cell. The difference is new sites, empty ones.
 
 :::sim vacancy
 
@@ -31,7 +31,7 @@ How does one measure such a thing? Ralph Simmons and Robert Balluffi had a clean
 | Gold | 0.94 | $7.2\times10^{-4}$ |
 | Copper | 1.17 | $1.9\times10^{-4}$ (at 1075 °C) |
 
-The values are measured: aluminium [@simmons1960], gold [@simmons1962] and copper [@simmons1963]. Notice the common result. At the melting point, a few atoms in every ten thousand are missing, almost the same number for very different metals.
+The values are measured: aluminium [@simmons1960], gold [@simmons1962] and copper [@simmons1963]. Notice the common result. At the melting point, a few atoms in every ten thousand are missing, the same order of magnitude for very different metals.
 
 :::steps Cooling a grain of copper
 1. At 1075 °C, $n/N = e^{1.5}\,e^{-1.17/(k_B\cdot1348)} = 1.9\times10^{-4}$. In $1\ \mathrm{mm^3}$, with $8.5\times10^{19}$ atoms, that is $1.6\times10^{16}$ vacancies.

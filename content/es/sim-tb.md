@@ -74,12 +74,12 @@ Abre **Nuevo > Grafeno**, pulsa **Correr**, y compara con las veinte líneas: $\
 
 1. Corre las veinte líneas en M, que está en $(\pi/a)(1, 1/\sqrt3)$. ¿Qué da?
 2. Añade energía $+\Delta$ en el primer átomo y $-\Delta$ en el segundo. ¿Cuánto es el gap? ¿Qué material imita eso?
-3. Quieres la conductancia de un nanotubo con una vacante. ¿Qué dos programas de la tabla sirven?
+3. Quieres la conductancia de un nanotubo con una vacante. Cita dos programas de la tabla que sirvan.
 
 :::deep Respuestas
 1. $\pm2{,}7$ eV: en M, $|f| = 1$.
 2. $2\Delta$, en K. Imita al nitruro de boro.
-3. Kwant y VelloTB, que calculan la conductancia de Landauer.
+3. Kwant y VelloTB, que calculan la conductancia de Landauer. DFTB+ también hace transporte.
 :::
 
 ## Prueba lo que quedó

@@ -27,7 +27,7 @@ At order $\lambda^2$, close with $\langle n|$: $E^{(2)} = \langle n|\hat V|1\ran
 2. Second order: $E_1 \approx 1 + \dfrac{0.04}{1 - 3} = 0.980$.
 ? The other level, by symmetry, goes up to 3.020.
 3. Exact: $2 - \sqrt{1 + 0.04} = 0.9802$.
-? Right to the fourth decimal. The rule holds when $|V| \ll |E_n - E_m|$: here, 0.2 against 2.
+? Right to the third decimal. The rule holds when $|V| \ll |E_n - E_m|$: here, 0.2 against 2.
 :::
 
 ## When levels coincide
@@ -92,7 +92,7 @@ It is second order in matrix form, and it appears everywhere: the magnetic excha
 ## Test what stayed
 
 :::quiz
-? Second order gave a larger correction than first order. What to do?
+? First order is not zero, and second order gave a larger correction than it. What to do?
 - Add more orders until it converges | It may never converge.
 + Distrust the expansion and look for nearby levels | Right. Diagonalize the nearby states together.
 - Accept it, because second order is more precise | Only if the terms are shrinking.

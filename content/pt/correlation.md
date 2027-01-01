@@ -30,8 +30,8 @@ O que acontece no meio do caminho? A teoria dinâmica de campo médio, a **DMFT*
 ? Tirar o único elétron de um átomo, ou pôr um segundo.
 2. O pico do centro são as [[quasiparticle|quasipartículas]]: elétrons pesados, com peso $Z$ e massa $m/Z$.
 ? Eles andam, mas esperando o vizinho abrir espaço.
-3. Com $U = 2D$, $Z = 0{,}35$. Com $U = 3{,}25D$, $0{,}035$. Um pouco acima, o pico some de uma vez.
-? Na volta, o isolante resiste até $U$ perto de $2{,}75D$. Duas soluções na mesma faixa: a transição é de primeira ordem.
+3. Chame de $D$ a metade da largura da banda. Com $U = 2D$, $Z = 0{,}35$. Com $U = 3{,}25D$, $0{,}035$. Um pouco acima, o pico some de uma vez.
+? Na volta, o isolante resiste até $U$ perto de $3D$. Duas soluções na mesma faixa: a transição é de primeira ordem.
 :::
 
 É o que se vê no V₂O₃. Com um pouco de crômio ele é isolante; com pressão, ou com titânio, vira metal, e no meio os dois convivem [@mcwhan1973].
@@ -54,7 +54,7 @@ Outra rota é construir o modelo. Em 2017, Anton Mazurenko e colegas montaram um
 
 ## Um spin no meio do metal
 
-Desde os anos 1930 se sabia que ouro e cobre com um pouco de ferro têm uma resistência que **volta a subir** no frio. Jun Kondo explicou em 1964: o spin do ferro espalha os elétrons virando-se com eles, e esse processo fica mais forte quanto menor a energia, como $\ln(1/T)$ [@kondo1964]. No fim os elétrons formam uma nuvem em torno do spin e o escondem.
+Desde os anos 1930 se sabia que a resistência do ouro e do cobre quase puros **volta a subir** no frio. No começo dos anos 1960 ficou claro que a culpa era de um pouco de impureza magnética, como o ferro. Jun Kondo explicou em 1964: o spin do ferro espalha os elétrons virando-se com eles, e esse processo fica mais forte quanto menor a energia, como $\ln(1/T)$ [@kondo1964]. No fim os elétrons formam uma nuvem em torno do spin e o escondem.
 
 Com um spin em cada célula, nascem os **férmions pesados**. No CeAl₃, o calor específico eletrônico é mais de mil vezes o de um metal comum: os elétrons se comportam como se tivessem centenas de vezes a sua massa [@andres1975].
 
@@ -68,12 +68,12 @@ Com um spin em cada célula, nascem os **férmions pesados**. No CeAl₃, o calo
 | modelo pequeno, resposta exata | diagonalização exata, redes de tensores, Monte Carlo |
 
 :::care Um gap não prova Mott
-Um cálculo com ordem antiferromagnética dobra a célula e abre um gap mesmo com $U$ pequeno. Isso é um isolante de bandas magnético. O teste de Mott é outro: aquecer acima da temperatura de ordem. Se ele continua isolante, sem ordem nenhuma, a repulsão é a culpada.
+Um cálculo com ordem antiferromagnética dobra a célula e pode abrir um gap mesmo com $U$ pequeno. Isso é um isolante de bandas magnético. O teste de Mott é outro: aquecer acima da temperatura de ordem. Se ele continua isolante, sem ordem nenhuma, a repulsão é a culpada.
 :::
 
 ## Exercícios
 
-1. Um óxido tem $t = 0{,}3$ eV em uma rede quadrada, cuja banda mede $8t$, e $U = 4$ eV. É metal ou isolante com um elétron por átomo? Quanto vale $J = 4t^2/U$?
+1. Um óxido tem $t = 0{,}3$ eV em uma rede quadrada, cuja banda mede $8t$, e $U = 4$ eV. É metal ou isolante com um elétron por átomo? Quanto vale $J = 4t^2/U$, na convenção $H = J\sum\mathbf S_i\cdot\mathbf S_j$?
 2. Você mede um calor específico eletrônico 5 vezes maior que o do cálculo de DFT. Qual é o $Z$ aproximado?
 3. Por que apertar um isolante de Mott costuma transformá-lo em metal?
 

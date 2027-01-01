@@ -1,5 +1,5 @@
 ---
-lead: Un imán de nevera calentado pierde la fuerza de golpe, a una temperatura exacta. Nada cambió en los átomos. Cambió el acuerdo entre ellos. Este capítulo muestra cómo miles de millones de partes toman una decisión conjunta, con una teoría que cabe en media página y que sirve desde los imanes hasta los superconductores.
+lead: Un imán de nevera calentado pierde la fuerza cada vez más deprisa, hasta que desaparece a una temperatura exacta. Nada cambió en los átomos. Cambió el acuerdo entre ellos. Este capítulo muestra cómo miles de millones de partes toman una decisión conjunta, con una teoría que cabe en media página y que sirve desde los imanes hasta los superconductores.
 - distinguir transiciones continuas y de primer orden
 - elegir un parámetro de orden y decir qué simetría se rompe
 - deducir la temperatura crítica del campo medio
@@ -67,7 +67,7 @@ Cambiar los vecinos por la media ignora las fluctuaciones, es decir, las manchas
 | Cuadrada, $z = 4$ | 4 | 2,269 (exacto) [@onsager1944] | 0,57 |
 | Cúbica, $z = 6$ | 6 | 4,5115 (simulación) [@ferrenberg2018] | 0,75 |
 
-En una dimensión, el campo medio falla hasta en el tipo de respuesta: prevé una transición que no existe. En tres, falla en la temperatura en un 25% y también en los exponentes. La magnetización real no nace como una raíz cuadrada, con exponente $1/2$, sino con exponente $0{,}326$ en tres dimensiones y $1/8$ en dos [@tongsft]. Solo a partir de cuatro dimensiones son correctos los exponentes del campo medio.
+En una dimensión, el campo medio falla hasta en el tipo de respuesta: prevé una transición que no existe. En tres, da una temperatura un 33% demasiado alta y falla también en los exponentes. La magnetización real no nace como una raíz cuadrada, con exponente $1/2$, sino con exponente $0{,}326$ en tres dimensiones y $1/8$ en dos [@tongsft]. Solo a partir de cuatro dimensiones son correctos los exponentes del campo medio.
 
 :::care Para qué sirve, entonces
 El campo medio es la primera cuenta que hay que hacer, siempre. Muestra qué fases existen, da una temperatura del orden correcto y avisa de dónde mirar. Lo que no hace es dar números finales en sistemas de baja dimensión. En materiales de una sola capa, desconfía de cualquier $T_c$ calculada así: tiende a ser demasiado alta.

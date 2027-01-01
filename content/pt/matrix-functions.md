@@ -85,13 +85,13 @@ O metade do ângulo, $\theta/2$, tem uma consequência estranha: girar um spin d
 
 ## A ordem importa também no expoente
 
-Com números, $e^{a+b} = e^ae^b$. Com matrizes, isso só vale quando elas comutam. Em geral, a [[bch-formula]] diz
+Com números, $e^{a+b} = e^ae^b$. Com matrizes, isso só é garantido quando elas comutam. Em geral, a [[bch-formula]] diz
 
 :::eq bch
 
 Os termos seguintes trazem comutadores de comutadores. Se $[A, B]$ comuta com os dois, como no caso de posição e momento, a fórmula para no segundo termo.
 
-Os programas exploram o erro pequeno em tempos curtos. Divida o hamiltoniano em energia cinética $T$, fácil na base de ondas, e potencial $V$, fácil na base de posições, e alterne: $e^{-i(T+V)\Delta t} \approx e^{-iV\Delta t/2}e^{-iT\Delta t}e^{-iV\Delta t/2}$, com erro que cai com $\Delta t^3$. É o método usado na simulação do capítulo {ch:position-momentum}.
+Os programas exploram o erro pequeno em tempos curtos. Divida o hamiltoniano em energia cinética $T$, fácil na base de ondas, e potencial $V$, fácil na base de posições, e alterne: $e^{-i(T+V)\Delta t} \approx e^{-iV\Delta t/2}e^{-iT\Delta t}e^{-iV\Delta t/2}$, com erro que cai com $\Delta t^3$. É um dos métodos mais usados para mover pacotes de ondas. A simulação do capítulo {ch:position-momentum} usa outro, também de passos curtos: alterna as partes real e imaginária da onda.
 
 :::story
 Calcular $e^A$ bem é mais difícil do que parece. Em 1978, Cleve Moler e Charles Van Loan escreveram um artigo com o título "Dezenove maneiras duvidosas de calcular a exponencial de uma matriz", e em 2003 voltaram ao assunto, 25 anos depois [@moler2003]. A conclusão: há métodos melhores e piores, e nenhum serve para tudo. Somar a série termo a termo está entre os piores: para $e^{-20}$, os termos passam de $10^7$ antes de se cancelarem.

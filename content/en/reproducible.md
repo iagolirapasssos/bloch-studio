@@ -42,6 +42,8 @@ git add scripts README.md             # what goes in the photo
 git commit -m "mesh 12 converged"     # takes the photo
 git log --oneline                     # lists the photos
 git push                              # sends a copy to GitHub
+# only the first time, before the push: link the folder to the repository made on the site
+git remote add origin URL && git push -u origin HEAD
 ```
 
 One photo per idea, with a note that says **why**. Huge files stay out, in a data repository. Passwords and keys never go in: what went to GitHub once must be treated as public.

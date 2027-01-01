@@ -83,7 +83,7 @@ Com ele, os três gaps em repouso ficam a no máximo 0,07 eV da DFT, e cinco dos
 | 14, gap quase zero | +0,8% | +1,3% |
 | 14, gap máximo | +8,1% | +9,5% |
 
-A ordem está certa nos seis. Quase todos viram cedo demais, por cerca de um ponto percentual. Isso é um erro **sistemático**, e o texto tem de dizê-lo. O conserto seguinte, se alguém o fizer, deve explicar isso.
+A ordem está certa nos seis. Cinco dos seis ficam perto demais do repouso, por cerca de um ponto percentual. Isso é um erro **sistemático**, e o texto tem de dizê-lo. O conserto seguinte, se alguém o fizer, deve explicar isso.
 
 :::care Duas coisas que a leitura atenta mostrou
 O artigo de DFT dá duas posições diferentes para o mesmo máximo da fita de 12 linhas: 5,0% em um trecho, 9,5% em outro. As outras fitas e o passo do zigue-zague apontam para 5,0%, e foi o que usamos. E a PBE e as suas parentes erram gaps ({ch:gap-problem}): "perto da DFT" não é "perto do experimento". Anote dúvidas assim no caderno, e ponha-as no texto.
@@ -101,7 +101,7 @@ Essa explicação faz uma previsão: fitas mais largas têm retas mais juntas, e
 1. Guarde programa, dados e versão em um repositório, e a cópia congelada no Zenodo.
 ? {ch:reproducible}. Os dois programas deste capítulo estão em [calculos](https://github.com/iagolirapasssos/bloch-studio/tree/main/calculos).
 2. Dê barra de erro: repita com expoente 3,0 e 3,7, Poisson 0 e 0,3, e borda 10% e 14%.
-? Já fizemos para um ponto: a fita de 13 fecha entre 5,2% e 6,7% de deformação. A DFT diz 7,3%, fora da faixa: a diferença não é só de parâmetro ({ch:uncertainty}).
+? Já fizemos para um ponto: mudando um número de cada vez, a fita de 13 fecha entre 5,2% e 6,7% de deformação. Mudando os três juntos, entre 4,6% e 7,7%. A DFT diz 7,3%, dentro da faixa maior, mas só com Poisson perto de zero: este teste não decide se a diferença é de parâmetro ou de física ({ch:uncertainty}).
 3. Três figuras: a estrutura, os zigue-zagues contra a DFT, e as retas com o ponto de Dirac.
 ? {ch:figures}.
 4. Cinco frases de resumo, e depois o texto.

@@ -7,7 +7,7 @@ lead: Até aqui os átomos quase sempre ficaram parados. Solte-os. A dinâmica m
 ---
 ## Newton, um passo por vez
 
-Em 1964, Aneesur Rahman pôs 864 átomos de argônio em um computador e viu um líquido se comportar como líquido [@rahman1964]. Três anos depois, Loup Verlet publicou o jeito de andar no tempo que usamos até hoje [@verlet1967]:
+Em 1964, Aneesur Rahman pôs 864 átomos de argônio em um computador e viu um líquido se comportar como líquido [@rahman1964]. Três anos depois, Loup Verlet publicou o jeito de andar no tempo que usamos até hoje [@verlet1967]. Esta é a forma mais comum, escrita depois, que guarda também as velocidades:
 
 :::eq verlet
 
@@ -17,11 +17,11 @@ Ela parece simples demais. A sua virtude aparece depois de um milhão de passos:
 
 :::steps Três experiências de um minuto
 1. Deixe o sólido andar, e leia o erro da energia. Dobre o passo.
-? O erro cresce perto de quatro vezes: o método é de segunda ordem. Em uma conta nossa de 20 unidades de tempo, foi de 0,0003 para 0,0010 por átomo, de passo 0,005 para 0,01.
+? O erro cresce perto de quatro vezes: o método é de segunda ordem. Em uma conta nossa de 20 unidades de tempo, o maior erro foi de 0,0005 para 0,0019 por átomo, de passo 0,005 para 0,01.
 2. Suba o passo até 0,045.
 ? Os átomos andam tanto que entram uns nos outros. A força fica enorme e tudo voa.
 3. Volte a 0,005, escolha o sólido e ligue o banho em **Aquecer**.
-? A ordem hexagonal cai de repente: fundiu. Esfrie, e ela volta aos poucos, com defeitos.
+? A ordem cai de 0,95 para perto de 0,77 e para aí: os átomos tremem muito, mas não trocam de lugar. Nesta caixa pequena e cheia, o cristal não funde. Agora escolha o líquido, perto de 0,5, e ligue **Esfriar**: a ordem sobe até uns 0,8 e emperra, com defeitos.
 :::
 
 A regra do passo: dez a vinte passos por vibração mais rápida. Um sólido de carbono vibra em 20 fs, e pede 1 fs. Com hidrogênio, que vibra em 10 fs, 0,5 fs.
@@ -33,7 +33,7 @@ A regra do passo: dez a vinte passos por vibração mais rápida. Um sólido de 
 O potencial de Lennard-Jones da tela descreve bem o argônio, e mais nada com a mesma qualidade. Cada classe de material ganhou o seu:
 
 - **Silício:** Stillinger e Weber, em 1985, somaram um termo que penaliza ângulos longe de 109,5° [@stillinger1985].
-- **Metais:** Daw e Baskes, em 1984, fizeram a energia depender da densidade de elétrons em que cada átomo está mergulhado [@daw1984].
+- **Metais:** Daw e Baskes, em 1983 e 1984, fizeram a energia depender da densidade de elétrons em que cada átomo está mergulhado [@daw1984].
 - **Tudo, devagar:** calcular a força com DFT a cada passo. É a dinâmica *ab initio*, para centenas de átomos e dezenas de picossegundos.
 
 ## Potenciais aprendidos

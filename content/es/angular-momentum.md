@@ -60,7 +60,7 @@ Para dos espines ½, $\mathbf{S}_1\cdot\mathbf{S}_2$ vale $\tfrac12(2 - \tfrac34
 
 :::sim twospins
 
-Sube el campo. El triplete se abre en tres, y en $g\mu_BB = J$ el estado $|{\uparrow\uparrow}\rangle$ pasa a ser el de menor energía: el par antiferromagnético se vuelve de repente un imán. Enciende ahora la diferencia de campo entre los dos espines. El singlete y el triplete del medio se mezclan. En pares de puntos cuánticos, esa mezcla controlada sirve de qubit.
+Sube el campo. El triplete se abre en tres, y en $g\mu_BB = J$ el estado $|{\uparrow\uparrow}\rangle$, en que la flecha marca el sentido del imán de cada electrón, pasa a ser el de menor energía: el par antiferromagnético se vuelve de repente un imán. Enciende ahora la diferencia de campo entre los dos espines. El singlete y el triplete del medio se mezclan. En pares de puntos cuánticos, esa mezcla controlada sirve de qubit.
 
 ## Ejercicios
 

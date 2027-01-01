@@ -60,7 +60,7 @@ For two spins ½, $\mathbf{S}_1\cdot\mathbf{S}_2$ equals $\tfrac12(2 - \tfrac34 
 
 :::sim twospins
 
-Raise the field. The triplet opens into three, and at $g\mu_BB = J$ the state $|{\uparrow\uparrow}\rangle$ becomes the lowest: the antiferromagnetic pair suddenly turns into a magnet. Now switch on the field difference between the two spins. The singlet and the middle triplet mix. In pairs of quantum dots, this controlled mixing is used as a qubit.
+Raise the field. The triplet opens into three, and at $g\mu_BB = J$ the state $|{\uparrow\uparrow}\rangle$, where the arrow marks the direction of each electron’s magnet, becomes the lowest: the antiferromagnetic pair suddenly turns into a magnet. Now switch on the field difference between the two spins. The singlet and the middle triplet mix. In pairs of quantum dots, this controlled mixing is used as a qubit.
 
 ## Exercises
 

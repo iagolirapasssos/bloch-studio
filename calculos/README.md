@@ -3,6 +3,7 @@
 Programas usados para gerar os dados de `js/sims/dft-data.js` e as tabelas dos capítulos de DFT. São os originais, curtos e sem polimento, guardados para que qualquer pessoa possa refazer as contas.
 
 - **Precisa de:** Quantum ESPRESSO 6.7 ou mais novo (`pw.x`, `ph.x`), Python 3 com NumPy, SciPy e PySCF 2.15.
+- **Cuidado:** o pacote 6.7 do Ubuntu 24.04 para com `buffer overflow detected` com estas entradas. Use uma versão mais nova, compilada ou de outro canal.
 - **Pseudopotenciais:** `Si.pz-vbc.UPF`, `Si.pbe-rrkj.UPF`, `Al.pz-vbc.UPF` e `C.pbe-rrkjus.UPF`, da [biblioteca antiga do Quantum ESPRESSO](https://pseudopotentials.quantum-espresso.org/legacy_tables/original-qe-pp-library), em uma pasta `pp/` aqui dentro.
 - **Como rodar:** `python3 si_corte_e_k.py`, dentro desta pasta. As saídas ficam em `w/`.
 

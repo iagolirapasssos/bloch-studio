@@ -40,7 +40,7 @@ O elétron que salta em uma rede quadrada pode andar em $x$ ou em $y$, sem que u
 
 ## Estados que não se separam
 
-Nem todo vetor de $V \otimes W$ é um produto $a \otimes b$. Um produto tem $m + n$ números livres, e o espaço tem $mn$. A maioria dos estados é soma de produtos e não pode ser escrita de outro jeito. Eles são [[entanglement|emaranhados]].
+Nem todo vetor de $V \otimes W$ é um produto $a \otimes b$. Um produto tem $m + n - 1$ números livres, e o espaço tem $mn$. A maioria dos estados é soma de produtos e não pode ser escrita de outro jeito. Eles são [[entanglement|emaranhados]].
 
 O teste usa o que você já sabe. Arrume os coeficientes $c_{ij}$ em uma matriz e calcule a [[svd]]. O resultado é a decomposição de Schmidt [@tongtqm5]:
 

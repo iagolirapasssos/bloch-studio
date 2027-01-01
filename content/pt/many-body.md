@@ -29,7 +29,7 @@ A separação falha quando dois níveis eletrônicos quase se tocam, como em mui
 
 ## Hartree: cada um na média dos outros
 
-Em 1928, Douglas Hartree propôs trocar a repulsão exata por uma média. Cada elétron sente a nuvem de carga $n(\mathbf{r})$ de todos, como se ela estivesse parada:
+Em 1928, Douglas Hartree propôs trocar a repulsão exata por uma média. Cada elétron sente a nuvem dos outros, como se ela estivesse parada. A DFT usa a versão mais simples, com a nuvem $n(\mathbf{r})$ de todos, o próprio elétron incluído:
 
 :::eq hartree-pot
 
@@ -53,7 +53,7 @@ $E_c = E_{\text{exata}} - E_{HF}$. No átomo de hélio: Hartree-Fock dá $-2{,}8
 2. Os valores de referência são 4,75; 9,91; 5,22 e 1,66 eV [@mgae109].
 ? Hartree-Fock perde metade da ligação do nitrogênio e diz que o flúor não existe.
 3. A lição: a correlação é pequena no total e enorme nas diferenças, e só as diferenças importam.
-? Energias totais têm dezenas de milhares de eV. Uma ligação tem poucos.
+? As energias totais de N₂, O₂ e F₂ têm milhares de eV. Uma ligação tem poucos.
 :::
 
 :::sim h2curve

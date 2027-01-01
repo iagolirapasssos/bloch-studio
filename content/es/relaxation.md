@@ -82,7 +82,7 @@ Cerca del fondo, todo valle es una parábola, y una parábola es un resorte. Des
 :::eq frozen-phonon
 
 :::steps El fonón óptico del silicio, a mano
-1. Alejamos un átomo del otro en $u = \pm0{,}01871\ \mathrm{\AA}$ en la dirección del enlace. La energía subió 2,384 y 2,296 meV.
+1. Cambiamos la distancia entre los átomos en $u = \pm0{,}01871\ \mathrm{\AA}$ en la dirección del enlace. La energía subió 2,296 meV al estirar y 2,384 meV al comprimir.
 ? Estirar y comprimir no cuestan lo mismo. Sumar los dos lados elimina el término cúbico.
 2. $K = (2{,}384 + 2{,}296)\times10^{-3}/0{,}01871^2 = 13{,}37\ \mathrm{eV/\AA^2} = 214\ \mathrm{N/m}$.
 ? Cada lado vale $\tfrac12Ku^2$, y los dos juntos, $Ku^2$.

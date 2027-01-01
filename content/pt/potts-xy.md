@@ -23,7 +23,7 @@ Na rede quadrada, a fronteira é conhecida: contínua até $q = 4$, de primeira 
 
 :::sim potts
 
-Com $q = 3$ em $T_c$, o histograma da energia é um morro largo. Mude para $q = 10$ e aperte "Embaralhar". A rede demora, e então se decide de uma vez. Agora aperte "Uma cor só" na mesma temperatura: o sistema continua ordenado. Em $T_c$, as duas situações são igualmente boas, e cada uma é estável por muito tempo. Os dois morros no histograma são as duas fases.
+Com $q = 3$ em $T_c$, o histograma da energia é um morro largo. Mude para $q = 10$ e aperte "Embaralhar". A rede continua desordenada, e o morro fica à direita da linha tracejada. Agora aperte "Uma cor só" na mesma temperatura: o sistema continua ordenado, e o morro aparece à esquerda. Em $T_c$, as duas situações são igualmente boas, e cada uma é estável por muito tempo. Os dois morros são as duas fases. Com paciência, você verá a rede saltar de um para o outro.
 
 :::steps Quão forte é o salto?
 1. Com $q = 10$, $T_c = 1/\ln(1 + \sqrt{10}) = 0{,}7012$.
@@ -73,7 +73,7 @@ Que grandeza medir, se a magnetização é zero dos dois lados? A [[stiffness]] 
 
 :::eq kt
 
-Nenhuma constante do material aparece na razão. Em um filme de hélio, $\Upsilon$ é a densidade do superfluido, e o salto foi medido nos anos 1970. Na simulação, compare as duas últimas leituras: em 0,85 a rigidez ainda está acima da linha universal, e em 1,0 já está abaixo dela. Em uma rede infinita, ela seria exatamente zero.
+Nenhuma constante do material aparece na razão. Em um filme de hélio, $\Upsilon$ é proporcional à densidade do superfluido, e o salto foi medido nos anos 1970. Na simulação, compare as duas últimas leituras: em 0,85 a rigidez ainda está acima da linha universal, e em 1,0 já está abaixo dela. Em uma rede infinita, ela seria exatamente zero.
 
 A fase fria também é estranha. As correlações não ficam constantes, como em uma fase ordenada, nem caem como uma exponencial, como em uma desordenada. Caem como uma potência, em toda a faixa abaixo da transição. É como se o sistema inteiro ficasse parado em um ponto crítico. E o comprimento de correlação, ao chegar por cima, diverge mais depressa que qualquer potência, como $\exp(c/\sqrt{T - T_{KT}})$ [@tongsft].
 

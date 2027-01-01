@@ -7,7 +7,7 @@ lead: So far the atoms almost always stayed still. Let them go. Molecular dynami
 ---
 ## Newton, one step at a time
 
-In 1964, Aneesur Rahman put 864 argon atoms in a computer and saw a liquid behave like a liquid [@rahman1964]. Three years later, Loup Verlet published the way of moving in time that we still use [@verlet1967]:
+In 1964, Aneesur Rahman put 864 argon atoms in a computer and saw a liquid behave like a liquid [@rahman1964]. Three years later, Loup Verlet published the way of moving in time that we still use [@verlet1967]. This is the most common form, written later, which also keeps the velocities:
 
 :::eq verlet
 
@@ -17,11 +17,11 @@ It looks too simple. Its virtue appears after a million steps: the energy error 
 
 :::steps Three one-minute experiments
 1. Let the solid run, and read the energy error. Double the step.
-? The error grows about four times: the method is second order. In a run of ours of 20 time units it went from 0.0003 to 0.0010 per atom, from step 0.005 to 0.01.
+? The error grows about four times: the method is second order. In a run of ours of 20 time units the largest error went from 0.0005 to 0.0019 per atom, from step 0.005 to 0.01.
 2. Raise the step to 0.045.
 ? The atoms move so far that they run into each other. The force becomes huge and everything flies apart.
 3. Go back to 0.005, choose the solid and set the bath to **Heat**.
-? The hexagonal order drops suddenly: it melted. Cool it, and it comes back little by little, with defects.
+? The order drops from 0.95 to about 0.77 and stops there: the atoms shake a lot, but do not change places. In this small, full box, the crystal does not melt. Now choose the liquid, near 0.5, and set the bath to **Cool**: the order rises to some 0.8 and gets stuck, with defects.
 :::
 
 The rule for the step: ten to twenty steps per fastest vibration. A carbon solid vibrates in 20 fs, and asks for 1 fs. With hydrogen, which vibrates in 10 fs, 0.5 fs.
@@ -33,7 +33,7 @@ The rule for the step: ten to twenty steps per fastest vibration. A carbon solid
 The Lennard-Jones potential of the screen describes argon well, and nothing else with the same quality. Each class of material got its own:
 
 - **Silicon:** Stillinger and Weber, in 1985, added a term that penalizes angles far from 109.5° [@stillinger1985].
-- **Metals:** Daw and Baskes, in 1984, made the energy depend on the density of electrons in which each atom is embedded [@daw1984].
+- **Metals:** Daw and Baskes, in 1983 and 1984, made the energy depend on the density of electrons in which each atom is embedded [@daw1984].
 - **Everything, slowly:** calculating the force with DFT at each step. This is *ab initio* dynamics, for hundreds of atoms and tens of picoseconds.
 
 ## Learned potentials

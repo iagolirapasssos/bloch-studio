@@ -54,14 +54,14 @@ Juntas, las tres correcciones dan un resultado que solo depende de $n$ y de $j$:
 Con $Z = 1$, la distancia entre $2p_{3/2}$ y $2p_{1/2}$ es $\alpha^4mc^2/32 = 45{,}3\ \mu\mathrm{eV}$, como en el espectro del hidrógeno [@hyperfine]. En $Z = 32$, el del germanio, $Z^4$ es un millón.
 :::
 
-Según Dirac, $2s_{1/2}$ y $2p_{1/2}$ tienen la misma energía. En 1947, Willis Lamb y Robert Retherford midieron una diferencia, de unos 1057 MHz o 4 μeV [@hyperlamb]. Viene del vacío del campo electromagnético, y explicarla dio origen a la electrodinámica cuántica moderna.
+Según Dirac, $2s_{1/2}$ y $2p_{1/2}$ tienen la misma energía. En 1947, Willis Lamb y Robert Retherford midieron una diferencia, hoy conocida como 1057 MHz o 4 μeV [@hyperlamb]. Viene del vacío del campo electromagnético, y explicarla dio origen a la electrodinámica cuántica moderna.
 
 ## Cuándo un sólido necesita a Dirac
 
 Cerca del núcleo, el electrón es rápido: $v/c \approx Z/137$ en el 1s. En el oro, con $Z = 79$, eso es más de la mitad de la velocidad de la luz. Las capas s se encogen, las d se alejan, y el color del oro cambia por eso.
 
 - **Átomos ligeros (C, Si).** La relatividad queda escondida en el pseudopotencial. El espín-órbita cuenta solo en detalles finos, como el tope de la valencia.
-- **Átomos medios (Ga, As, Mo).** Sin espín-órbita, los gaps y las masas salen mal en décimas de eV.
+- **Átomos medios (Ga, As, Mo).** Sin espín-órbita, los gaps salen mal en cerca de una décima de eV, y las masas de los huecos también.
 - **Átomos pesados (W, Pb, Bi).** Puede cambiar el tipo de material. Sin él, el seleniuro de bismuto no sería un aislante topológico.
 
 ## Dirac en el grafeno

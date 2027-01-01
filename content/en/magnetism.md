@@ -40,7 +40,7 @@ In 1952, Warren Henry measured salts of chromium, iron and gadolinium near liqui
 
 :::eq heisenberg-h
 
-With $J > 0$ neighbours are parallel. With $J < 0$, opposite: this is the [[antiferromagnet]], whose total magnetization is zero. In oxides this is the usual sign, because electrons gain energy by hopping over the oxygen, and they hop only where there is room for their spin. Philip Anderson called it **superexchange** [@anderson1950]. The alternating order was seen in 1949, with neutrons, in manganese oxide: new Bragg peaks appeared, from a cell twice as large [@shull1949].
+With $J > 0$ neighbours are parallel. With $J < 0$, opposite: this is the [[antiferromagnet]], whose total magnetization is zero. In oxides this is the usual sign, because electrons gain energy by hopping over the oxygen, and they hop only where there is room for their spin. This is **superexchange**, proposed by Hendrik Kramers in 1934 and developed by Philip Anderson in 1950 [@anderson1950]. The alternating order was seen in 1949, with neutrons, in manganese oxide: new Bragg peaks appeared, from a cell twice as large [@shull1949].
 
 In iron the magnetic electrons also conduct, and the calculation is done with bands. Flipping spins costs kinetic energy, because higher states must be occupied, and saves repulsion. It pays when there are many states at the Fermi level. This is the Stoner criterion, $I\,g(E_F) > 1$, and it explains why the magnets are precisely the metals with a narrow peak of $3d$ electrons there.
 

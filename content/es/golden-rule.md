@@ -13,7 +13,7 @@ En primer orden, la amplitud de llegar a $|f\rangle$ es
 
 :::eq first-amplitude
 
-Léelo como una transformada de Fourier: **la perturbación solo provoca un salto de energía $\hbar\omega_{fi}$ si tiene esa frecuencia dentro**. Una luz roja de 1,9 eV no arranca electrones a través de un gap de 3 eV, por fuerte que sea el foco.
+Léelo como una transformada de Fourier: **la perturbación solo provoca un salto de energía $\hbar\omega_{fi}$ si tiene esa frecuencia dentro**. Un fotón de luz roja, de 1,9 eV, no arranca un electrón a través de un gap de 3 eV, y más luz no cambia eso. Solo un láser muy intenso lo logra, sumando dos fotones, y eso ya es segundo orden.
 
 ## De una probabilidad a un ritmo
 
@@ -33,10 +33,10 @@ La fórmula tiene tres ingredientes, y cada uno responde a una pregunta. **$|V_{
 
 :::sim golden
 
-Aquí la cuenta exacta es posible: un nivel unido a otros 121 es una matriz $122 \times 122$. La probabilidad de seguir en el nivel cae como $e^{-\Gamma t}$, y la regla de oro acierta $\Gamma$. Fíjate en los tres regímenes. Al principio de todo, la caída es cuadrática, y no exponencial. Después viene la exponencial. Mucho más tarde, en $t = 2\pi\hbar/\delta$, **el estado vuelve**, porque los niveles están igualmente espaciados y las fases se reencuentran. Con un continuo de verdad, $\delta \to 0$ y la vuelta nunca llega. Así es como una ecuación que no distingue pasado de futuro produce algo que parece irreversible.
+Aquí la cuenta exacta es posible: un nivel unido a otros 121 es una matriz $122 \times 122$. La probabilidad de seguir en el nivel cae como $e^{-\Gamma t}$, y la regla de oro acierta $\Gamma$. Fíjate en los tres regímenes. Al principio de todo, la caída es cuadrática, y no exponencial. Después viene la exponencial. Mucho más tarde, a partir de $t = 2\pi\hbar/\delta$, **el estado vuelve en parte**, porque los niveles están igualmente espaciados y las fases casi se reencuentran. Con un continuo de verdad, $\delta \to 0$ y la vuelta nunca llega. Así es como una ecuación que no distingue pasado de futuro produce algo que parece irreversible.
 
 :::check
-Con $v = 0{,}07$ y $\delta = 0{,}1$ (y $\hbar = 1$), $\Gamma = 2\pi \times 0{,}0049/0{,}1 = 0{,}308$, la vida es $3{,}25$ y la vuelta ocurre en $62{,}8$.
+Con $v = 0{,}07$ y $\delta = 0{,}1$ (y $\hbar = 1$), $\Gamma = 2\pi \times 0{,}0049/0{,}1 = 0{,}308$, la vida es $3{,}25$ y la vuelta empieza en $62{,}8$.
 :::
 
 Un estado que vive $\tau = 1/\Gamma$ no tiene energía exacta: su línea tiene anchura $\hbar\Gamma$. Por eso las bandas medidas por fotoemisión están borrosas, y la anchura del borrón dice cuánto tiempo vive el electrón en ese estado.

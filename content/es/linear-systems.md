@@ -42,11 +42,11 @@ Resuelve $10^{-4}x + y = 1$ y $x + y = 2$ guardando solo tres cifras. La respues
 
 ## Una, ninguna o infinitas
 
-El número de pivotes es el [[rank]] de la matriz, $r$. Cuenta cuántas ecuaciones dicen algo nuevo y lo decide todo:
+El número de pivotes es el [[rank]] de la matriz, $r$. Cuenta cuántas ecuaciones dicen algo nuevo y, junto con el lado derecho, lo decide todo:
 
 | Situación | Señal en la escalera | Soluciones |
 | --- | --- | --- |
-| rango igual al número de incógnitas | un pivote en cada columna | una |
+| rango igual al número de incógnitas, sin contradicción | un pivote en cada columna | una |
 | fila $0 = c$, con $c \neq 0$ | el lado derecho contradice las filas | ninguna |
 | columnas sin pivote, sin contradicción | $n - r$ incógnitas libres | infinitas |
 

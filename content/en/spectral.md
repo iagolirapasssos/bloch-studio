@@ -62,7 +62,7 @@ Take any vector, good or bad, and calculate the [[rayleigh-quotient]]:
 
 The result is **never** below the lowest eigenvalue. The proof fits in one line: write $v = \sum_n c_nu_n$ in the basis of eigenvectors, and the quotient is the average of the eigenvalues with weights $|c_n|^2$. An average cannot be smaller than the smallest of the numbers.
 
-This turns the problem of finding the ground-state energy into one of minimizing: guess a form with a few parameters and go down. The error in the energy is quadratic in the error of the vector. A vector that is 10% off gives an energy about 1% off. That is why approximate orbitals give good energies.
+This turns the problem of finding the ground-state energy into one of minimizing: guess a form with a few parameters and go down. The error in the energy is quadratic in the error of the vector. A vector that is 10% off misses the energy by about 1% of the distance to the levels above. That is why approximate orbitals give good energies.
 
 :::check
 For the three masses of the chapter {ch:eigenvalues}, guess $v = (1, 1, 1)$. Then $Mv = (1, 0, 1)$ and $R = 2/3 = 0.667$. The exact value is $0.586$. With $v = (2, 3, 2)$, $Mv = (1, 2, 1)$ and $R = (2 + 6 + 2)/17 = 0.588$. A guess with whole numbers was off by only 0.4%.
@@ -88,7 +88,7 @@ The matrix $S$ is [[positive-definite]], because $\mathbf{c}^\dagger S\mathbf{c}
 2. $(\varepsilon - E)^2 = (t - Es)^2$, and so $\varepsilon - E = \pm(t - Es)$.
 ? Take the root of both sides.
 3. $E_\pm = \dfrac{\varepsilon \pm t}{1 \pm s}$.
-? With $t < 0$, the upper level rises more than the lower one falls, because of $1 - s$. That is why He₂ does not form.
+? With $t < 0$, the upper level rises more than the lower one falls, because of $1 - s$. That is why two helium atoms do not make a chemical bond.
 :::
 
 ## Exercises

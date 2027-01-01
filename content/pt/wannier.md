@@ -55,7 +55,7 @@ O DFTB parte da mesma ideia e calcula as tabelas de $H$ e $S$ com DFT, para cada
 
 ## Aprender com máquinas
 
-Desde 2022, redes neurais são treinadas para prever a matriz $H$ diretamente a partir das posições dos átomos. O DeepH aprende o hamiltoniano de DFT e o estende a estruturas com milhares de átomos [@li2022]. O DeePTB aprende um tight binding do tipo Slater-Koster cujos parâmetros dependem do ambiente, e já foi usado em simulações com temperatura [@gu2024].
+Desde o fim da década de 2010, redes neurais são treinadas para prever a matriz $H$ diretamente a partir das posições dos átomos, primeiro em moléculas. Em 2022, a ideia chegou aos cristais. O DeepH aprende o hamiltoniano de DFT e o estende a estruturas com milhares de átomos [@li2022]. O DeePTB aprende um tight binding do tipo Slater-Koster cujos parâmetros dependem do ambiente, e já foi usado em simulações com temperatura [@gu2024].
 
 É um avanço real e tem o mesmo limite de sempre: a rede interpola. Fora do que viu no treino, ela responde com a mesma confiança e sem aviso.
 

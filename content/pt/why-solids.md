@@ -1,5 +1,5 @@
 ---
-lead: Um fio de cobre e um pedaço de vidro de quartzo são feitos do mesmo tipo de coisa: núcleos e elétrons. Um deles conduz eletricidade um septilhão de vezes melhor que o outro. Explicar por quê é o assunto deste livro.
+lead: Um fio de cobre e um pedaço de vidro de quartzo são feitos do mesmo tipo de coisa: núcleos e elétrons. Um deles conduz eletricidade dezenas de septilhões de vezes melhor que o outro. Explicar por quê é o assunto deste livro.
 - explicar o que é um sólido cristalino e o que a física do estado sólido pergunta
 - usar ordens de grandeza para comparar materiais
 - estimar quantos átomos há em um grão e quantos deles estão na superfície
@@ -13,7 +13,7 @@ O que mede essa diferença é a [[resistivity]]. A da prata, a menor entre os me
 
 :::sim resist
 
-Olhe o silício no gráfico. Ele não é um ponto, é uma faixa: a resistividade dele depende de quantos átomos estranhos existem no meio. Um material em que se pode escolher a condução é um [[semiconductor]], e foi com eles que Shockley, Bardeen e Brattain descobriram o efeito transistor, premiado com o Nobel de 1956 [@nobel1956].
+Olhe o silício no gráfico. Ele não é um ponto, é uma faixa: a resistividade dele depende de quantos átomos estranhos existem no meio. O gráfico mostra só uma parte dela: bem puro, o silício passa de 3000 Ω·m. Um material em que se pode escolher a condução é um [[semiconductor]], e foi com eles que Shockley, Bardeen e Brattain descobriram o efeito transistor, premiado com o Nobel de 1956 [@nobel1956].
 
 ## O que é um sólido, afinal
 
@@ -32,11 +32,11 @@ Se conhecemos as leis que regem um elétron e um núcleo, por que não calcular 
 Esse surgimento tem nome, [[emergence]], e é o motivo de a física do estado sólido ter os seus próprios conceitos. Você vai conhecer três deles logo:
 
 - **Bandas de energia:** as faixas de energia que um elétron pode ter dentro de um cristal. Elas decidem se o material conduz.
-- **Fônons:** as vibrações coletivas dos átomos. Elas decidem como ele guarda e conduz calor.
+- **Fônons:** as vibrações coletivas dos átomos. Elas guardam quase todo o calor e, nos isolantes, também o conduzem.
 - **Quebra de simetria:** quando o conjunto escolhe um estado menos simétrico que as leis que o governam. É o que acontece quando um líquido congela ou quando um ímã aponta para um lado.
 
 :::story
-A expressão "física do estado sólido" ficou comum nos anos 1930, e a Sociedade Americana de Física criou a sua divisão de estado sólido em 1947, o mesmo ano do transistor. Com o tempo o nome virou "matéria condensada", para incluir líquidos quânticos e cristais líquidos. É hoje o maior ramo da física nos Estados Unidos e na maior parte dos países [@cohen2006].
+A expressão "física do estado sólido" começou a se espalhar em meados dos anos 1930, e a Sociedade Americana de Física criou a sua divisão de estado sólido em 1947, o mesmo ano do transistor. Com o tempo o nome virou "matéria condensada", para incluir líquidos quânticos e cristais líquidos. É hoje o maior ramo da física nos Estados Unidos e na maior parte dos países [@cohen2006].
 :::
 
 ## Quantos átomos, e quantos na superfície

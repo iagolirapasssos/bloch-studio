@@ -9,7 +9,7 @@ lead: An electron goes past a hundred atoms without hitting any. In 1928, a 22-y
 
 Felix Bloch arrived in Leipzig in 1927 and became Werner Heisenberg’s first doctoral student. The thesis, *On the quantum mechanics of electrons in crystal lattices*, was finished in 1928 [@leipzig; @bloch1929]. The question was the one we left open: how does an electron cross a forest of ions without being scattered?
 
-The answer uses symmetry alone. The crystal repeats. Whoever sits in one cell sees exactly what they would see in the next. So the *probability* of finding the electron must also repeat. The wave, however, need not be equal: it may change phase, because the phase disappears in the square.
+The answer uses symmetry alone. The crystal repeats. Whoever sits in one cell sees exactly what they would see in the next. So we can choose states in which the *probability* of finding the electron also repeats. The wave, however, need not be equal: it may change phase, because the phase disappears in the square.
 
 :::steps The theorem in four steps
 1. Shift the wave by a lattice vector $\mathbf{R}$. The crystal stays the same, and therefore so does the energy.

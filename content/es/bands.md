@@ -56,7 +56,7 @@ Es la [[effective-mass]]. Resume en un número todo lo que el cristal hace con e
 
 Quita un electrón de la cima de una banda llena. En vez de seguir a los miles de millones que quedaron, sigue la vacante. Una banda llena no lleva corriente. Sin un electrón de carga $-e$ y velocidad $v$, lleva $+ev$: la misma corriente que **una partícula positiva con velocidad $v$**. Y como la masa negativa y la carga negativa cambian de signo juntas, la vacante responde a los campos como una partícula de carga positiva y masa positiva. Es el [[hole]].
 
-Aquí se resuelve el misterio del efecto Hall. En el berilio y el aluminio, partes de la [[fermi-surface]] rodean regiones vacías en vez de llenas. En ellas la corriente es de huecos, y el signo se invierte. No hace falta ninguna carga positiva de verdad moviéndose por el metal.
+Aquí se resuelve el misterio del efecto Hall. En el berilio y el aluminio, partes de la [[fermi-surface]] rodean regiones vacías en vez de llenas. En ellas la corriente es de huecos, y el signo puede invertirse. En el aluminio, eso solo aparece en campo magnético fuerte. No hace falta ninguna carga positiva de verdad moviéndose por el metal.
 
 ## Cuántos portadores crea el calor
 

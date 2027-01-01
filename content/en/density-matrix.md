@@ -44,7 +44,7 @@ Mixture also appears without any ignorance at all. Take two spins in the singlet
 
 ## Bell’s test
 
-Perhaps the spins already leave with their answers agreed, like a pair of gloves in separate boxes. John Bell showed in 1964 that this idea has a measurable consequence. Alice chooses between two angles, $a$ or $a'$. Bob, far away, between $b$ and $b'$. Each answer is $\pm1$.
+Perhaps the spins already leave with their answers agreed, like a pair of gloves in separate boxes. John Bell showed in 1964 that this idea has a measurable consequence. The version used in laboratories, by Clauser, Horne, Shimony and Holt, is from 1969. Alice chooses between two angles, $a$ or $a'$. Bob, far away, between $b$ and $b'$. Each answer is $\pm1$.
 
 :::eq chsh
 
@@ -68,7 +68,7 @@ What Bob does does not change $\rho_A$. Alice sees random heads and tails whatev
 
 No system is isolated. If the air around strikes an object and ends up different depending on whether it is on the left or on the right, object and air become entangled. Sum over the air, and the coherences of the object vanish. This is [[decoherence]] [@zurek2003]. It does not choose an outcome: it only turns the superposition into something that behaves like a mixture. Why we see **one** outcome is a question of interpretation that is still open.
 
-In a [[qubit]], the damage comes down to two times. $T_1$: how long the upper level takes to fall. $T_2$: how long coherence lasts. Losing the energy also erases the phase, which is why $T_2 \le 2T_1$. The most general equation of this kind, with no memory of the past, was found by Göran Lindblad [@lindblad1976]:
+In a [[qubit]], the damage comes down to two times. $T_1$: how long the upper level takes to fall. $T_2$: how long coherence lasts. Losing the energy also erases the phase, which is why $T_2 \le 2T_1$. The most general equation of this kind, with no memory of the past, was found in 1976 by Göran Lindblad and, independently, by Gorini, Kossakowski and Sudarshan [@lindblad1976]:
 
 :::eq lindblad-eq
 

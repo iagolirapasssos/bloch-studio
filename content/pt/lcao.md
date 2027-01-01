@@ -25,7 +25,7 @@ Com $N$ átomos em fila e saltos só entre vizinhos, a matriz tem $\varepsilon$ 
 
 Vá de 1 a 60 átomos e observe três coisas. Os níveis se multiplicam. O intervalo deles **não** cresce sem parar: aproxima-se de $4|t|$ e fica. E eles se amontoam nas beiradas, onde a banda é plana. No limite, os níveis formam uma [[band|banda]], e o histograma vira a [[density-of-states]].
 
-Por que o limite é $4|t|$? Cada átomo tem dois vizinhos, e cada um pode baixar ou subir a energia em no máximo $|t|$. Em uma rede quadrada, com quatro vizinhos, a largura seria $8|t|$. **A largura da banda é o número de vizinhos vezes o dobro do salto.**
+Por que o limite é $4|t|$? Cada átomo tem dois vizinhos, e cada um pode baixar ou subir a energia em no máximo $|t|$. Em uma rede quadrada, com quatro vizinhos, a largura seria $8|t|$. **Nessas redes, a largura da banda é o número de vizinhos vezes o dobro do salto.** Em redes com triângulos de vizinhos, ela é menor.
 
 :::steps Espalhar elétrons compensa
 1. O butadieno tem quatro carbonos em fila, com um elétron $\pi$ cada. Os níveis são $\pm1{,}618|t|$ e $\pm0{,}618|t|$.

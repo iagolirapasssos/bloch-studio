@@ -52,7 +52,7 @@ Pediste a un modelo de electrones independientes, hecho para acertar la densidad
 
 **La tijera.** Sube todas las bandas vacías por la diferencia medida. Sirve para dibujar espectros. No predice nada: ya necesitas saber la respuesta.
 
-**Híbridos.** Mezclar intercambio exacto endereza la curva de $E(N)$. Con la HSE, nuestro silicio llegó a 1,16 eV. El precio es de decenas de veces más tiempo.
+**Híbridos.** Mezclar intercambio exacto endereza la curva de $E(N)$. Con la HSE, estimamos 1,16 eV para nuestro silicio (la distancia calculada de $\Gamma$ a X, menos la bajada hasta el fondo de la conducción, tomada de la PBE). El precio es de decenas de veces más tiempo.
 
 :::care La trampa que casi nos atrapa
 En el primer intento con HSE, la distancia de $\Gamma$ a X dio 1,73 eV. El intercambio exacto tiene su propia suma sobre puntos $\mathbf q$, y usábamos $2\times2\times2$. Con $4\times4\times4$ bajó a 1,30. El error era mayor que el efecto buscado, y el programa no avisó.
@@ -124,5 +124,5 @@ VelloTB ofrece LDA y PBE [@vellotb]. Los gaps que muestre en ese modo son de Koh
 ? ¿Qué afirmación sostiene mejor un cálculo en PBE?
 + "El gap disminuye cuando la cinta se ensancha" | Sí. El error es parecido en ambas y la tendencia sobrevive.
 - "El gap es 0,64 eV" | Como número absoluto, está subestimado.
-- "El material absorbe a partir de 0,64 eV" | Ese es el gap óptico, aún más lejano.
+- "El material absorbe a partir de 0,64 eV" | La absorción es el gap óptico, otra magnitud, y este cálculo no la da.
 :::

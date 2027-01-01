@@ -47,7 +47,7 @@ $J_{ab}$, la integral **directa**, es la repulsión entre dos nubes de carga: f�
 1. El estado completo, espacio por espín, es antisimétrico. Luego el espacio simétrico va con el espín antisimétrico, el [[singlet]], y el antisimétrico, con el [[triplet]].
 ? El espín decide la forma de la parte espacial, sin que haya ninguna fuerza sobre él.
 2. $E_{\text{singlete}} = E_0 + J_{ab} + K_{ab}$ y $E_{\text{triplete}} = E_0 + J_{ab} - K_{ab}$, con $K_{ab} > 0$.
-? En el triplete los electrones se evitan, y se repelen menos.
+? Con los mismos orbitales, los electrones del triplete se evitan y se repelen menos. En el átomo de verdad los orbitales se reajustan, y la ganancia aparece como más atracción del núcleo.
 3. La diferencia $2K_{ab}$ puede escribirse como una energía entre espines: $-2K_{ab}\,\mathbf{S}_1\cdot\mathbf{S}_2/\hbar^2$, más una constante.
 ? $\mathbf{S}_1\cdot\mathbf{S}_2$ vale $\hbar^2/4$ y $-3\hbar^2/4$: la distancia es 1.
 4. En el helio excitado, $1s2s$, el triplete queda 0,80 eV por debajo del singlete [@nisthe].
@@ -81,7 +81,7 @@ No hay una quinta fuerza en la naturaleza. Está la repulsión eléctrica de sie
 - Cualquier cosa | La simetría no deja elección.
 ? ¿Por qué el triplete del helio excitado tiene menor energía?
 - Porque los espines se atraen magnéticamente | Ese efecto es diez mil veces menor.
-+ Porque en él los electrones están más lejos uno del otro | Eso es. La repulsión eléctrica media baja.
++ Porque el intercambio cambia la forma de las nubes y, en él, los electrones quedan más sujetos al núcleo | Eso es. Con orbitales fijos parece que solo baja la repulsión; en el átomo de verdad, lo que más cuenta es la atracción del núcleo.
 - Porque tiene menos electrones | Son dos en los dos casos.
 ? ¿Qué deja fuera un único determinante de Slater?
 - El principio de Pauli | Está incorporado en el determinante.

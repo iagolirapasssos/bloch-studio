@@ -32,7 +32,7 @@ La idea de Edwards y Anderson fue comparar el sistema consigo mismo. Toma dos [[
 
 :::sim glass
 
-Compara 1 barrido con 10 000. El enfriamiento brusco se detiene en una energía alta: cada espín está satisfecho con los vecinos, pero el conjunto está lejos del mejor. El lento, llamado *recocido*, baja más. Después mira la semejanza entre las dos réplicas. Llegan a energías casi iguales por disposiciones distintas. Pon la fracción de enlaces opuestos en cero, y las dos pasan a coincidir, salvo cuando una queda atrapada en dos franjas.
+Compara 1 barrido con 10 000. El enfriamiento brusco se detiene en una energía alta: cada espín está satisfecho con los vecinos, pero el conjunto está lejos del mejor. El lento, llamado *recocido*, baja más. Después mira la semejanza entre las dos réplicas. Llegan a energías casi iguales por disposiciones distintas. Deja 10 000 barridos y pon la fracción de enlaces opuestos en cero: las dos pasan a coincidir. Con pocos barridos, una de ellas puede quedar atrapada en dos franjas.
 
 :::care Hallar el mínimo es difícil de verdad
 En dos dimensiones hay algoritmos rápidos para el estado de menor energía. En tres, el problema es NP-difícil: no se conoce un método eficiente, y muchos problemas prácticos, de rutas a horarios, pueden traducirse a él. El recocido da una respuesta buena, sin garantía de ser la mejor. Quien informa "el estado fundamental" de un sistema así tiene que decir cómo lo sabe.

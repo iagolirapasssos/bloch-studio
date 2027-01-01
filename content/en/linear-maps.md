@@ -20,7 +20,7 @@ To get the matrix, choose a basis and ask where each of its vectors goes. The an
 ? Correct: the derivative of $5 + 4x + 3x^2$ is $4 + 6x$. And $D^3 = 0$, because differentiating three times erases everything.
 :::
 
-In quantum mechanics, momentum is an operator that differentiates, and energy one that differentiates twice. Once a basis is chosen, both become matrices by this same recipe.
+In quantum mechanics, momentum is an operator that differentiates, and kinetic energy one that differentiates twice. Once a basis is chosen, both become matrices by this same recipe.
 
 ## What is erased and what is reached
 
@@ -43,7 +43,7 @@ The vectors $M\mathbf{w}_j$ span the range, because the $M\mathbf{u}_i$ are zero
 
 ## The four subspaces
 
-Every $m \times n$ matrix of rank $r$ organizes two spaces, the input and the output, into two perpendicular parts each. Gilbert Strang calls this the fundamental theorem of linear algebra [@strang1993]:
+Every real $m \times n$ matrix of rank $r$ organizes two spaces, the input and the output, into two perpendicular parts each. With complex numbers, replace $M^T$ by $M^\dagger$. Gilbert Strang calls this the fundamental theorem of linear algebra [@strang1993]:
 
 | Subspace | Lives in | Dimension | Perpendicular to |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Every $m \times n$ matrix of rank $r$ organizes two spaces, the input and the ou
 The first perpendicularity is immediate: $M\mathbf{x} = \mathbf{0}$ says that each row times $\mathbf{x}$ gives zero. And the table hides a surprise: the number of independent rows always equals the number of independent columns.
 
 :::idea Null space and leftover atoms
-In a lattice with $N_A$ atoms of one type and $N_B$ of the other, where each atom hops only to the opposite type, the Hamiltonian is an $N_A \times N_B$ block. By the theorem, at least $|N_A - N_B|$ zero-energy states are left over. That is how the vacancy in graphene, in the chapter {ch:tb-beyond}, got its state: removing one atom unbalances the count by 1.
+In a lattice with $N_A$ atoms of one type and $N_B$ of the other, where each atom hops only to the opposite type and all have the same energy, taken as zero, the Hamiltonian comes down to an $N_A \times N_B$ block and its adjoint. By the theorem, at least $|N_A - N_B|$ zero-energy states are left over. That is how the vacancy in graphene, in the chapter {ch:tb-beyond}, got its state: removing one atom unbalances the count by 1.
 :::
 
 ## Changing basis

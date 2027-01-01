@@ -1,5 +1,5 @@
 ---
-lead: Em 1925, um estudante de doutorado resolveu o modelo de ímã que o orientador lhe deu e chegou a um resultado decepcionante: ele não funciona como ímã. O estudante era Ernst Ising. A decepção virou o modelo mais estudado da física estatística, e a solução dele cabe em uma matriz de duas linhas.
+lead: Em 1924, um estudante de doutorado resolveu o modelo de ímã que o orientador lhe deu e chegou a um resultado decepcionante: ele não funciona como ímã. O estudante era Ernst Ising. A decepção virou o modelo mais estudado da física estatística, e a solução dele cabe em uma matriz de duas linhas.
 - escrever a energia do modelo de Ising
 - calcular a função de partição com a matriz de transferência
 - explicar, com energia e entropia, por que a corrente não se ordena

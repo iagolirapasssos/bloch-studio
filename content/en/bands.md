@@ -56,7 +56,7 @@ It is the [[effective-mass]]. It sums up in one number everything the crystal do
 
 Take one electron away from the top of a full band. Instead of following the billions that stayed, follow the vacancy. A full band carries no current. Without one electron of charge $-e$ and velocity $v$, it carries $+ev$: the same current as **one positive particle with velocity $v$**. And since the negative mass and the negative charge change sign together, the vacancy responds to fields as a particle of positive charge and positive mass. It is the [[hole]].
 
-Here the mystery of the Hall effect is solved. In beryllium and aluminium, parts of the [[fermi-surface]] surround empty regions instead of filled ones. In them the current is of holes, and the sign reverses. No real positive charge has to move through the metal.
+Here the mystery of the Hall effect is solved. In beryllium and aluminium, parts of the [[fermi-surface]] surround empty regions instead of filled ones. In them the current is of holes, and the sign may reverse. In aluminium this shows only in a strong magnetic field. No real positive charge has to move through the metal.
 
 ## How many carriers heat creates
 

@@ -57,9 +57,9 @@ Antes de confiar en un programa, pruébalo donde se conoce la respuesta. Aquí, 
 
 :::sim mcmc
 
-Con un salto de 0,05 casi todo se acepta, pero la partícula se arrastra y tarda mucho en conocer los dos valles. Con un salto de 4, casi nada se acepta. En medio hay un valor bueno, y una tasa de aceptación entre un cuarto y la mitad suele ser un punto de partida razonable. Mira la lectura del tiempo de autocorrelación mientras cambias el salto.
+Con un salto de 0,05 casi todo se acepta, pero la partícula se arrastra y tarda mucho en conocer los dos valles. Con un salto de 4, la mayor parte se rechaza: pasa menos de una propuesta de cada cinco. En medio hay un valor bueno, y una tasa de aceptación entre un cuarto y la mitad suele ser un punto de partida razonable. Mira la lectura del tiempo de autocorrelación mientras cambias el salto.
 
-Ahora baja la temperatura a 0,08. La partícula se queda en un solo valle. El histograma parece bonito, liso, convergido. Y está mal en la mitad.
+Ahora pon el salto en 0,5 y baja la temperatura a 0,08. La partícula se queda en un solo valle. El histograma parece bonito, liso, convergido. Y está mal en la mitad.
 
 :::care El error que no aparece en el gráfico
 Una simulación atrapada parece perfectamente estable. Ninguna barra de error calculada a partir de ella delata el problema, porque no sabe lo que no visitó. Defiéndete: parte de puntos muy distintos (todo alineado y todo mezclado) y acepta el resultado solo si los dos llegan al mismo lugar.
@@ -81,7 +81,7 @@ Una media sin error no es un resultado. El comienzo de la simulación aún recue
 :::
 
 :::try Hazlo tú
-Escribe el algoritmo de Ising en tu lenguaje preferido, para $L = 16$. Compara la energía por espín en $T = 2{,}5$ con el valor de la red infinita, $-1{,}106$. Después mide con bloques de 1, 10, 100 y 1000 barridos y mira crecer el error. Si nunca deja de crecer, tu simulación es demasiado corta.
+Escribe el algoritmo de Ising en tu lenguaje preferido, para $L = 16$. Compara la energía por espín en $T = 2{,}5$ con $-1{,}133$, el valor para este tamaño con bordes pegados. En la red infinita es $-1{,}106$: la diferencia viene del tamaño, y no de un error tuyo. Después mide con bloques de 1, 10, 100 y 1000 barridos y mira crecer el error. Si nunca deja de crecer, tu simulación es demasiado corta.
 :::
 
 ## Lo que vino después

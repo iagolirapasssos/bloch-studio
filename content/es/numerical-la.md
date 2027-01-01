@@ -48,7 +48,7 @@ El método de la potencia usa solo el último y tira el resto. Cornelius Lanczos
 
 :::sim krylov
 
-Fíjate en que los extremos del espectro convergen primero, y en que un nivel aislado converge mucho más deprisa que los niveles amontonados. El átomo distinto de la simulación pone un nivel fuera de la banda, en $-\sqrt{13} = -3{,}6056$, y 20 pasos dan más de seis cifras. Pon su energía en cero: en la cadena perfecta, 40 pasos dan $-1{,}9987$ frente a $-1{,}9998$. El centro es lo más difícil, y quien quiere estados en medio de un gap usa la iteración con desplazamiento.
+Fíjate en que los extremos del espectro convergen primero, y en que un nivel aislado converge mucho más deprisa que los niveles amontonados. El átomo distinto de la simulación pone un nivel fuera de la banda, en $-\sqrt{13} = -3{,}6056$, y 20 pasos dan más de seis cifras. Pon su energía en cero: en la cadena perfecta, 40 pasos dan $-1{,}9964$ frente a $-1{,}9998$. El centro es lo más difícil, y quien quiere estados en medio de un gap usa la iteración con desplazamiento.
 
 :::deep El defecto de Lanczos y cómo se arregla
 En aritmética exacta, los vectores serían ortogonales para siempre. Con redondeo, en cuanto un autovalor converge su dirección vuelve a aparecer, y surgen copias falsas del mismo autovalor, los "fantasmas". Se arregla reortogonalizando los vectores nuevos contra los antiguos, o recomenzando de vez en cuando con los mejores vectores hallados. Es lo que hace la biblioteca ARPACK, detrás del `eigsh` de SciPy.

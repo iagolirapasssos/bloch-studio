@@ -23,7 +23,7 @@ In real space, a vector says *where*. In reciprocal space, a vector says *with w
 
 :::sim brillouin
 
-Stretch $\mathbf{a}_1$ and watch the reciprocal vector shrink. Compare the areas: the product is always $(2\pi)^2$. In three dimensions, the volume of the zone is $(2\pi)^3$ divided by the volume of the cell. Large cell, small zone.
+Increase the length $a_1$, which stretches the whole lattice, and watch the two reciprocal vectors shrink. Change only the ratio of the lengths, and only $\mathbf{b}_2$ changes size. Compare the areas: the product is always $(2\pi)^2$. In three dimensions, the volume of the zone is $(2\pi)^3$ divided by the volume of the cell. Large cell, small zone.
 
 ## Each G is a family of planes
 

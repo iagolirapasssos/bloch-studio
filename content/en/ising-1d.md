@@ -1,5 +1,5 @@
 ---
-lead: In 1925 a doctoral student solved the model of a magnet that his supervisor had given him and reached a disappointing result: it does not work as a magnet. The student was Ernst Ising. The disappointment became the most studied model in statistical physics, and its solution fits in a matrix with two rows.
+lead: In 1924 a doctoral student solved the model of a magnet that his supervisor had given him and reached a disappointing result: it does not work as a magnet. The student was Ernst Ising. The disappointment became the most studied model in statistical physics, and its solution fits in a matrix with two rows.
 - write the energy of the Ising model
 - calculate the partition function with the transfer matrix
 - explain, with energy and entropy, why the chain does not order

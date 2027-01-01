@@ -61,7 +61,7 @@ SCAN obeys all 17 known exact conditions that a functional of that rung can obey
 
 ## Three known illnesses
 
-**Self-interaction.** In the H₂⁺ simulator of {ch:many-body}, there is a single electron. Even so, PBE is off by 2.2 eV when the molecule separates: half of the electron on each side repels the other half. Perdew and Alex Zunger proposed in 1981 a correction that subtracts this orbital by orbital [@perdewzunger1981]. Common functionals spread electrons too much, and the flaw matters for d and f states, defects and charge transfer [@cohen2008].
+**Self-interaction.** In the H₂⁺ simulator of {ch:many-body}, there is a single electron. Even so, PBE is off by 2.2 eV, too low, when the molecule separates: with half an electron on each side, the approximate exchange discounts more than the repulsion of the electron with itself, and the split comes out too cheap. Perdew and Alex Zunger proposed in 1981 a correction that subtracts this orbital by orbital [@perdewzunger1981]. Common functionals spread electrons too much, and the flaw matters for d and f states, defects and charge transfer [@cohen2008].
 
 **Strong correlation.** The separation of H₂. It returns in {ch:gap-problem}.
 

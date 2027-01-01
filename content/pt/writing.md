@@ -31,7 +31,7 @@ Brett Mensh e Konrad Kording resumem a estrutura de qualquer coisa bem escrita e
 A introdução tem quatro parágrafos possíveis: por que o assunto importa; o que já se sabe, com citações; **o que falta**; o que este trabalho faz e o que achou. Não guarde o resultado para o final. Não é um romance policial.
 
 :::check Um resumo de cinco frases
-Com o projeto de {ch:project}: **(1)** Fitas estreitas de grafeno têm um gap que depende da largura. **(2)** Não está claro quanto de sua resposta ao estiramento exige cálculo de primeiros princípios. **(3)** Calculamos o gap de fitas armchair de 12, 13 e 14 linhas entre −8% e +10% de deformação com um tight binding de um orbital. **(4)** O gap sobe e desce em zigue-zague, e, com ligações de borda 12% mais fortes, os extremos caem a até 1,6% de deformação dos valores publicados com DFT. **(5)** O modelo serve para escolher larguras antes de um cálculo caro.
+Com o projeto de {ch:project}: **(1)** Fitas estreitas de grafeno têm um gap que depende da largura. **(2)** Já se sabe que os saltos entre vizinhos explicam a forma da resposta ao estiramento; falta medir o erro do modelo mais simples e achar o menor conserto. **(3)** Calculamos o gap de fitas armchair de 12, 13 e 14 linhas entre −8% e +10% de deformação com um tight binding de um orbital. **(4)** O gap sobe e desce em zigue-zague, e, com ligações de borda 12% mais fortes, os extremos caem a até 1,6% de deformação dos valores publicados com DFT. **(5)** O modelo serve para escolher larguras antes de um cálculo caro.
 :::
 
 ## Frases que aguentam peso
@@ -59,8 +59,8 @@ Em física, usa-se **LaTeX**. Você escreve texto com comandos, e o programa cui
 \affiliation{Your University, City, Country}
 \begin{abstract} Five sentences. \end{abstract}
 \maketitle
-The gap closes near $\varepsilon = 6\%$ (Fig.~\ref{fig:gap}), as found
-with density functional theory~\cite{sun2008}.
+The gap closes near $\varepsilon = 6\%$ (Fig.~\ref{fig:gap}), against
+7.3\% in density functional theory~\cite{sun2008}.
 \begin{figure} \includegraphics[width=\columnwidth]{gap.pdf}
 \caption{\label{fig:gap} Gap against strain.} \end{figure}
 \bibliography{refs}

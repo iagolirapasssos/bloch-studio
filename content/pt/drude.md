@@ -61,9 +61,9 @@ Coloque o fio em um campo magnético. Ele empurra os elétrons para o lado, e ca
 
 :::eq hall
 
-O tempo $\tau$ sumiu. Só resta a contagem, e com ela o teste mais duro do modelo. A tabela traz quantos elétrons por átomo a medida indica, comparados com a valência [@ritchie2021]:
+O tempo $\tau$ sumiu. Só resta a contagem, e com ela o teste mais duro do modelo. A tabela divide o número de portadores que a medida indica pelo número de elétrons de valência. Se o modelo estivesse certo, daria 1 em todos [@ritchie2021]:
 
-| Metal | Valência | Medido pelo efeito Hall |
+| Metal | Valência | Medido dividido pelo esperado |
 |---|---|---|
 | Sódio | 1 | 1,2 |
 | Cobre | 1 | 1,5 |
@@ -71,12 +71,12 @@ O tempo $\tau$ sumiu. Só resta a contagem, e com ela o teste mais duro do model
 | Berílio | 2 | −0,2 |
 | Alumínio | 3 | −0,3 |
 
-Sódio, cobre e prata passam. No berílio e no alumínio, **o sinal está trocado**: a corrente se comporta como se fosse feita de cargas positivas. Nenhuma bolinha negativa faz isso. A explicação tem nome, [[hole|buraco]], e espera por você no capítulo {ch:bands}.
+Sódio, cobre e prata passam. No berílio, e no alumínio em campo magnético forte, **o sinal está trocado**: a corrente se comporta como se fosse feita de cargas positivas. Nenhuma bolinha negativa faz isso. A explicação tem nome, [[hole|buraco]], e espera por você no capítulo {ch:bands}.
 
-A segunda fórmula é outra contagem, com luz. Desloque todos os elétrons de uma vez: os íons os puxam de volta, e o conjunto oscila na frequência de plasma. No alumínio, com três elétrons por átomo, a conta dá $\hbar\omega_p = 15{,}8\ \mathrm{eV}$, igual ao medido [@ritchie2021]. Os três elétrons estão lá. O problema está em como eles respondem ao campo magnético.
+A segunda fórmula é outra contagem, com luz. Desloque todos os elétrons de uma vez: os íons os puxam de volta, e o conjunto oscila na frequência de plasma. No alumínio, com três elétrons por átomo, a conta dá $\hbar\omega_p = 15{,}8\ \mathrm{eV}$, e o medido é perto de 15,3 [@ritchie2021]. Os três elétrons estão lá. O problema está em como eles respondem ao campo magnético.
 
 :::idea O que fica do modelo de Drude
-A fórmula $\sigma = ne^2\tau/m$ sobrevive em toda a física do estado sólido, com três correções. O $\tau$ é o tempo entre colisões com **defeitos e vibrações**, não com átomos. A massa vira a [[effective-mass]]. E só contam os elétrons do nível de Fermi.
+A fórmula $\sigma = ne^2\tau/m$ sobrevive em toda a física do estado sólido, com duas correções. O $\tau$ é o tempo entre colisões com **defeitos e vibrações**, não com átomos. A massa vira a [[effective-mass]]. O $n$ continua sendo o total, embora quem carregue a corrente sejam os elétrons do nível de Fermi: o capítulo {ch:transport} mostra por quê.
 :::
 
 :::check
@@ -90,11 +90,11 @@ Um fio de cobre muito puro, a 4 K, tem resistividade mil vezes menor que a 300 K
 - O tempo entre colisões | Ele depende do material e da temperatura, não do campo.
 + A velocidade de deriva | Isso. E com ela, a corrente.
 - A condutividade | Ela não depende do campo. É a lei de Ohm.
-? Por que a lâmpada acende na hora, se a deriva é de décimos de milímetro por segundo?
+? Por que a lâmpada acende na hora, se a deriva é de centésimos de milímetro por segundo?
 + Porque o campo se estabelece quase na velocidade da luz e move todos os elétrons juntos | Sim. Os elétrons do filamento já estavam lá.
 - Porque alguns elétrons são muito rápidos e chegam antes | Nenhum elétron precisa fazer o caminho.
 - Porque o fio é curto | Com um fio de um quilômetro seria igual.
-? O efeito Hall do alumínio tem o sinal trocado. O que isso quer dizer?
+? Em campo forte, o efeito Hall do alumínio tem o sinal trocado. O que isso quer dizer?
 - Que o alumínio conduz por prótons | Os prótons estão presos nos núcleos.
 - Que a medida está errada | O resultado se repete em muitos laboratórios e em outros metais.
 + Que elétrons livres não bastam para descrever o metal | Certo. O cristal muda a resposta do elétron.

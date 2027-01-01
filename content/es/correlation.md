@@ -30,8 +30,8 @@ En una dimensión, Elliott Lieb y Fa-Yueh Wu lo resolvieron en 1968 [@liebwu1968
 ? Quitar el único electrón de un átomo, o poner un segundo.
 2. El pico del centro son las [[quasiparticle|cuasipartículas]]: electrones pesados, con peso $Z$ y masa $m/Z$.
 ? Se mueven, pero esperando que el vecino haga sitio.
-3. Con $U = 2D$, $Z = 0{,}35$. Con $U = 3{,}25D$, $0{,}035$. Un poco más arriba, el pico desaparece de golpe.
-? A la vuelta, el aislante resiste hasta $U$ cerca de $2{,}75D$. Dos soluciones en la misma franja: la transición es de primer orden.
+3. Llama $D$ a la mitad del ancho de la banda. Con $U = 2D$, $Z = 0{,}35$. Con $U = 3{,}25D$, $0{,}035$. Un poco más arriba, el pico desaparece de golpe.
+? A la vuelta, el aislante resiste hasta $U$ cerca de $3D$. Dos soluciones en la misma franja: la transición es de primer orden.
 :::
 
 Es lo que se ve en el V₂O₃. Con un poco de cromo es aislante; con presión, o con titanio, se vuelve metal, y en medio los dos conviven [@mcwhan1973].
@@ -54,7 +54,7 @@ Otra ruta es construir el modelo. En 2017, Anton Mazurenko y colegas montaron un
 
 ## Un espín en medio del metal
 
-Desde los años 1930 se sabía que el oro y el cobre con un poco de hierro tienen una resistencia que **vuelve a subir** en frío. Jun Kondo lo explicó en 1964: el espín del hierro dispersa a los electrones volteándose con ellos, y ese proceso se hace más fuerte cuanto menor es la energía, como $\ln(1/T)$ [@kondo1964]. Al final los electrones forman una nube en torno al espín y lo esconden.
+Desde los años 1930 se sabía que la resistencia del oro y del cobre casi puros **vuelve a subir** en frío. A comienzos de los años 1960 quedó claro que la culpa era de un poco de impureza magnética, como el hierro. Jun Kondo lo explicó en 1964: el espín del hierro dispersa a los electrones volteándose con ellos, y ese proceso se hace más fuerte cuanto menor es la energía, como $\ln(1/T)$ [@kondo1964]. Al final los electrones forman una nube en torno al espín y lo esconden.
 
 Con un espín en cada celda, nacen los **fermiones pesados**. En el CeAl₃, el calor específico electrónico es más de mil veces el de un metal corriente: los electrones se comportan como si tuvieran cientos de veces su masa [@andres1975].
 
@@ -68,12 +68,12 @@ Con un espín en cada celda, nacen los **fermiones pesados**. En el CeAl₃, el 
 | modelo pequeño, respuesta exacta | diagonalización exacta, redes de tensores, Monte Carlo |
 
 :::care Un gap no prueba Mott
-Un cálculo con orden antiferromagnético duplica la celda y abre un gap incluso con $U$ pequeño. Eso es un aislante de bandas magnético. La prueba de Mott es otra: calentar por encima de la temperatura de orden. Si sigue siendo aislante, sin ningún orden, la culpable es la repulsión.
+Un cálculo con orden antiferromagnético duplica la celda y puede abrir un gap incluso con $U$ pequeño. Eso es un aislante de bandas magnético. La prueba de Mott es otra: calentar por encima de la temperatura de orden. Si sigue siendo aislante, sin ningún orden, la culpable es la repulsión.
 :::
 
 ## Ejercicios
 
-1. Un óxido tiene $t = 0{,}3$ eV en una red cuadrada, cuya banda mide $8t$, y $U = 4$ eV. ¿Es metal o aislante con un electrón por átomo? ¿Cuánto vale $J = 4t^2/U$?
+1. Un óxido tiene $t = 0{,}3$ eV en una red cuadrada, cuya banda mide $8t$, y $U = 4$ eV. ¿Es metal o aislante con un electrón por átomo? ¿Cuánto vale $J = 4t^2/U$, en la convención $H = J\sum\mathbf S_i\cdot\mathbf S_j$?
 2. Mides un calor específico electrónico 5 veces mayor que el del cálculo de DFT. ¿Cuál es el $Z$ aproximado?
 3. ¿Por qué apretar un aislante de Mott suele convertirlo en metal?
 

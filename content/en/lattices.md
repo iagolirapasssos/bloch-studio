@@ -25,7 +25,7 @@ The box formed by the three vectors is a [[unit-cell|cell]]. Stacked, it fills s
 
 :::eq cell-volume
 
-When the cell contains exactly one lattice point, it is [[primitive-cell|primitive]]: it is the smallest possible. There are many ways of choosing it, all with the same volume [@delftcryst]. One of them is special. Take a lattice point and keep all the region that is closer to it than to any other. This is the [[wigner-seitz]], the only one that shows the full symmetry of the lattice. In reciprocal space it will change its name to Brillouin zone.
+When the cell contains exactly one lattice point, it is [[primitive-cell|primitive]]: it is the smallest possible. There are many ways of choosing it, all with the same volume [@delftcryst]. One of them is special. Take a lattice point and keep all the region that is closer to it than to any other. This is the [[wigner-seitz]], which always shows the full symmetry of the lattice. In reciprocal space it will change its name to Brillouin zone.
 
 The primitive cell is often skewed and hides the symmetry. So people also use the [[conventional-cell]], larger and more handsome. That of copper is a cube with 4 lattice points, and the primitive one has a quarter of that volume.
 
@@ -39,12 +39,12 @@ Use the primitive one to calculate, because fewer atoms means a smaller matrix. 
 
 - **Face-centred cubic (fcc):** copper, aluminium, silver, gold. Each atom has 12 neighbours. It is the stacking of oranges.
 - **Body-centred cubic (bcc):** iron, tungsten, sodium. There are 8 neighbours, plus 6 only 15% farther away.
-- **Hexagonal close-packed (hcp):** magnesium, zinc. Also 12 neighbours. The difference from fcc is the order of the layers: ABAB instead of ABCABC.
+- **Hexagonal close-packed (hcp):** magnesium, zinc. Also 12 neighbours, if the spheres are perfect; in zinc, 6 of them are 9% farther away. The difference from fcc is the order of the layers: ABAB instead of ABCABC.
 - **Diamond:** carbon, silicon, germanium. An fcc lattice with a basis of two atoms, at $(0,0,0)$ and $(\frac14,\frac14,\frac14)$. Only 4 neighbours.
 - **Rock salt:** NaCl and many oxides. An fcc lattice with a basis of two ions.
 - **Caesium chloride:** a *simple* cubic lattice with a basis of two ions. It looks like bcc, but it is not, because the centre and the corner are different atoms.
 
-How many different lattices are there? In three dimensions, Auguste Bravais showed that there are only 14, grouped in 7 systems [@iucrbravais; @itahist]. Every crystal ever found uses one of them. What varies without limit is the basis.
+How many different lattices are there? In three dimensions, Auguste Bravais showed that there are only 14, grouped in 7 systems [@iucrbravais; @itahist]. Every crystal that repeats uses one of them. What varies without limit is the basis.
 
 ## How much of the space the atoms fill
 

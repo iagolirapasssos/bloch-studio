@@ -1,5 +1,5 @@
 ---
-lead: A copper wire and a piece of quartz glass are made of the same kind of stuff: nuclei and electrons. One of them conducts electricity a septillion times better than the other. Explaining why is what this book is about.
+lead: A copper wire and a piece of quartz glass are made of the same kind of stuff: nuclei and electrons. One of them conducts electricity tens of septillions of times better than the other. Explaining why is what this book is about.
 - explain what a crystalline solid is and what solid state physics asks
 - use orders of magnitude to compare materials
 - estimate how many atoms a grain holds and how many of them sit on the surface
@@ -13,7 +13,7 @@ What measures the difference is the [[resistivity]]. That of silver, the lowest 
 
 :::sim resist
 
-Look at silicon in the graph. It is not a point, it is a range: its resistivity depends on how many foreign atoms are inside. A material whose conduction can be chosen is a [[semiconductor]], and it was with semiconductors that Shockley, Bardeen and Brattain discovered the transistor effect, which earned the 1956 Nobel Prize [@nobel1956].
+Look at silicon in the graph. It is not a point, it is a range: its resistivity depends on how many foreign atoms are inside. The graph shows only part of it: when very pure, silicon exceeds 3000 Ω·m. A material whose conduction can be chosen is a [[semiconductor]], and it was with semiconductors that Shockley, Bardeen and Brattain discovered the transistor effect, which earned the 1956 Nobel Prize [@nobel1956].
 
 ## What a solid is, after all
 
@@ -32,11 +32,11 @@ If we know the laws that govern an electron and a nucleus, why not calculate eve
 This appearance has a name, [[emergence]], and it is why solid state physics has its own concepts. You will soon meet three of them:
 
 - **Energy bands:** the ranges of energy that an electron can have inside a crystal. They decide whether the material conducts.
-- **Phonons:** the collective vibrations of the atoms. They decide how it stores and carries heat.
+- **Phonons:** the collective vibrations of the atoms. They store almost all the heat and, in insulators, also carry it.
 - **Broken symmetry:** when the whole settles in a state less symmetric than the laws that govern it. This is what happens when a liquid freezes or when a magnet points one way.
 
 :::story
-The phrase "solid state physics" became common in the 1930s, and the American Physical Society created its solid state division in 1947, the same year as the transistor. In time the name became "condensed matter", to include quantum liquids and liquid crystals. It is now the largest branch of physics in the United States and in most countries [@cohen2006].
+The phrase "solid state physics" began to spread in the mid-1930s, and the American Physical Society created its solid state division in 1947, the same year as the transistor. In time the name became "condensed matter", to include quantum liquids and liquid crystals. It is now the largest branch of physics in the United States and in most countries [@cohen2006].
 :::
 
 ## How many atoms, and how many on the surface

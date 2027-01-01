@@ -11,7 +11,7 @@ Físicos publicam duas vezes. A primeira é no **arXiv**, de graça, antes da re
 
 - **Endosso.** Quem submete pela primeira vez a uma área precisa ser endossado. Às vezes é automático, com e-mail de instituição e um artigo com coautor da casa; se não, peça a um autor ativo da área que conheça o seu trabalho [@arxivendorse].
 - **Não se apaga.** Dá para pôr versões novas ou marcar como retirado, mas as antigas continuam lá [@arxivwithdraw].
-- **A licença é para sempre.** Escolha com calma: a mais aberta permite reuso com crédito, e a padrão do arXiv só permite distribuir. Veja antes o que a revista aceita [@arxivlic].
+- **A licença é para sempre.** Escolha com calma: a CC BY permite reuso com crédito, a CC0 abre mão até do crédito, e a padrão do arXiv só permite distribuir. Veja antes o que a revista aceita [@arxivlic].
 
 ## Quem paga a conta
 
@@ -25,7 +25,7 @@ Físicos publicam duas vezes. A primeira é no **arXiv**, de graça, antes da re
 
 Os números assustam. Em 2026, deixar um artigo aberto na *Physical Review B* custa 2910 dólares, e na *Physical Review Letters*, 4140 [@apsapc]. Publicar nessas duas **por assinatura**, com o preprint no arXiv, é gratuito e continua sendo o caminho de boa parte da física dos sólidos.
 
-Para quem está no Brasil, a CAPES fechou acordos com Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley e Royal Society. Autores de 452 instituições publicam em acesso aberto nas revistas cobertas sem pagar a taxa; a coleção *Nature* ficou de fora, e a filiação é conferida na Plataforma Sucupira [@capes2026]. Confira a lista no Portal de Periódicos antes de submeter.
+Para quem está no Brasil, a CAPES fechou acordos com Springer Nature, Elsevier, ACM, ACS, IEEE, Wiley e Royal Society. Autores de até 452 instituições, conforme a editora, publicam em acesso aberto nas revistas cobertas sem pagar a taxa; a coleção *Nature* ficou de fora, e a filiação é conferida na Plataforma Sucupira [@capes2026]. Confira a lista no Portal de Periódicos antes de submeter.
 
 Vale a pena abrir? Em uma amostra grande de 2018, pelo menos 28% da literatura estava aberta, e os artigos abertos eram 18% mais citados que a média [@piwowar2018]. Parte disso pode ser escolha: as pessoas abrem os seus melhores trabalhos.
 

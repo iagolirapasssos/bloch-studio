@@ -1,5 +1,5 @@
 ---
-lead: Um ímã de geladeira aquecido perde a força de uma vez, em uma temperatura exata. Nada mudou nos átomos. Mudou o acordo entre eles. Este capítulo mostra como bilhões de partes tomam uma decisão conjunta, com uma teoria que cabe em meia página e que serve de ímãs a supercondutores.
+lead: Um ímã de geladeira aquecido perde a força cada vez mais depressa, até ela sumir em uma temperatura exata. Nada mudou nos átomos. Mudou o acordo entre eles. Este capítulo mostra como bilhões de partes tomam uma decisão conjunta, com uma teoria que cabe em meia página e que serve de ímãs a supercondutores.
 - distinguir transições contínuas e de primeira ordem
 - escolher um parâmetro de ordem e dizer qual simetria se quebra
 - deduzir a temperatura crítica do campo médio
@@ -67,7 +67,7 @@ Trocar os vizinhos pela média ignora as flutuações, isto é, as manchas em qu
 | Quadrada, $z = 4$ | 4 | 2,269 (exato) [@onsager1944] | 0,57 |
 | Cúbica, $z = 6$ | 6 | 4,5115 (simulação) [@ferrenberg2018] | 0,75 |
 
-Em uma dimensão, o campo médio erra até no tipo da resposta: prevê uma transição que não existe. Em três, erra a temperatura em 25% e também os expoentes. A magnetização real não nasce como uma raiz quadrada, com expoente $1/2$, e sim com expoente $0{,}326$ em três dimensões e $1/8$ em duas [@tongsft]. Só a partir de quatro dimensões os expoentes do campo médio ficam corretos.
+Em uma dimensão, o campo médio erra até no tipo da resposta: prevê uma transição que não existe. Em três, dá uma temperatura 33% alta demais e erra também os expoentes. A magnetização real não nasce como uma raiz quadrada, com expoente $1/2$, e sim com expoente $0{,}326$ em três dimensões e $1/8$ em duas [@tongsft]. Só a partir de quatro dimensões os expoentes do campo médio ficam corretos.
 
 :::care Para que ele serve, então
 O campo médio é a primeira conta a fazer, sempre. Ele mostra que fases existem, dá uma temperatura da ordem certa e avisa onde olhar. O que ele não faz é dar números finais em sistemas de baixa dimensão. Em materiais de uma camada só, desconfie de qualquer $T_c$ calculada assim: ela tende a ser alta demais.

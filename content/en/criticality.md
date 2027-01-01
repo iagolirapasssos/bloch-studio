@@ -83,7 +83,7 @@ The way out was to stop fighting the patches and flip them in one go. Robert Swe
 
 ## The state of the art
 
-The 3D Ising model has no known exact solution, and it became the testing ground of rival methods. In 2018 Ferrenberg, Xu and Landau used lattices of up to $1024^3$ and obtained $K_c = 0{,}221\,654\,626(5)$ and $\nu = 0{,}629\,912(86)$ [@ferrenberg2018]. The other road uses no lattice at all: the conformal *bootstrap* starts from the symmetry at the critical point and demands consistency. In 2016 it already beat simulation for the exponents [@kos2016]. In 2025 a new calculation reached $\Delta_\sigma = 0{,}518\,148\,806(24)$ and $\Delta_\varepsilon = 1{,}412\,625\,28(29)$ [@chang2025].
+The 3D Ising model has no known exact solution, and it became the testing ground of very different methods. In 2018 Ferrenberg, Xu and Landau used lattices of up to $1024^3$ and obtained $K_c = 0{,}221\,654\,626(5)$ and $\nu = 0{,}629\,912(86)$ [@ferrenberg2018]. The other road uses no lattice at all: the conformal *bootstrap* starts from the symmetry at the critical point and demands consistency. In 2016 it already beat simulation for the exponents [@kos2016]. In 2025 a new calculation reached $\Delta_\sigma = 0{,}518\,148\,806(24)$ and $\Delta_\varepsilon = 1{,}412\,625\,28(29)$ [@chang2025].
 
 :::steps Translating the 2025 result
 1. The relation between the two languages is $\nu = 1/(3 - \Delta_\varepsilon)$ and $\eta = 2\Delta_\sigma - 1$, in three dimensions.

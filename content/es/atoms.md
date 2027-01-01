@@ -38,7 +38,7 @@ Juntos definen un [[orbital]]. El electrón tiene además el [[spin]], con dos v
 
 :::sim orbital
 
-Usa la simulación para comprobar la regla de los nodos. El orbital de número $n$ y momento $\ell$ tiene $n - \ell - 1$ esferas donde la onda se anula, y $\ell$ planos o conos [@zwiebachh]. El 2s tiene una esfera, el 2p tiene un plano, el 3d tiene dos planos. El total es siempre $n - 1$, como en el pozo del capítulo anterior.
+Usa la simulación para comprobar la regla de los nodos. El orbital de número $n$ y momento $\ell$ tiene $n - \ell - 1$ esferas donde la onda se anula, y $\ell$ planos o conos [@zwiebachh]. El 2s tiene una esfera, el 2p tiene un plano, el 3d xz tiene dos planos, y el 3d z², dos conos. El total es siempre $n - 1$, como en el pozo de {ch:quantum}.
 
 Mira también el gráfico de la derecha. En el 1s del hidrógeno, la distancia más probable es $53\ \mathrm{pm}$, exactamente $a_0$. Sube la carga a $Z = 6$: el orbital encoge seis veces. Es lo que ocurre con los electrones internos de un átomo de carbono, que quedan pegados al núcleo y no participan en nada.
 

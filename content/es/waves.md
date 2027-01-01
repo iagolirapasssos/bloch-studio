@@ -88,7 +88,7 @@ Para hacer un pulso estrecho hay que sumar muchas ondas distintas. Si se usan po
 
 :::eq width-product
 
-El producto de las anchuras es un número de orden uno, y eso viene de la matemática de Fourier, no de la mecánica cuántica [@zwiebach7]. La mecánica cuántica solo añade que el momento de una partícula es $\hbar k$. Con ello la relación se convierte en el principio de incertidumbre de Heisenberg.
+El producto de las anchuras nunca baja de 1/2, y eso viene de la matemática de Fourier, no de la mecánica cuántica [@zwiebach7]. La mecánica cuántica solo añade que el momento de una partícula es $\hbar k$. Con ello la relación se convierte en el principio de incertidumbre de Heisenberg.
 
 ## Cuando solo existen puntos
 

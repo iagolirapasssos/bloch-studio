@@ -54,14 +54,14 @@ Together, the three corrections give a result that depends only on $n$ and $j$:
 With $Z = 1$, the distance between $2p_{3/2}$ and $2p_{1/2}$ is $\alpha^4mc^2/32 = 45.3\ \mu\mathrm{eV}$, as in the hydrogen spectrum [@hyperfine]. At $Z = 32$, that of germanium, $Z^4$ is a million.
 :::
 
-According to Dirac, $2s_{1/2}$ and $2p_{1/2}$ have the same energy. In 1947, Willis Lamb and Robert Retherford measured a difference, of about 1057 MHz or 4 μeV [@hyperlamb]. It comes from the vacuum of the electromagnetic field, and explaining it gave rise to modern quantum electrodynamics.
+According to Dirac, $2s_{1/2}$ and $2p_{1/2}$ have the same energy. In 1947, Willis Lamb and Robert Retherford measured a difference, now known to be 1057 MHz or 4 μeV [@hyperlamb]. It comes from the vacuum of the electromagnetic field, and explaining it gave rise to modern quantum electrodynamics.
 
 ## When a solid needs Dirac
 
 Near the nucleus, the electron is fast: $v/c \approx Z/137$ in the 1s. In gold, with $Z = 79$, that is more than half the speed of light. The s shells shrink, the d shells move out, and the colour of gold changes because of it.
 
 - **Light atoms (C, Si).** Relativity stays hidden in the pseudopotential. Spin-orbit coupling matters only in fine details, such as the top of the valence band.
-- **Medium atoms (Ga, As, Mo).** Without spin-orbit coupling, gaps and masses come out wrong by tenths of an eV.
+- **Medium atoms (Ga, As, Mo).** Without spin-orbit coupling, gaps come out wrong by about a tenth of an eV, and the hole masses are wrong too.
 - **Heavy atoms (W, Pb, Bi).** It can change the kind of material. Without it, bismuth selenide would not be a topological insulator.
 
 ## Dirac in graphene

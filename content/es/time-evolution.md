@@ -41,7 +41,7 @@ Solo las medias pueden compararse con el laboratorio, y $\langle\psi(t)|\hat A|\
 
 :::eq heisenberg-eq
 
-Tiene el aspecto de la mecánica clásica, y revela dos cosas. **Lo que conmuta con $\hat H$ se conserva.** Y, para una partícula en un potencial, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ y $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: las medias siguen la ley de Newton. Es el teorema de Ehrenfest, y explica por qué una pelota no necesita mecánica cuántica.
+Tiene el aspecto de la mecánica clásica, y revela dos cosas. **Lo que conmuta con $\hat H$ se conserva.** Y, para una partícula en un potencial, $d\langle\hat x\rangle/dt = \langle\hat p\rangle/m$ y $d\langle\hat p\rangle/dt = -\langle V'(\hat x)\rangle$: el momento medio cambia con la media de la fuerza. Es el teorema de Ehrenfest. Si el paquete es estrecho frente a la distancia en que varía la fuerza, las medias siguen la ley de Newton, y por eso una pelota no necesita mecánica cuántica.
 
 ## La esfera de Bloch
 

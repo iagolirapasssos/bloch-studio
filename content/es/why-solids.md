@@ -1,5 +1,5 @@
 ---
-lead: Un hilo de cobre y un trozo de vidrio de cuarzo están hechos del mismo tipo de cosa: núcleos y electrones. Uno de ellos conduce la electricidad un cuatrillón de veces mejor que el otro. Explicar por qué es el tema de este libro.
+lead: Un hilo de cobre y un trozo de vidrio de cuarzo están hechos del mismo tipo de cosa: núcleos y electrones. Uno de ellos conduce la electricidad decenas de cuatrillones de veces mejor que el otro. Explicar por qué es el tema de este libro.
 - explicar qué es un sólido cristalino y qué pregunta la física del estado sólido
 - usar órdenes de magnitud para comparar materiales
 - estimar cuántos átomos hay en un grano y cuántos de ellos están en la superficie
@@ -13,7 +13,7 @@ Lo que mide esa diferencia es la [[resistivity]]. La de la plata, la menor entre
 
 :::sim resist
 
-Mira el silicio en el gráfico. No es un punto, es una franja: su resistividad depende de cuántos átomos extraños hay en medio. Un material en el que se puede elegir la conducción es un [[semiconductor]], y con ellos Shockley, Bardeen y Brattain descubrieron el efecto transistor, premiado con el Nobel de 1956 [@nobel1956].
+Mira el silicio en el gráfico. No es un punto, es una franja: su resistividad depende de cuántos átomos extraños hay en medio. El gráfico muestra solo una parte: muy puro, el silicio pasa de 3000 Ω·m. Un material en el que se puede elegir la conducción es un [[semiconductor]], y con ellos Shockley, Bardeen y Brattain descubrieron el efecto transistor, premiado con el Nobel de 1956 [@nobel1956].
 
 ## Qué es un sólido, al fin y al cabo
 
@@ -32,11 +32,11 @@ Si conocemos las leyes que rigen un electrón y un núcleo, ¿por qué no calcul
 Ese surgimiento tiene nombre, [[emergence]], y es la razón de que la física del estado sólido tenga sus propios conceptos. Pronto conocerás tres:
 
 - **Bandas de energía:** las franjas de energía que un electrón puede tener dentro de un cristal. Deciden si el material conduce.
-- **Fonones:** las vibraciones colectivas de los átomos. Deciden cómo guarda y conduce el calor.
+- **Fonones:** las vibraciones colectivas de los átomos. Guardan casi todo el calor y, en los aislantes, también lo conducen.
 - **Rotura de simetría:** cuando el conjunto elige un estado menos simétrico que las leyes que lo gobiernan. Es lo que ocurre cuando un líquido se congela o cuando un imán apunta hacia un lado.
 
 :::story
-La expresión "física del estado sólido" se hizo común en los años 1930, y la Sociedad Estadounidense de Física creó su división de estado sólido en 1947, el mismo año del transistor. Con el tiempo el nombre pasó a ser "materia condensada", para incluir líquidos cuánticos y cristales líquidos. Hoy es la mayor rama de la física en Estados Unidos y en la mayoría de los países [@cohen2006].
+La expresión "física del estado sólido" empezó a difundirse a mediados de los años 1930, y la Sociedad Estadounidense de Física creó su división de estado sólido en 1947, el mismo año del transistor. Con el tiempo el nombre pasó a ser "materia condensada", para incluir líquidos cuánticos y cristales líquidos. Hoy es la mayor rama de la física en Estados Unidos y en la mayoría de los países [@cohen2006].
 :::
 
 ## Cuántos átomos, y cuántos en la superficie

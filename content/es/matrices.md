@@ -101,7 +101,7 @@ Vuelve a esta tabla siempre que aparezca un nombre. Las pruebas de las propiedad
 | Proyector | $P^2 = P = P^\dagger$ | autovalores 0 y 1 | medida, estados ocupados |
 | Permutación | un único 1 por fila y columna | es ortogonal | partículas idénticas |
 | Nilpotente | $M^k = 0$ para algún $k$ | todos los autovalores son 0 | operadores que crean y destruyen electrones |
-| Definida positiva | $\mathbf{v}^\dagger M\mathbf{v} > 0$ | autovalores positivos | solapamiento $S$, estabilidad |
+| Definida positiva | $\mathbf{v}^\dagger M\mathbf{v} > 0$ para todo $\mathbf{v} \neq \mathbf{0}$ | autovalores positivos | solapamiento $S$, estabilidad |
 | Tridiagonal | solo tres diagonales | autovalores rápidos de hallar | cadena de átomos, pozo en una malla |
 | Circulante | cada fila es la anterior desplazada | las ondas planas son los autovectores | anillo de átomos, teorema de Bloch |
 | Estocástica | elementos $\ge 0$, las columnas suman 1 | un autovalor es 1 | cadenas de Markov |

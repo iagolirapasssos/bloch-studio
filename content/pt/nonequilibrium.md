@@ -31,8 +31,8 @@ Em uma mola que fica 5 vezes mais dura, $\Delta F = \tfrac12\ln5 = 0{,}805\,k_BT
 2. O trabalho dissipado é $2 - 0{,}805 = 1{,}2\,k_BT$.
 ? É o que se perdeu por ter pressa.
 3. Reduza as repetições para 100 e sorteie várias vezes. A estimativa de Jarzynski dança.
-? Ela depende das poucas repetições com $W$ perto de zero. Com 100 tentativas, às vezes elas não aparecem.
-4. Regra prática: o número de repetições necessário cresce como $e^{W_{dis}/k_BT}$. Com $20\,k_BT$ de dissipação, seriam $5\times10^8$.
+? Com 100 tentativas, a estimativa ainda erra uns $0{,}08\,k_BT$. Aqui as repetições que decidem, com $W$ perto de zero, são comuns. Quando elas são raras, o erro fica muito maior.
+4. Regra prática: o número de repetições necessário cresce como $e^{W_{dis}/k_BT}$. Aqui $W_{dis}$ é o do processo feito ao contrário. Se ele for $20\,k_BT$, serão $5\times10^8$.
 ? O próprio artigo de 1997 avisa: o método só é prático quando a flutuação do trabalho não é muito maior que $k_BT$ [@jarzynski1997]. Uma igualdade exata pode ser inútil na prática.
 :::
 

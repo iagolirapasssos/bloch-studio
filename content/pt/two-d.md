@@ -38,17 +38,17 @@ A 1,1° o período é de 13 nm, com mais de dez mil átomos por célula. Para os
 :::steps Como achatar um cone
 1. Girar por $\theta$ separa os cones de Dirac das duas folhas por $k_\theta = 2K\sin(\theta/2)$.
 ? Eles se cruzam a uma energia próxima de $\hbar v k_\theta/2$.
-2. Saltar de uma folha à outra custa $w \approx 0{,}1$ eV, e abre gaps nos cruzamentos.
+2. O salto de uma folha à outra tem força $w \approx 0{,}1$ eV, e abre gaps nos cruzamentos.
 ? É o cruzamento evitado do capítulo {ch:perturbation}.
 3. Diminua o ângulo até $w$ se comparar a $\hbar v k_\theta$. A velocidade no ponto K vai a zero.
 ? Rafi Bistritzer e Allan MacDonald previram isso em 2011 [@bistritzer2011]. O primeiro ângulo mágico fica perto de 1,1° [@cao2018].
 :::
 
-Refizemos essa conta para o livro, com os parâmetros de Mikito Koshino e colegas, em que a atração entre folhas é um pouco menor onde os átomos ficam um sobre o outro [@koshino2018]. A largura das duas bandas do centro cai de 554 meV, a 3°, para 1,1 meV, a 1,08°.
+Refizemos essa conta para o livro, com os parâmetros de Mikito Koshino e colegas, em que o salto entre folhas é um pouco menor onde os átomos ficam um sobre o outro, porque ali elas se afastam [@koshino2018]. A largura das duas bandas do centro cai de 554 meV, a 3°, para 1,1 meV, a 1,08°.
 
 :::sim magic
 
-Em uma banda tão estreita os elétrons quase não têm energia cinética, e a repulsão manda. Em 2018, o grupo de Pablo Jarillo-Herrero mediu dispositivos a 1,1° e achou um isolante onde a teoria de bandas daria um metal [@cao2018b], e, ao lado, supercondutividade até 1,7 K, com apenas $10^{11}$ elétrons por cm² [@cao2018].
+Em uma banda tão estreita os elétrons quase não têm energia cinética, e a repulsão manda. Em 2018, o grupo de Pablo Jarillo-Herrero mediu dispositivos a 1,1° e achou um isolante onde a teoria de bandas daria um metal [@cao2018b], e, ao lado, supercondutividade até 1,7 K, com apenas uns $10^{11}$ portadores por cm², contados a partir do isolante [@cao2018].
 
 :::care O que esta conta não tem
 O modelo contínuo ignora a repulsão, que no ângulo mágico é maior que a largura da banda. Ignora também que as folhas se deformam e que o ângulo varia dentro da mesma amostra. Ele diz **onde** procurar. O que se encontra lá pede outra teoria.
@@ -58,7 +58,7 @@ Em folhas de WSe₂ sobre WS₂, o moiré existe até sem giro, porque as redes 
 
 ## Quantos existem
 
-Em 2018, Nicolas Mounet e colegas passaram por DFT mais de cem mil cristais conhecidos e acharam 1036 que se esfoliam com facilidade [@mounet2018]. O banco aberto C2DB traz estrutura, estabilidade, bandas e respostas de milhares de folhas, existentes ou imaginadas [@haastrup2018].
+Em 2018, Nicolas Mounet e colegas partiram de mais de cem mil cristais conhecidos, separaram pela geometria uns 5600 feitos de camadas, passaram esses por DFT e acharam 1036 que se esfoliam com facilidade [@mounet2018]. O banco aberto C2DB traz estrutura, estabilidade, bandas e respostas de milhares de folhas, existentes ou imaginadas [@haastrup2018].
 
 Antes de escolher um material de um banco, confira três colunas: a energia acima da fase mais estável, a ausência de fônons com frequência imaginária (capítulo {ch:phonons}) e o funcional usado para o gap (capítulo {ch:gap-problem}).
 

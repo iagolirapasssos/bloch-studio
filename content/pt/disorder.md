@@ -32,7 +32,7 @@ A ideia de Edwards e Anderson foi comparar o sistema com ele mesmo. Pegue duas [
 
 :::sim glass
 
-Compare 1 varredura com 10 000. O resfriamento brusco para em uma energia alta: cada spin está satisfeito com os vizinhos, mas o conjunto está longe do melhor. O lento, chamado de *recozimento*, desce mais. Em seguida, olhe a semelhança entre as duas réplicas. Elas chegam a energias quase iguais por arranjos diferentes. Ponha a fração de ligações opostas em zero, e as duas passam a concordar, a não ser quando uma fica presa em duas faixas.
+Compare 1 varredura com 10 000. O resfriamento brusco para em uma energia alta: cada spin está satisfeito com os vizinhos, mas o conjunto está longe do melhor. O lento, chamado de *recozimento*, desce mais. Em seguida, olhe a semelhança entre as duas réplicas. Elas chegam a energias quase iguais por arranjos diferentes. Deixe em 10 000 varreduras e ponha a fração de ligações opostas em zero: as duas passam a concordar. Com poucas varreduras, uma delas pode ficar presa em duas faixas.
 
 :::care Achar o mínimo é difícil de verdade
 Em duas dimensões há algoritmos rápidos para o estado de menor energia. Em três, o problema é NP-difícil: não se conhece método eficiente, e muitos problemas práticos, de rotas a horários, podem ser traduzidos nele. O recozimento dá uma resposta boa, sem garantia de ser a melhor. Quem relata "o estado fundamental" de um sistema assim precisa dizer como sabe.
