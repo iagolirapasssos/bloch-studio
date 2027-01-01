@@ -1,0 +1,21 @@
+# The gap of three armchair ribbons while they are stretched
+let strain = []
+for s in -8..=10 { strain.push(s) }
+let curves = {"Strain (%)": strain}
+for nu in [0.17, 0.0] {
+  for n in [12, 13, 14] {
+    let gap = []
+    for s in strain {
+      let r = await study({
+        model: "graphene-pz-strain",
+        structure: {build: {kind: "ribbon", edge: "armchair", width: n, passivate: true},
+          steps: [{op: "strain", e: [s / 100, 0 - nu * s / 100, 0]}]},
+        study: {dos: false, optics: false, transport: false, charges: false, masses: false, energy: false, eos: false, elastic: false, phonons: false}
+      })
+      gap.push(r.gap.value)
+    }
+    print("nu = {nu}, N = {n}: {gap.map(g => g.toFixed(3)).join(" ")}")
+    if nu > 0 { curves["N = {n}"] = gap }
+  }
+}
+plot("Gap of stretched ribbons (eV)", curves, {dots: true})

@@ -20,3 +20,4 @@ Programas usados para gerar os dados de `js/sims/dft-data.js` e as tabelas dos c
 | `magico.py` | bandas do grafeno torcido no modelo contínuo de Bistritzer e MacDonald, 16 ângulos |
 | `mott_ipt.py` | espectros do modelo de Hubbard com DMFT e perturbação iterada, rede de Bethe |
 | `dados.py` | junta os dois em `js/sims/mat-data.js` |
+| `fitas-esticadas.velo`, `fitas-borda.velo` | o projeto guiado do último capítulo: gap de fitas esticadas, rodado no VelloTB 1.10. Cole na aba VelloScript da [IDE](https://iagolirapasssos.github.io/vello-tb/) |

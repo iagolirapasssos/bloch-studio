@@ -18,6 +18,7 @@ import { tbError } from '../js/sims/dfts.js';
 import { EOS, SIB } from '../js/sims/dft-data.js';
 import * as PH from '../js/sims/ph.js';
 import * as MT from '../js/sims/mat.js';
+import * as RS from '../js/sims/res.js';
 import { MOTT, MAGIC } from '../js/sims/mat-data.js';
 import { SIDOS, QHA } from '../js/sims/ph-data.js';
 let ok = 0; const bad = [];
@@ -123,4 +124,11 @@ is('gap BCS em 0,5 Tc', MT.bcsGap(0.5), 0.957, 0.002); is('gap BCS em 0,9 Tc', M
 is('Chern troca de sinal com a fase', MT.chern(0.1, Math.PI / 2, 0) + MT.chern(0.1, -Math.PI / 2, 0), 0, 1e-6); is('transição em 3√3 t2', MT.haldaneGap(0.1, Math.PI / 2, 0.3 * Math.sqrt(3)), 0, 1e-9);
 is('moiré do grafeno a 1,1°', MT.moireL(0.246, 1.1), 0.246 / (2 * Math.sin(0.55 * Math.PI / 180)), 1e-6); [[2, 0.1728], [4, 1.2867], [8, 4.6795]].forEach(([U, v]) => is(`Lieb-Wu U=${U}t`, MT.liebWu(U), v, 5e-4));
 yes('silício calculado encolhe entre 30 e 100 K', QHA.filter(([T]) => T >= 30 && T <= 100).every((r) => r[1] < 0)); yes('e dilata a 300 K', QHA.find(([T]) => T === 300)[1] > 3);
+// simuladores e pesquisa
+is('Amdahl: teto de 20 com 95%', RS.amdahl(1e9, 0.95), 20, 1e-5); is('Amdahl com 1', RS.amdahl(1, 0.7), 1, 1e-12); is('Gustafson', RS.gustafson(100, 0.95), 95.05, 1e-9);
+{ const h = RS.hull([[0, 0], [1, 0], [0.5, -1], [0.25, -0.2], [0.75, -0.8]]); is('casco convexo em 0,25', RS.onHull(h, 0.25), -0.5, 1e-12); is('casco convexo em 0,75', RS.onHull(h, 0.75), -0.8, 1e-12); }
+{ const v = RS.series(1 << 16, 20, 3); const naive = RS.blockErr(v, 1); is('blocos: patamar perto do erro verdadeiro', RS.blockErr(v, 512) / RS.trueErr(1 << 16, 20), 1, 0.25); yes('erro ingênuo é seis vezes menor', RS.trueErr(1 << 16, 20) / naive > 5 && RS.trueErr(1 << 16, 20) / naive < 7.5); }
+yes('viridis só clareia', Array.from({ length: 40 }, (_, i) => RS.lum(RS.viridis((i + 1) / 40)) - RS.lum(RS.viridis(i / 40))).every((d) => d > 0)); yes('arco-íris sobe e desce', RS.lum(RS.jet(0.5)) > RS.lum(RS.jet(1)) + 30 && RS.lum(RS.jet(0.5)) > RS.lum(RS.jet(0)) + 30);
+// fitas esticadas: valores do VelloTB 1.10 (calculos/fitas-*.velo)
+[[12, 0, 0, 0.735], [13, 5, 0, 0.023], [14, 0, 0, 0], [13, -8, 0, 0.131], [12, 0, 0.12, 0.607], [13, 0, 0.12, 0.858], [14, 0, 0.12, 0.123], [14, 8, 0.12, 0.991]].forEach(([N, e, edge, g]) => is(`fita ${N} a ${e}%, borda ${edge}`, RS.stretchGap(N, e / 100, { edge }), g, 1.2e-3));
 console.log(`${ok} verificações certas, ${bad.length} erradas`); bad.slice(0, 40).forEach((b) => console.log(`  ${b}`)); process.exit(bad.length ? 1 : 0);

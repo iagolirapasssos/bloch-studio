@@ -1,0 +1,23 @@
+# The same ribbons, with the bonds of the two edges stronger
+let model = tb.MODELS["graphene-pz-strain"]
+let strain = []
+for s in -8..=10 { strain.push(s) }
+let curves = {"Strain (%)": strain}
+for n in [12, 13, 14] {
+  let gap = []
+  for s in strain {
+    let sheet = tb.build({kind: "ribbon", edge: "armchair", width: n, passivate: true})
+    let ribbon = tb.strain(sheet, [s / 100, 0 - 0.17 * s / 100, 0])
+    let y = []
+    for i in 0..ribbon.count() { if ribbon.el[i] == "C" { y.push(ribbon.at(i)[1]) } }
+    let [low, high] = [Math.min(...y), Math.max(...y)]
+    let edge = i => ribbon.at(i - 1)[1] < low + 0.1 or ribbon.at(i - 1)[1] > high - 0.1
+    let sys = tb.assemble(ribbon, model, {}, {})
+    let fixed = tb.edit_hoppings(sys, (x, t) => x.r > 0 and edge(x.i) and edge(x.j) ? 1.12 * t : t)
+    let e = Array.from(tb.levels_at(fixed, [0, 0, 0], 0, false).e)
+    gap.push(e[n] - e[n - 1])
+  }
+  print("N = {n}: {gap.map(g => g.toFixed(3)).join(" ")}")
+  curves["N = {n}"] = gap
+}
+plot("Gap with stronger edges (eV)", curves, {dots: true})

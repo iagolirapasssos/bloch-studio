@@ -2,7 +2,7 @@
 
 Livro interativo e gratuito de física do estado sólido, em português, inglês e espanhol: dos primeiros conceitos até tight binding, DFT, simuladores e a publicação de um artigo.
 
-- 102 capítulos planejados. Os que já têm texto estão marcados com `ready: true` em `content/data/book.mjs`.
+- 102 capítulos, 112 simulações, 257 fórmulas explicadas e 524 fontes, nas três línguas. O último capítulo é um estudo inteiro, feito com o [VelloTB](https://github.com/iagolirapasssos/vello-tb); os programas estão em `calculos/`.
 - Cada termo, fórmula e controle tem um botão "?" que diz o que é, em que unidade se mede e o que muda quando ele muda.
 - As simulações resolvem as equações do texto no navegador. Os testes comparam os resultados com valores exatos e medidos.
 - Cada capítulo lista as fontes abertas para escrevê-lo e diz quando só o resumo foi lido.
