@@ -17,6 +17,8 @@ import * as DF from '../js/sims/dft.js';
 import { tbError } from '../js/sims/dfts.js';
 import { EOS, SIB } from '../js/sims/dft-data.js';
 import * as PH from '../js/sims/ph.js';
+import * as MT from '../js/sims/mat.js';
+import { MOTT, MAGIC } from '../js/sims/mat-data.js';
 import { SIDOS, QHA } from '../js/sims/ph-data.js';
 let ok = 0; const bad = [];
 const is = (name, got, want, tol) => { if (Math.abs(got - want) <= tol) ok++; else bad.push(`${name}: ${got}, esperado ${want} ± ${tol}`); };
@@ -112,5 +114,13 @@ is('fônon congelado do silício', Math.sqrt(((2.384 + 2.296) * 1e-3 / 0.01871 *
 is('Debye no quente', PH.debye(5000, 645), 3 * PH.R0, 0.03); is('Debye no frio: T³', PH.debye(5, 645) / (12 * Math.PI ** 4 / 5 * PH.R0 * (5 / 645) ** 3), 1, 1e-3); is('Einstein no quente', PH.einstein(5000, 500), 3 * PH.R0, 0.03);
 [[100, 7.52], [200, 15.76], [300, 19.89]].forEach(([T, c]) => is(`calor específico do silício a ${T} K`, PH.cvDos(T, SIDOS), c, 0.03)); [[100, 5.71], [200, 15.6], [300, 20.01]].forEach(([T, c]) => is(`Debye 645 a ${T} K`, PH.debye(T, 645), c, 0.01));
 is('condutividade do silício a 300 K', PH.kappa(300), 144, 3); is('parede manda no frio: T³', PH.kappa(1.5) / PH.kappa(0.75), 8, 0.4); is('poço parabólico não dilata', PH.morseMean(0.03, 1, 1, false), 0, 0.02); is('Morse: deslocamento médio', PH.morseMean(0.01, 1, 1) / (3 * 0.01 / 4), 1, 0.06);
+// fenômenos
+[['Si', 1.07e10], ['Ge', 1.97e13], ['GaAs', 2.3e6]].forEach(([m, v]) => is(`n_i de ${m} a 300 K`, MT.niT(m, 300) / v, 1, 0.03));
+is('potencial interno da junção', MT.junction('Si', 1e17, 1e16, 0).Vbi, 0.770, 0.002); is('diodo: 60 mV por década', MT.diode(0.5 + 0.0595, 1) / MT.diode(0.5, 1), 10, 0.05);
+is('a 37% em J: Brillouin no campo forte', MT.brillouinB(3.5, 60), 1, 1e-6); is('Brillouin, inclinação de Curie', MT.brillouinB(2.5, 1e-3) / 1e-3, 3.5 / 7.5, 1e-5); is('J = 1/2 é tanh', MT.brillouinB(0.5, 0.7), Math.tanh(0.7), 1e-9);
+is('gap BCS em 0,5 Tc', MT.bcsGap(0.5), 0.957, 0.002); is('gap BCS em 0,9 Tc', MT.bcsGap(0.9), 0.5265, 0.003); is('mágnon na borda', MT.magnon(Math.PI, false), 2, 1e-9);
+[[0.1, Math.PI / 2, 0, 1], [0.1, -Math.PI / 2, 0, 1], [0.1, Math.PI / 2, 1, 0], [0.1, 0, 0.3, 0]].forEach(([t2, f, M, c]) => is(`|Chern| t2=${t2} M=${M} fase=${f.toFixed(2)}`, Math.abs(MT.chern(t2, f, M)), c, 1e-6));
+is('Chern troca de sinal com a fase', MT.chern(0.1, Math.PI / 2, 0) + MT.chern(0.1, -Math.PI / 2, 0), 0, 1e-6); is('transição em 3√3 t2', MT.haldaneGap(0.1, Math.PI / 2, 0.3 * Math.sqrt(3)), 0, 1e-9);
+is('moiré do grafeno a 1,1°', MT.moireL(0.246, 1.1), 0.246 / (2 * Math.sin(0.55 * Math.PI / 180)), 1e-6); [[2, 0.1728], [4, 1.2867], [8, 4.6795]].forEach(([U, v]) => is(`Lieb-Wu U=${U}t`, MT.liebWu(U), v, 5e-4));
 yes('silício calculado encolhe entre 30 e 100 K', QHA.filter(([T]) => T >= 30 && T <= 100).every((r) => r[1] < 0)); yes('e dilata a 300 K', QHA.find(([T]) => T === 300)[1] > 3);
 console.log(`${ok} verificações certas, ${bad.length} erradas`); bad.slice(0, 40).forEach((b) => console.log(`  ${b}`)); process.exit(bad.length ? 1 : 0);

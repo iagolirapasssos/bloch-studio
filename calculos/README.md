@@ -1,4 +1,4 @@
-# Os cálculos por trás dos números de DFT
+# Os cálculos por trás dos números do livro
 
 Programas usados para gerar os dados de `js/sims/dft-data.js` e as tabelas dos capítulos de DFT. São os originais, curtos e sem polimento, guardados para que qualquer pessoa possa refazer as contas.
 
@@ -17,3 +17,6 @@ Programas usados para gerar os dados de `js/sims/dft-data.js` e as tabelas dos c
 | `grafeno_bandas.py`, `grafeno_ajuste1.py`, `grafeno_ajuste2.py` | bandas π e os ajustes de tight binding |
 | `h2_curvas.py`, `atomizacao.py` | moléculas com o PySCF |
 | `si_fonons.py`, `si_dispersao.py`, `si_dilatacao.py` | fônons em três redes, curvas de dispersão e densidade de modos, calor específico e dilatação quase-harmônica (`js/sims/ph-data.js`) |
+| `magico.py` | bandas do grafeno torcido no modelo contínuo de Bistritzer e MacDonald, 16 ângulos |
+| `mott_ipt.py` | espectros do modelo de Hubbard com DMFT e perturbação iterada, rede de Bethe |
+| `dados.py` | junta os dois em `js/sims/mat-data.js` |
