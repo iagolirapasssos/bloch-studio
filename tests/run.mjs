@@ -19,6 +19,7 @@ import { EOS, SIB } from '../js/sims/dft-data.js';
 import * as PH from '../js/sims/ph.js';
 import * as MT from '../js/sims/mat.js';
 import * as RS from '../js/sims/res.js';
+import * as EM from '../js/sims/em.js';
 import { MOTT, MAGIC } from '../js/sims/mat-data.js';
 import { SIDOS, QHA } from '../js/sims/ph-data.js';
 let ok = 0; const bad = [];
@@ -101,6 +102,19 @@ for (const tau of [0.05, 1, 4]) is(`Jarzynski, aperto em ${tau}`, -Math.log(mean
   const v = QM.rabiVec(1, 0, Math.PI); is('pulso π vira o spin', v[2], -1, 1e-12); is('barreira fina', QM.planeT(0.6, 0.8, 0.5), 0.273, 1e-3); is('Poisson soma 1', QM.poisson(4, 40).reduce((a, b) => a + b, 0), 1, 1e-12);
   const d = ['dist', 'sym', 'anti'].map((k) => QM.twoStats(1, 2, k).d); [0.3215, 0.196, 0.4101].forEach((w, i) => is(`distância de duas partículas, ${i}`, d[i], w, 2e-3));
   const w = QM.twoSpins(1, 0, 0); is('singleto', w[0].e, -0.75, 1e-12); is('tripleto', w[3].e, 0.25, 1e-12); const p = QM.decay(0.07, 0.1); is('regra de ouro: P(1/Γ)', p.P(1 / p.gam), Math.exp(-1), 0.02); }
+// ---- eletromagnetismo: resultados exatos e o caso de referência de Bohren e Huffman
+{ const f = EM.loop(EM.PLANE.line, 0, 0, 0.5, 4000); is('Gauss no plano: fio dentro', f.flux, 2 * Math.PI, 1e-5); is('Gauss no plano: fio fora', EM.loop(EM.PLANE.line, 2, 0, 0.5, 4000).flux, 0, 1e-6); is('Ampère no plano', EM.loop(EM.PLANE.wire, 0, 0, 0.7, 4000).circ, 2 * Math.PI, 1e-5); is('rotacional do deslizamento', EM.loop(EM.PLANE.shear, 1, 1, 0.5).circ, -1, 1e-9);
+  const W = 41; const b = new Float64Array(W * W).fill(NaN); for (let i = 0; i < W; i++) { b[(W - 1) * W + i] = 0; b[i * W] = 0; b[i * W + W - 1] = 0; } for (let i = 0; i < W; i++) b[i] = 100; is('Laplace: uma face a 100, centro a 25', EM.laplace(W, W, b)[20 * W + 20], 25, 1e-6);
+  const e = [0.4, 1.1, 1.9]; for (const z of e) { const y = EM.fluxLine(4, z, 0.3); is(`linha de D em z = ${z}`, EM.fluxFn(4, z, y), 0.3, 1e-9); } is('fluxo de D contínuo na esfera', EM.fluxFn(7, 0.6, 0.8 - 1e-9), EM.fluxFn(7, 0.6, 0.8 + 1e-9), 1e-7);
+  is('par de Helmholtz', 2 * EM.coilB(0.05, 0.1, 100), 0.8 ** 1.5 * EM.MU0 * 1000, 1e-12); is('Helmholtz: curvatura nula', (() => { const B = (z) => EM.coilB(z - 0.05, 0.1, 100) + EM.coilB(z + 0.05, 0.1, 100); return (B(1e-3) + B(-1e-3) - 2 * B(0)) / B(0); })(), 0, 1e-7);
+  const o = EM.rlc(10, 250e-6, 100e-12); is('RLC: frequência (MHz)', o.w0 / 2 / Math.PI / 1e6, 1.0066, 1e-4); is('RLC: Q', o.Q, 158.1, 0.1); is('RLC: meia potência', o.I(o.w0 * (1 + 0.5 / o.Q)) * 10, Math.SQRT1_2, 2e-3);
+  is('Fresnel de frente', EM.fresnel(1, 1.5, 0).Rs, 0.04, 1e-12); is('Brewster', EM.fresnel(1, 1.5, Math.atan(1.5)).Rp, 0, 1e-12); yes('reflexão total', EM.fresnel(1.5, 1, 0.8).tir && !EM.fresnel(1.5, 1, 0.7).tir); is('guia WR-90 (GHz)', EM.cutoff(1, 0, 0.02286, 0.01016) / 1e9, 6.557, 1e-3);
+  for (const b1 of [0.5, 0.9]) { const g = EM.gammaOf(b1); let p = 0; let s = 0; let q = 0; const N = 2000; for (let i = 0; i < N; i++) { const t = Math.PI * (i + 0.5) / N; const w = Math.sin(t) * Math.PI / N; p += EM.radPar(b1, t) * w * 2 * Math.PI; q += EM.boostE(b1, t) * w / 2; for (let j = 0; j < 40; j++) s += EM.radPerp(b1, t, Math.PI * j / 20) * w * Math.PI / 20; } const L = 8 * Math.PI / 3; is(`freada a ${b1}c: γ⁶`, p / L / g ** 6, 1, 1e-4); is(`curva a ${b1}c: γ⁴`, s / L / g ** 4, 1, 1e-4); is(`carga a ${b1}c ainda obedece a Gauss`, q, 1, 1e-4); }
+  for (const w of [0.5, 1.3, 3]) is(`Kramers-Kronig em ${w}`, EM.kkReal((u) => EM.lorentz(u, 1, 1.2, 0.2)[1], w, 400, 200000), EM.lorentz(w, 1, 1.2, 0.2)[0], 1e-4);
+  is('Mie, caso de Bohren e Huffman', EM.mie(1.55, 2 * Math.PI * 0.525 / 0.6328).Q, 3.10543, 2e-4); is('Mie pequeno é Rayleigh', EM.mie(1.33, 0.05).Q / EM.rayleighQ(1.33, 0.05), 1, 1e-3); is('Mie grande tende a 2', EM.mie(1.33, 200).Q, 2, 0.12);
+  for (const S of [0.5, 1]) { const F = new EM.Fdtd(800, S, 2, true); for (let i = 0; i < 450 / S; i++) F.step(); is(`FDTD S=${S}: reflexão`, F.energy(0, F.mid) / F.e0, 1 / 9, 5e-4); is(`FDTD S=${S}: transmissão`, F.energy(F.mid, 800) / F.e0, 8 / 9, 2e-3); for (let i = 0; i < 2000 / S; i++) F.step(); yes(`FDTD S=${S}: a borda absorve`, F.energy(0, 800) / F.e0 < 1e-10); } { const F = new EM.Fdtd(800, 1.02, 1, true); for (let i = 0; i < 600; i++) F.step(); yes('FDTD explode acima do limite', F.max() > 1e6); }
+  const [a, z] = EM.phcGaps(3.5, 1.5, 0.3)[0]; is('espelho de quarto de onda', 2 * (z - a) / (z + a), 4 / Math.PI * Math.asin(0.4), 1e-3); is('sem contraste, sem gap', EM.phcGaps(2, 2, 0.4).length, 0, 0);
+  is('cavidade vazia transmite tudo', EM.cavityT(0, 0, 1, 1, 0), 1, 1e-12); is('átomo bloqueia: 1/(1 + C)²', EM.cavityT(0, 3, 1, 1, 0), 1 / 37 ** 2, 1e-12); is('Casimir a 1 μm (mPa)', EM.casimir(1e-6) * 1e3, 1.300, 1e-3); }
 // ---- DFT
 for (const [Z, E, tol] of [[1, -0.445671, 5e-5], [2, -2.834836, 2e-4], [3, -7.335195, 1e-3], [6, -37.425749, 2e-3], [10, -128.233481, 5e-3]]) is(`átomo LDA Z=${Z} contra o NIST`, DF.atom(Z).E, E, tol);
 { const e = (n) => DF.atom(2, n, { mix: 0.5, max: 60, tol: 1e-7, N: 501 }); const [a, b, c] = [1, 1.5, 2].map(e); is('teorema de Janak no hélio', (e(1.55).E - e(1.45).E) / 0.1, b.lev[0].E, 2e-3); is('LDA do hélio abaixo da corda em N = 1,5', ((a.E + c.E) / 2 - b.E) * DF.HA, 2.9, 0.1); is('ionização do hélio por diferença', (a.E - c.E) * DF.HA, 26.5, 0.1); is('nível 1s do hélio', c.lev[0].E * DF.HA, -15.5, 0.05); }

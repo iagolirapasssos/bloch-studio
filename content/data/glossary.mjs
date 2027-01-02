@@ -2,6 +2,7 @@
 const g = (t, d, e, ch) => ({ t, d, ...(e ? { e } : {}), ...(ch ? { ch } : {}) });
 import * as algebra from './algebra.mjs';
 import * as quantica from './quantica.mjs';
+import * as eletro from './eletro.mjs';
 import * as dft from './dft.mjs';
 import * as vib from './vib.mjs';
 import * as mat from './mat.mjs';
@@ -9,6 +10,7 @@ import * as pes from './pes.mjs';
 export const GLOSSARY = {
   ...algebra.GLOSSARY,
   ...quantica.GLOSSARY,
+  ...eletro.GLOSSARY,
   ...dft.GLOSSARY,
   ...vib.GLOSSARY,
   ...mat.GLOSSARY,

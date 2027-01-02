@@ -3,6 +3,7 @@ const r = String.raw;
 const q = (tex, sym, note) => ({ tex, sym, note });
 import * as algebra from './algebra.mjs';
 import * as quantica from './quantica.mjs';
+import * as eletro from './eletro.mjs';
 import * as dft from './dft.mjs';
 import * as vib from './vib.mjs';
 import * as mat from './mat.mjs';
@@ -10,6 +11,7 @@ import * as pes from './pes.mjs';
 export const EQUATIONS = {
   ...algebra.EQUATIONS,
   ...quantica.EQUATIONS,
+  ...eletro.EQUATIONS,
   ...dft.EQUATIONS,
   ...vib.EQUATIONS,
   ...mat.EQUATIONS,

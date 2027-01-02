@@ -3,6 +3,7 @@ const r = String.raw;
 const y = (tex, u, n, d, e) => ({ tex, u, n, d, e });
 import * as algebra from './algebra.mjs';
 import * as quantica from './quantica.mjs';
+import * as eletro from './eletro.mjs';
 import * as dft from './dft.mjs';
 import * as vib from './vib.mjs';
 import * as mat from './mat.mjs';
@@ -11,6 +12,7 @@ import * as rev from './rev.mjs';
 export const SYMBOLS = {
   ...algebra.SYMBOLS,
   ...quantica.SYMBOLS,
+  ...eletro.SYMBOLS,
   ...dft.SYMBOLS,
   ...vib.SYMBOLS,
   ...mat.SYMBOLS,
