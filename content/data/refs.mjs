@@ -1,6 +1,7 @@
 // Fontes. read: full = texto lido; part = lido em parte; abstract = só o resumo; page = página oficial.
 import * as algebra from './algebra.mjs';
 import * as quantica from './quantica.mjs';
+import * as eletro from './eletro.mjs';
 import * as dft from './dft.mjs';
 import * as vib from './vib.mjs';
 import * as mat from './mat.mjs';
@@ -8,6 +9,7 @@ import * as pes from './pes.mjs';
 export const REFS = {
   ...algebra.REFS,
   ...quantica.REFS,
+  ...eletro.REFS,
   ...dft.REFS,
   ...vib.REFS,
   ...mat.REFS,
